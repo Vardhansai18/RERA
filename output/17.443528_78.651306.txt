@@ -1,0 +1,95 @@
+Application No : P02200002897
+Coordinates    : 17.443528_78.651306
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 039451/GHT/R1/U6/HMD │
+│ Project Name                                                                                       │ ASBLSPRINGS          │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 31/03/2021           │
+│ Proposed Date of Completion                                                                        │ 31/03/2027           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────╮
+│ Field                            │ Value                          │
+├──────────────────────────────────┼────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Unit-2, Ground Floor, Block-A, │
+│ Building Name                    │ SS Tech Park,                  │
+│ Street Name                      │ PSR Prime Towers,              │
+│ Locality                         │ Gachibowli,                    │
+│ Land mark                        │ Adjacent to DLF Cybercity      │
+│ State                            │ Telangana                      │
+│ District                         │ Ranga Reddy                    │
+│ Mandal                           │ Serilingampally                │
+│ Village/City/Town                │                                │
+│ Pin Code                         │ 500032                         │
+╰──────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy. No. 10/2 (Part)                                                        │
+│ Plot No./House No.                                                  │ Pocharam Village, Ghatkesar Mandal, Medchal Malkajgiri District, Telangana │
+│ Total Area(In sqmts)                                                │ 16643.33                                                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                          │
+│ Net Area(In sqmts)                                                  │ 16643.33                                                                   │
+│ Total Building Units (as per approved plan)                         │ 2                                                                          │
+│ Proposed Building Units(as per agreement)                           │ 2                                                                          │
+│ Boundaries East                                                     │ Land owned by Inorbit Mall India Private Limited                           │
+│ Boundaries West                                                     │ Neighbour Land                                                             │
+│ Boundaries North                                                    │ Neighbour Land                                                             │
+│ Boundaries South                                                    │ 26 Mtrs wide Road                                                          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 12015.8 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │           │
+│ Storm Water Drains :                                    │ YES         │       100 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │           │
+│ Street Lighting :                                       │ YES         │       100 │           │
+│ Community Buildings :                                   │ YES         │       100 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │           │
+│ Energy management :                                     │ YES         │       100 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │           │
+│ :                                                       │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400009307
+Coordinates    : 17.19_78.31
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                                                              │ Value                     │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                      │
+│ Plan Approval Number                                                                               │ 060769/SMD/C1/U6/29042023 │
+│ Project Name                                                                                       │ GAYATHRI MERCHANDISE      │
+│ Project Status                                                                                     │ New Project               │
+│ Approved Date                                                                                      │ 22/12/2023                │
+│ Proposed Date of Completion                                                                        │ 21/12/2029                │
+│ Litigations related to the project ?                                                               │ No                        │
+│ Project Type                                                                                       │ Commercial                │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                       │
+│ Is the project an MSB or a High-Rise?                                                              │                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3-11-448/4/NR          │
+│ Building Name                    │ Vishnu Priya Residency │
+│ Street Name                      │ Shiva Ganga Colony     │
+│ Locality                         │ LB Nagar               │
+│ Land mark                        │ Shiva ganga colony     │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500068                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                               │ Value                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Sy.No/TS No.                                                        │                            │
+│ Plot No./House No.                                                  │                            │
+│ Total Area(In sqmts)                                                │ 4046.86                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                          │
+│ Net Area(In sqmts)                                                  │ 4046.86                    │
+│ Total Building Units (as per approved plan)                         │ 1                          │
+│ Proposed Building Units(as per agreement)                           │ 1                          │
+│ Boundaries East                                                     │ Land in Survey NO 132 Part │
+│ Boundaries West                                                     │ RCI Road                   │
+│ Boundaries North                                                    │ Land in Survey No 132 part │
+│ Boundaries South                                                    │ Land in Survey No 132 Part │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1110.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ YES         │           │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

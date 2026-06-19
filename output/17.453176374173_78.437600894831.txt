@@ -1,0 +1,95 @@
+Application No : P02500001273
+Coordinates    : 17.453176374173_78.437600894831
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 2/C10/05386/2018 │
+│ Project Name                                                                                       │ HARMONY MARVEL   │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 27/03/2018       │
+│ Proposed Date of Completion                                                                        │ 27/03/2024       │
+│ Revised Proposed Date of Completion                                                                │ 27/03/2024       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-3-165/1/B/5            │
+│ Building Name                    │ NA                       │
+│ Street Name                      │ NA                       │
+│ Locality                         │ ERRAGADDA                │
+│ Land mark                        │ NEAR HINDU PUBLIC SCHOOL │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │ AMEERPET                 │
+│ Village/City/Town                │                          │
+│ Pin Code                         │ 500018                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ NA                                      │
+│ Plot No./House No.                                                  │ 7-2-1777                                │
+│ Total Area(In sqmts)                                                │ 571.07                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                       │
+│ Net Area(In sqmts)                                                  │ 571.07                                  │
+│ Total Building Units (as per approved plan)                         │ 1                                       │
+│ Proposed Building Units(as per agreement)                           │ 1                                       │
+│ Boundaries East                                                     │ PORTION OF H NO 7-2-1777 BUNGALOW NO 36 │
+│ Boundaries West                                                     │ ALLADINS INDUSTRIAL ESTATE ROAD         │
+│ Boundaries North                                                    │ PORTION OF H NO 7-2-1777 BUNGALOW NO 28 │
+│ Boundaries South                                                    │ PORTION OF H NO 7-2-1777 BUNGALOW NO 28 │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   131.4 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │ FINISHED  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ FINISHED  │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ FINISHED  │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ FINISHED  │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ FINISHED  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400006232
+Coordinates    : 17.36731_78.421616
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ GHMC        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ PGR ELIRA   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 23/01/2023  │
+│ Proposed Date of Completion                                                                        │ 23/01/2029  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO.103             │
+│ Building Name                    │ PGR ORCHID              │
+│ Street Name                      │ HYDERGUDA               │
+│ Locality                         │ HYDERGUDA,RAJENDRANAGAR │
+│ Land mark                        │ MORE SUPER MARKET       │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Rajendranagar           │
+│ Village/City/Town                │ Hyderguda               │
+│ Pin Code                         │ 500048                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                                                                                                                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 204/1 (OLD NO. 204), 205/A1/1 (OLD NO.205/A/1), 206/A1/1 (OLD NO.206/A/1),205/A2/1(OLD NO.205/A2),206/A3/1 (OLD NO.206/A2),205/A3/1 (OLD NO.205/A3),206/A2/1,(OLD NO.206/A3),205/A1/1, (OLD NO.205/A),206/A1/1 (OLD NO.206/A),206/A2/1 (OLD NO.206/A) │
+│ Plot No./House No.                                                  │                                                                                                                                                                                                                                                       │
+│ Total Area(In sqmts)                                                │ 13051.01                                                                                                                                                                                                                                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                                                                                                                                                                                     │
+│ Net Area(In sqmts)                                                  │ 13051.01                                                                                                                                                                                                                                              │
+│ Total Building Units (as per approved plan)                         │ 4                                                                                                                                                                                                                                                     │
+│ Proposed Building Units(as per agreement)                           │ 4                                                                                                                                                                                                                                                     │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                                                                                                                                                                                                                                       │
+│ Boundaries West                                                     │ KARNI TESORO VILLAS AND LEGEND HORIZON                                                                                                                                                                                                                │
+│ Boundaries North                                                    │ 40 FEET WIDE ROAD                                                                                                                                                                                                                                     │
+│ Boundaries South                                                    │ JANAPRIYA UTOPIA APARTMENTS                                                                                                                                                                                                                           │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4286.79 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths                        :     │ YES         │         0 │ WIP       │
+│ Water Supply :                                          │ YES         │         0 │ WIP       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │ WIP       │
+│ Storm Water Drains :                                    │ YES         │        50 │ WIP       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WIP       │
+│ Street Lighting :                                       │ YES         │         0 │ WIP       │
+│ Community Buildings :                                   │ YES         │        25 │ WIP       │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WIP       │
+│ Energy management :                                     │ YES         │         0 │ WIP       │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WIP       │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WIP       │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

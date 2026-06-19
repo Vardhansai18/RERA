@@ -1,0 +1,91 @@
+Application No : P02400004051
+Coordinates    : 17.28196096_78.53543654
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                                                              │ Value                               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                                │
+│ Plan Approval Number                                                                               │                                     │
+│ Project Name                                                                                       │ M/s. B.D.R. BUILDERS AND DEVELOPERS │
+│ Project Status                                                                                     │ New Project                         │
+│ Approved Date                                                                                      │ 06/06/2021                          │
+│ Proposed Date of Completion                                                                        │ 06/06/2024                          │
+│ Litigations related to the project ?                                                               │ No                                  │
+│ Project Type                                                                                       │ Residential                         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                 │
+│ Is the project an MSB or a High-Rise?                                                              │                                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬─────────────────────╮
+│ Field             │ Value               │
+├───────────────────┼─────────────────────┤
+│ State             │ Telangana           │
+│ District          │ Ranga Reddy         │
+│ Mandal            │ Balapur             │
+│ Village/City/Town │                     │
+│ Street            │ NADERGUL            │
+│ Locality          │ VIJAY LAKSHMI NAGAR │
+│ Pin Code          │ 501510              │
+╰───────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 795/B,795,796                 │
+│ Plot No./House No.                                                  │ 79PART,80,100,101PART         │
+│ Total Area(In sqmts)                                                │ 498.23                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                             │
+│ Net Area(In sqmts)                                                  │ 498.23                        │
+│ Total Building Units (as per approved plan)                         │ 1                             │
+│ Proposed Building Units(as per agreement)                           │ 1                             │
+│ Boundaries East                                                     │ 9MT WIDE MAINROAD             │
+│ Boundaries West                                                     │ 9MT WIDE MAINROAD             │
+│ Boundaries North                                                    │ PLOT NOs-81 and 99            │
+│ Boundaries South                                                    │ PLOT NOs-79 part and 101 part │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  140.04 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details               │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────┤
+│ Water Conservation, Rain water Harvesting    :          │ YES         │         0 │ work not  yet started │
+│ Energy management :                                     │ NO          │         0 │ NA                    │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                    │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                    │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                    │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA                    │
+│ Water Supply :                                          │ NO          │         0 │ NA                    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA                    │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                    │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                    │
+│ Street Lighting :                                       │ NO          │         0 │ NA                    │
+│ Community Buildings :                                   │ NO          │         0 │ NA                    │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                    │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                    │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────╯
+
+[!] Section not found: Plot Details

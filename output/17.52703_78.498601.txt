@@ -1,0 +1,95 @@
+Application No : P02200000625
+Coordinates    : 17.52703_78.498601
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                                                              │ Value                    │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                     │
+│ Plan Approval Number                                                                               │ 53465/HO/NZ/Cir-16/2     │
+│ Project Name                                                                                       │ M/S SAANVI CONSTRUCTIONS │
+│ Project Status                                                                                     │ On-Going Project         │
+│ Approved Date                                                                                      │ 20/04/2018               │
+│ Proposed Date of Completion                                                                        │ 19/04/2024               │
+│ Revised Proposed Date of Completion                                                                │ 19/04/2024               │
+│ Litigations related to the project ?                                                               │ No                       │
+│ Project Type                                                                                       │ Residential              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                      │
+│ Is the project an MSB or a High-Rise?                                                              │                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 5                   │
+│ Building Name                    │ SAANVI              │
+│ Street Name                      │ PRATHIBHA RESIDENCY │
+│ Locality                         │ OLD ALWAL           │
+│ Land mark                        │ OLD ALWAL           │
+│ State                            │ Telangana           │
+│ District                         │ Medchal-Malkajgiri  │
+│ Mandal                           │ Alwal               │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 500010              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │                           │
+│ Plot No./House No.                                                  │                           │
+│ Total Area(In sqmts)                                                │ 38891.03                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00                        │
+│ Net Area(In sqmts)                                                  │ 38891.03                  │
+│ Total Building Units (as per approved plan)                         │ 134                       │
+│ Proposed Building Units(as per agreement)                           │ 134                       │
+│ Boundaries East                                                     │ EXISTING KASIPURAM LAYOUT │
+│ Boundaries West                                                     │ NEIGHBOUR                 │
+│ Boundaries North                                                    │ OWNERS LAND IN SY NO 21   │
+│ Boundaries South                                                    │ ROAD                      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1645.17 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │        40 │ DOING     │
+│ Water Supply :                                          │ YES         │         0 │ DOING     │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │ DOING     │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ YES         │         0 │ DOING     │
+│ Community Buildings :                                   │ YES         │         0 │ DOING     │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ DOING     │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ DOING     │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

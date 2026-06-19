@@ -1,0 +1,94 @@
+Application No : P00300004516
+Coordinates    : 17.972603_79.596545
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ 3006/31746/W20/2021 │
+│ Project Name                                                                                       │ DWARAKAMAI          │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 29/03/2021          │
+│ Proposed Date of Completion                                                                        │ 29/03/2027          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────╮
+│ Field                            │ Value          │
+├──────────────────────────────────┼────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 11-24-34       │
+│ Building Name                    │ KALA NILAYAM   │
+│ Street Name                      │ MV COLONY      │
+│ Locality                         │ DESHAIPET ROAD │
+│ Land mark                        │ SURYA BAR      │
+│ State                            │ Telangana      │
+│ District                         │ Warangal Urban │
+│ Mandal                           │ Warangal       │
+│ Village/City/Town                │ MGM, Warangal  │
+│ Pin Code                         │ 506002         │
+╰──────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                          │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ NA                                             │
+│ Plot No./House No.                                                  │ 16-3-324 & 16-3-324/1                          │
+│ Total Area(In sqmts)                                                │ 1621.96                                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                              │
+│ Net Area(In sqmts)                                                  │ 1621.96                                        │
+│ Total Building Units (as per approved plan)                         │ 1                                              │
+│ Proposed Building Units(as per agreement)                           │ 1                                              │
+│ Boundaries East                                                     │ HOUSES OF T MARKANDEYA SATYANARAYANA AND OTHER │
+│ Boundaries West                                                     │ HNO 16-3-318 KBR RESIDENCY                     │
+│ Boundaries North                                                    │ ROAD AND HNO 16-3-322 16-3-321 16-3-321-1      │
+│ Boundaries South                                                    │ KVN RESIDENCY                                  │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  340.32 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA         │
+│ Water Supply :                                          │ YES         │         0 │ TO BE DONE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE DONE │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA         │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE DONE │
+│ Street Lighting :                                       │ NO          │         0 │ NA         │
+│ Community Buildings :                                   │ NO          │         0 │ NA         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE DONE │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA         │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE DONE │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P01100005944
+Coordinates    : 17.509131_78.334761
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ THE BILWA   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 04/01/2023  │
+│ Proposed Date of Completion                                                                        │ 01/01/2028  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────╮
+│ Field                            │ Value                              │
+├──────────────────────────────────┼────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 81                         │
+│ Building Name                    │ BIJJAM HOUSE                       │
+│ Street Name                      │ BNR HILLS                          │
+│ Locality                         │ JUBILEE HILLS                      │
+│ Land mark                        │ NEAR SILENT LAKE VALLEY ROAD NO 51 │
+│ State                            │ Telangana                          │
+│ District                         │ Hyderabad                          │
+│ Mandal                           │                                    │
+│ Village/City/Town                │                                    │
+│ Pin Code                         │ 500033                             │
+╰──────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 340                                                         │
+│ Plot No./House No.                                                  │ 525,526,527,528,529,530,525-A,526-A,527-A,528-A,529-A,530-A │
+│ Total Area(In sqmts)                                                │ 4683.43                                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                           │
+│ Net Area(In sqmts)                                                  │ 4683.43                                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                                           │
+│ Proposed Building Units(as per agreement)                           │ 1                                                           │
+│ Boundaries East                                                     │ 40 FEET WIDE ROAD                                           │
+│ Boundaries West                                                     │ 100 FEET WIDE ROAD                                          │
+│ Boundaries North                                                    │ 60 FEET WIDE ROAD                                           │
+│ Boundaries South                                                    │ PARK AND NEIGHBOURS LAND                                    │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3963.09 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details           │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────┤
+│ Water Supply        :                                   │ YES         │         0 │ WORK YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORK YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORK YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK YET TO START │
+│ Street Lighting :                                       │ YES         │         0 │ WORK YET TO START │
+│ Community Buildings :                                   │ NO          │         0 │ NA                │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ WORK YET TO START │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORK YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA                │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WORK YET TO START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WORK YET TO START │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ WORK YET TO START │
+│ :                                                       │ NO          │         0 │ NA                │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA                │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────╯
+
+[!] Section not found: Plot Details

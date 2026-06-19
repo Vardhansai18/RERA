@@ -1,0 +1,94 @@
+Application No : P02400010224
+Coordinates    : 17.29635026658627_78.56420589670562
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 009859/BP/HMDA/2559/SMD/2024 │
+│ Project Name                                                                                       │ RN KRISHI                    │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 08/05/2025                   │
+│ Proposed Date of Completion                                                                        │ 08/05/2028                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │ No                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 55,ROAD NO 12A │
+│ Building Name                    │ NA                     │
+│ Street Name                      │ HANUMANTH NAGAR        │
+│ Locality                         │ MEERPET                │
+│ Land mark                        │ ROAD NO 12A            │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500097                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 126/AA          │
+│ Plot No./House No.                                                  │ OPEN LAND       │
+│ Total Area(In sqmts)                                                │ 966.29          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0               │
+│ Net Area(In sqmts)                                                  │ 966.29          │
+│ Total Building Units (as per approved plan)                         │ 1               │
+│ Proposed Building Units(as per agreement)                           │ 1               │
+│ Boundaries East                                                     │ 40FT WIDE ROAD  │
+│ Boundaries West                                                     │ EXISTING LAYOUT │
+│ Boundaries North                                                    │ OTHERS LAND     │
+│ Boundaries South                                                    │ OTHERS LAND     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  241.54 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

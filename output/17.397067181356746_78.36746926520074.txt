@@ -1,0 +1,94 @@
+Application No : P02400009760
+Coordinates    : 17.397067181356746_78.36746926520074
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 012315/BP/HMDA/2736/SKP/2023 │
+│ Project Name                                                                                       │ LANSUM EL PALACIO            │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 03/06/2025                   │
+│ Proposed Date of Completion                                                                        │ 03/06/2030                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 283           │
+│ Building Name                    │ LANSUM HOUSE          │
+│ Street Name                      │ ROAD NO 78            │
+│ Locality                         │ JUBILEE HILLS         │
+│ Land mark                        │ NEAR RAMANAIDU STUDIO │
+│ State                            │ Telangana             │
+│ District                         │ Hyderabad             │
+│ Mandal                           │                       │
+│ Village/City/Town                │                       │
+│ Pin Code                         │ 500033                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NOs 179/A/1, 179/AA1/1, 179/AA2, 179/E1, 180/A, 181/AA/2, 227/A AND 228 │
+│ Plot No./House No.                                                  │                                                                            │
+│ Total Area(In sqmts)                                                │ 12140.47                                                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                          │
+│ Net Area(In sqmts)                                                  │ 12140.47                                                                   │
+│ Total Building Units (as per approved plan)                         │ 3                                                                          │
+│ Proposed Building Units(as per agreement)                           │ 3                                                                          │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                                                            │
+│ Boundaries West                                                     │ EXISTING 100 FEET WIDE ROAD                                                │
+│ Boundaries North                                                    │ PART OF LAND IN SY NOs 227 228 AND 180                                     │
+│ Boundaries South                                                    │ PROPOSED 100 FEET WIDE ROAD                                                │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 15459.1 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths           :                  │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ HMWSSB AND BORE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB          │
+│ Storm Water Drains :                                    │ YES         │         0 │                 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOT LOTS        │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RWH PITS        │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TRANSFORMER     │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

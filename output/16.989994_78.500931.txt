@@ -1,0 +1,127 @@
+Application No : P02400009561
+Coordinates    : 16.989994_78.500931
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ TLP.NO.191/2023/H   │
+│ Project Name                                                                                       │ SRK HOMES           │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 09/08/2023          │
+│ Proposed Date of Completion                                                                        │ 09/08/2025          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬─────────────╮
+│ Field             │ Value       │
+├───────────────────┼─────────────┤
+│ State             │ Telangana   │
+│ District          │ Ranga Reddy │
+│ Mandal            │ Kadthal     │
+│ Village/City/Town │ Kadthal     │
+│ Street            │ KADTHAL     │
+│ Locality          │ KADTHAL     │
+│ Pin Code          │ 509358      │
+╰───────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 3/P,4/P,9/P AND 66/P │
+│ Plot No./House No.                                                  │                      │
+│ Total Area(In sqmts)                                                │ 20355.6              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                    │
+│ Net Area(In sqmts)                                                  │ 20355.60             │
+│ Total Building Units (as per approved plan)                         │                      │
+│ Proposed Building Units(as per agreement)                           │                      │
+│ Boundaries East                                                     │ ROAD                 │
+│ Boundaries West                                                     │ OTHERS LAND          │
+│ Boundaries North                                                    │ ROAD AND OTHERS LAND │
+│ Boundaries South                                                    │ OTHERS LAND          │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  1946.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │       100 │ Completed │
+│ Water Supply :                                          │ YES         │       100 │ Completed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        85 │ Started   │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ YES         │        50 │ Started   │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        30 │ Started   │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                      508 │                                         0 │ Yes                                                                           │             26 │
+│                          1 │                      143 │                                         0 │ Yes                                                                           │             27 │
+│                          1 │                      159 │                                         0 │ Yes                                                                           │             28 │
+│                          1 │                      175 │                                         0 │ Yes                                                                           │             29 │
+│                          1 │                      190 │                                         0 │ Yes                                                                           │             30 │
+│                          1 │                      414 │                                         0 │ Yes                                                                           │             31 │
+│                          1 │                      163 │                                         0 │ Yes                                                                           │             32 │
+│                          1 │                      195 │                                         0 │ Yes                                                                           │             45 │
+│                         16 │                      123 │                                         0 │ No                                                                            │                │
+│                          7 │                      138 │                                         1 │ No                                                                            │                │
+│                          1 │                      141 │                                         0 │ No                                                                            │                │
+│                          2 │                      153 │                                         0 │ No                                                                            │                │
+│                          4 │                      163 │                                         0 │ No                                                                            │                │
+│                          8 │                      169 │                                         0 │ No                                                                            │                │
+│                          1 │                      175 │                                         0 │ No                                                                            │                │
+│                          1 │                      184 │                                         0 │ No                                                                            │                │
+│                          1 │                      180 │                                         0 │ No                                                                            │                │
+│                          1 │                      197 │                                         1 │ No                                                                            │                │
+│                          1 │                      192 │                                         0 │ No                                                                            │                │
+│                          1 │                      185 │                                         0 │ No                                                                            │                │
+│                          1 │                      245 │                                         0 │ No                                                                            │                │
+│                          1 │                      196 │                                         0 │ No                                                                            │                │
+│                          1 │                      235 │                                         0 │ No                                                                            │                │
+│                          1 │                      230 │                                         0 │ No                                                                            │                │
+│                          1 │                      312 │                                         0 │ No                                                                            │                │
+│                          2 │                      247 │                                         0 │ No                                                                            │                │
+│                          1 │                      447 │                                         0 │ No                                                                            │                │
+│                          1 │                      444 │                                         0 │ No                                                                            │                │
+│                          1 │                      341 │                                         0 │ No                                                                            │                │
+│                          1 │                      404 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

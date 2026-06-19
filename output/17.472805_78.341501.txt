@@ -1,0 +1,95 @@
+Application No : P02400005497
+Coordinates    : 17.472805_78.341501
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                                                              │ Value                         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                          │
+│ Plan Approval Number                                                                               │ 1/C20/01689/2020              │
+│ Project Name                                                                                       │ PARAMOUNT HILL COUNTY BLOCK-A │
+│ Project Status                                                                                     │ On-Going Project              │
+│ Approved Date                                                                                      │ 07/02/2020                    │
+│ Proposed Date of Completion                                                                        │ 07/02/2026                    │
+│ Revised Proposed Date of Completion                                                                │ 07/02/2026                    │
+│ Litigations related to the project ?                                                               │ No                            │
+│ Project Type                                                                                       │ Residential                   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                           │
+│ Is the project an MSB or a High-Rise?                                                              │                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 11-5-397/1               │
+│ Building Name                    │ Elegance Business Center │
+│ Street Name                      │ RED HILLS                │
+│ Locality                         │ RED HILLS                │
+│ Land mark                        │ RED HILLS                │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │ KHAIRTABAD               │
+│ Village/City/Town                │ SOMAJIGUDA               │
+│ Pin Code                         │ 500004                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO 103/PART                          │
+│ Plot No./House No.                                                  │ PLOT NOs 31A,31,32,33,38,39,40,41,41A   │
+│ Total Area(In sqmts)                                                │ 1847.60                                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                       │
+│ Net Area(In sqmts)                                                  │ 1847.60                                 │
+│ Total Building Units (as per approved plan)                         │ 1                                       │
+│ Proposed Building Units(as per agreement)                           │ 1                                       │
+│ Boundaries East                                                     │ SURVEY NO 102                           │
+│ Boundaries West                                                     │ PART OF SY NO 103 AND 60 FEET WIDE ROAD │
+│ Boundaries North                                                    │ SURVEY NO 105                           │
+│ Boundaries South                                                    │ 60 FEET WIDE ROAD AND SURVEY NO 104     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  463.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                 │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA                      │
+│ Water Supply :                                          │ YES         │         0 │ HMWSSB                  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB                  │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                      │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOT LOT AND GREEN STRIP │
+│ Street Lighting :                                       │ NO          │         0 │ NA                      │
+│ Community Buildings :                                   │ NO          │         0 │ NA                      │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                      │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                      │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RWH PITS                │
+│ Energy management :                                     │ NO          │         0 │ NA                      │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                      │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TSSPDCL                 │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                      │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────╯
+
+[!] Section not found: Plot Details

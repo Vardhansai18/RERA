@@ -1,0 +1,94 @@
+Application No : P02700006757
+Coordinates    : 18.448789_79.106305
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                                                              │ Value           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Authority Name                                                                                     │ DTCP            │
+│ Plan Approval Number                                                                               │                 │
+│ Project Name                                                                                       │ AVISHKAR BREEZE │
+│ Project Status                                                                                     │ New Project     │
+│ Approved Date                                                                                      │ 06/05/2023      │
+│ Proposed Date of Completion                                                                        │ 06/05/2026      │
+│ Litigations related to the project ?                                                               │ No              │
+│ Project Type                                                                                       │ Residential     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes             │
+│ Is the project an MSB or a High-Rise?                                                              │                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-10-310/1                │
+│ Building Name                    │ 2-10-310/1                │
+│ Street Name                      │ JYOTHINAGAR               │
+│ Locality                         │ JYOTHINAGAR               │
+│ Land mark                        │ BACK SIDE OF SIVA THEATRE │
+│ State                            │ Telangana                 │
+│ District                         │ Karimnagar                │
+│ Mandal                           │                           │
+│ Village/City/Town                │                           │
+│ Pin Code                         │ 505001                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1208                               │
+│ Plot No./House No.                                                  │ 10-2-169/8/1/A/1                   │
+│ Total Area(In sqmts)                                                │ 831.88                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 43.07                              │
+│ Net Area(In sqmts)                                                  │ 788.81                             │
+│ Total Building Units (as per approved plan)                         │ 1                                  │
+│ Proposed Building Units(as per agreement)                           │ 1                                  │
+│ Boundaries East                                                     │ PROPOSED 30 FEET WIDE ROAD         │
+│ Boundaries West                                                     │ 40 FEET WIDE ROAD                  │
+│ Boundaries North                                                    │ LAND OF ADLA ALIAS NIRANGI SARITHA │
+│ Boundaries South                                                    │ LAND OF GUNTI SANDHYA AND OTHERS   │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   373.7 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA             │
+│ Water Supply :                                          │ YES         │        65 │ WORKINPROGRESS │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        70 │ WORKINPROGRESS │
+│ Storm Water Drains :                                    │ YES         │        50 │ WORKINPROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA             │
+│ Street Lighting :                                       │ NO          │         0 │ NA             │
+│ Community Buildings :                                   │ NO          │         0 │ NA             │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA             │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA             │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        45 │ WORKINPROGRESS │
+│ Energy management :                                     │ NO          │         0 │ NA             │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA             │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        40 │ WORKINPROGRESS │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA             │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

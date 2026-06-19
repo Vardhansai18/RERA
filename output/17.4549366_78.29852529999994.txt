@@ -1,0 +1,95 @@
+Application No : P02400001024
+Coordinates    : 17.4549366_78.29852529999994
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ GHMC               │
+│ Plan Approval Number                                                                               │                    │
+│ Project Name                                                                                       │ VAJRAM ASTER HOMES │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │                    │
+│ Proposed Date of Completion                                                                        │ 30/07/2023         │
+│ Revised Proposed Date of Completion                                                                │ 30/07/2023         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                 │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-1-380/20/A/2             │
+│ Building Name                    │ SUGUNA NILAYAM             │
+│ Street Name                      │ VV GIRI NAGAR              │
+│ Locality                         │ GANDHI NAGAR               │
+│ Land mark                        │ JAGADAMABA HOSPITAL        │
+│ State                            │ Telangana                  │
+│ District                         │ Hyderabad                  │
+│ Mandal                           │ Musheerabad                │
+│ Village/City/Town                │ GANDHI NAGAR (Musheerabad) │
+│ Pin Code                         │ 500080                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────╮
+│ Field                                                               │ Value     │
+├─────────────────────────────────────────────────────────────────────┼───────────┤
+│ Sy.No/TS No.                                                        │           │
+│ Plot No./House No.                                                  │           │
+│ Total Area(In sqmts)                                                │ 29744.17  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 3266.55   │
+│ Net Area(In sqmts)                                                  │ 26477.62  │
+│ Total Building Units (as per approved plan)                         │ 59        │
+│ Proposed Building Units(as per agreement)                           │ 59        │
+│ Boundaries East                                                     │ 291P      │
+│ Boundaries West                                                     │ 314E      │
+│ Boundaries North                                                    │ 293P      │
+│ Boundaries South                                                    │ MAIN ROAD │
+╰─────────────────────────────────────────────────────────────────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  874.83 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │       100 │ COMPLETED │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ COMPLETED │
+│ Street Lighting :                                       │ YES         │       100 │ COMPLETED │
+│ Community Buildings :                                   │ YES         │       100 │ COMPLETED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ COMPLETED │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ COMPLETED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ COMPLETED │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ COMPLETED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P01100007755
+Coordinates    : 17.535895044618886_78.33419962795412
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                                                              │ Value           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Authority Name                                                                                     │ HMDA            │
+│ Plan Approval Number                                                                               │                 │
+│ Project Name                                                                                       │ SATHYA ELEGANCE │
+│ Project Status                                                                                     │ New Project     │
+│ Approved Date                                                                                      │ 28/12/2023      │
+│ Proposed Date of Completion                                                                        │ 28/12/2026      │
+│ Litigations related to the project ?                                                               │ No              │
+│ Project Type                                                                                       │ Residential     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes             │
+│ Is the project an MSB or a High-Rise?                                                              │                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-48/1          │
+│ Building Name                    │ NA              │
+│ Street Name                      │ SHANKAR NAGAR   │
+│ Locality                         │ CHANDHA NAGAR   │
+│ Land mark                        │ SERILINGAMPALLY │
+│ State                            │ Telangana       │
+│ District                         │ Hyderabad       │
+│ Mandal                           │                 │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 500050          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 128,129 & 130PARTS │
+│ Plot No./House No.                                                  │ 419 AND 420        │
+│ Total Area(In sqmts)                                                │ 489.89             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                  │
+│ Net Area(In sqmts)                                                  │ 489.89             │
+│ Total Building Units (as per approved plan)                         │ 1                  │
+│ Proposed Building Units(as per agreement)                           │ 1                  │
+│ Boundaries East                                                     │ PLOT NO 418        │
+│ Boundaries West                                                     │ 33FT WIDE ROAD     │
+│ Boundaries North                                                    │ OTHERS LAND        │
+│ Boundaries South                                                    │ 33FT ROAD          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  141.79 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │           │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │           │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

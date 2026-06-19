@@ -1,0 +1,95 @@
+Application No : P02400007089
+Coordinates    : 17.328433775789783_78.61474747870172
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ Seethams NISARGA    │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 01/05/2023          │
+│ Proposed Date of Completion                                                                        │ 01/05/2027          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 01/05/2026 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat no 504                 │
+│ Building Name                    │ Vijetha Majestic Apartments │
+│ Street Name                      │ Saleem Nagar                │
+│ Locality                         │ Malakpet                    │
+│ Land mark                        │ Farath Hospital Road        │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │                             │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500036                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 238                │
+│ Plot No./House No.                                                  │                    │
+│ Total Area(In sqmts)                                                │ 16184.96           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                  │
+│ Net Area(In sqmts)                                                  │ 16184.96           │
+│ Total Building Units (as per approved plan)                         │ 56                 │
+│ Proposed Building Units(as per agreement)                           │ 56                 │
+│ Boundaries East                                                     │ SY NO 238 PART     │
+│ Boundaries West                                                     │ SY NO 238 PART     │
+│ Boundaries North                                                    │ 40FT ROAD          │
+│ Boundaries South                                                    │ LAND OF T NARAYANA │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  957.55 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │        70 │           │
+│ Water Supply :                                          │ YES         │        70 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        70 │           │
+│ Storm Water Drains :                                    │ YES         │        60 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │        75 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        75 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

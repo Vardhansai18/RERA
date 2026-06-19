@@ -1,0 +1,94 @@
+Application No : P01100005769
+Coordinates    : 17.545729618875594_78.2626056215545
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ MAKUTA ARUNA ARCADE │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 30/12/2022          │
+│ Proposed Date of Completion                                                                        │ 30/12/2025          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Commercial          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3RD FLOOR             │
+│ Building Name                    │ CFC-IV, WLL EXCHANGE, │
+│ Street Name                      │ MINDSPACE,            │
+│ Locality                         │ MADHAPUR              │
+│ Land mark                        │ MADHAPUR              │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │                       │
+│ Village/City/Town                │                       │
+│ Pin Code                         │ 500081                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 156,157 AND 158 │
+│ Plot No./House No.                                                  │ 00              │
+│ Total Area(In sqmts)                                                │ 3732.02         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0               │
+│ Net Area(In sqmts)                                                  │ 3732.02         │
+│ Total Building Units (as per approved plan)                         │ 1               │
+│ Proposed Building Units(as per agreement)                           │ 1               │
+│ Boundaries East                                                     │ OWNERS LAND     │
+│ Boundaries West                                                     │ OWNERS LAND     │
+│ Boundaries North                                                    │ OWNERS LAND     │
+│ Boundaries South                                                    │ 66FT ROAD       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1047.46 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

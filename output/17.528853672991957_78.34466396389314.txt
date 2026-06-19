@@ -1,0 +1,97 @@
+Application No : P01100000166
+Coordinates    : 17.528853672991957_78.34466396389314
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ Empire Meadows      │
+│ Project Status                                                                                     │ On-Going Project    │
+│ Approved Date                                                                                      │ 13/03/2017          │
+│ Proposed Date of Completion                                                                        │ 01/12/2022          │
+│ Revised Proposed Date of Completion                                                                │ 01/12/2022          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 01/12/2021 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────╮
+│ Field                            │ Value                              │
+├──────────────────────────────────┼────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Sy.no.166                          │
+│ Building Name                    │ Empire Meadows                     │
+│ Street Name                      │ Sardar Patel Road                  │
+│ Locality                         │ Ameenpur                           │
+│ Land mark                        │ Adj.Sri Chaitanya IIT Boys Academy │
+│ State                            │ Telangana                          │
+│ District                         │ Sangareddy                         │
+│ Mandal                           │ AMEENPUR                           │
+│ Village/City/Town                │ AMEENAPUR                          │
+│ Pin Code                         │ 502032                             │
+╰──────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────╮
+│ Field                                                               │ Value    │
+├─────────────────────────────────────────────────────────────────────┼──────────┤
+│ Sy.No/TS No.                                                        │ 166      │
+│ Plot No./House No.                                                  │          │
+│ Total Area(In sqmts)                                                │ 29744.39 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 844.16   │
+│ Net Area(In sqmts)                                                  │ 28900.23 │
+│ Total Building Units (as per approved plan)                         │ 8        │
+│ Proposed Building Units(as per agreement)                           │ 8        │
+│ Boundaries East                                                     │ 167 166  │
+│ Boundaries West                                                     │ 166 part │
+│ Boundaries North                                                    │ 162 166  │
+│ Boundaries South                                                    │ 172 169  │
+╰─────────────────────────────────────────────────────────────────────┴──────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2553.44 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────────────────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │        70 │ Internal BT Roads                           │
+│ Water Supply :                                          │ YES         │       100 │ Municipal Water                             │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        70 │ STP Plant running                           │
+│ Storm Water Drains :                                    │ YES         │        65 │ Block wise                                  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Completed                                   │
+│ Street Lighting :                                       │ YES         │       100 │ All over project completed                  │
+│ Community Buildings :                                   │ YES         │         0 │ Proposed                                    │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ STP                                         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        70 │ Earth Pits Completed                        │
+│ Energy management :                                     │ NO          │         0 │ NA                                          │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Fire Extinguishers placed                   │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Electrical Meter Rooms block wise Completed │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                          │
+│ Elevated Garden Area :                                  │ YES         │       100 │ ForJogging                                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

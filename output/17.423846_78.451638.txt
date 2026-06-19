@@ -1,0 +1,96 @@
+Application No : P02400000229
+Coordinates    : 17.423846_78.451638
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ GHMC               │
+│ Plan Approval Number                                                                               │ 1/C17/13718/2018   │
+│ Project Name                                                                                       │ KIRANS DOYEN CREST │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │ 23/08/2018         │
+│ Proposed Date of Completion                                                                        │ 31/07/2021         │
+│ Revised Proposed Date of Completion                                                                │ 31/07/2021         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────╮
+│ Field                            │ Value                            │
+├──────────────────────────────────┼──────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 8-3-993 PLOT NO 7,6TH FLOOR │
+│ Building Name                    │ DOYEN GALAXY                     │
+│ Street Name                      │ SRINAGAR COLONY                  │
+│ Locality                         │ SRINAGAR COLONY                  │
+│ Land mark                        │ SATYA SAI NIGAMAM                │
+│ State                            │ Telangana                        │
+│ District                         │ Hyderabad                        │
+│ Mandal                           │                                  │
+│ Village/City/Town                │                                  │
+│ Pin Code                         │ 500073                           │
+╰──────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 135,136,137,138 & 140 │
+│ Plot No./House No.                                                  │ 6-3-347/10            │
+│ Total Area(In sqmts)                                                │ 1007.18               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 120.53                │
+│ Net Area(In sqmts)                                                  │ 886.64                │
+│ Total Building Units (as per approved plan)                         │ 1                     │
+│ Proposed Building Units(as per agreement)                           │ 1                     │
+│ Boundaries East                                                     │ NEIGHBOURS LAND       │
+│ Boundaries West                                                     │ 30 ROAD               │
+│ Boundaries North                                                    │ NEIGHBOURS LAND       │
+│ Boundaries South                                                    │ 30 ROAD               │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  250.63 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────────────────────────┤
+│ Internal Roads & Footpaths           :                  │ NO          │         0 │ NA                                              │
+│ Water Supply :                                          │ YES         │       100 │ WATER CONNECTION WILL BE PROVIDED ON COMPLETION │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ NA                                              │
+│ Storm Water Drains :                                    │ YES         │       100 │ NA                                              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │                                                 │
+│ Street Lighting :                                       │ NO          │         0 │ NA                                              │
+│ Community Buildings :                                   │ NO          │         0 │ NA                                              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                                              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ NA                                              │
+│ Energy management :                                     │ NO          │         0 │ NA                                              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ NA                                              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                              │
+│ Reception and Lobby :                                   │ NO          │         0 │ NA                                              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

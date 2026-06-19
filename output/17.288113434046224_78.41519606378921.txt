@@ -1,0 +1,94 @@
+Application No : P02400009910
+Coordinates    : 17.288113434046224_78.41519606378921
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │                                  │
+│ Plan Approval Number                                                                               │ 000561/GHMC/00453/SWBP/CHR1/2025 │
+│ Project Name                                                                                       │ GODREJ REGAL PAVILION            │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 16/07/2025                       │
+│ Proposed Date of Completion                                                                        │ 16/07/2030                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                               │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6th Floor               │
+│ Building Name                    │ Navayuga Vizva          │
+│ Street Name                      │ Miyapur-Gachibowli Road │
+│ Locality                         │ Gachibowli              │
+│ Land mark                        │ Navayuga Vizva          │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Serilingampally         │
+│ Village/City/Town                │ Gachi Bowli             │
+│ Pin Code                         │ 500032                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                               │ Value                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 253/P , 254 , 255 , 256/P , 259/P │
+│ Plot No./House No.                                                  │                                   │
+│ Total Area(In sqmts)                                                │ 50585.7                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2132.75                           │
+│ Net Area(In sqmts)                                                  │ 48452.95                          │
+│ Total Building Units (as per approved plan)                         │ 10                                │
+│ Proposed Building Units(as per agreement)                           │ 10                                │
+│ Boundaries East                                                     │ 60 mts Wide Road                  │
+│ Boundaries West                                                     │ Existing Building                 │
+│ Boundaries North                                                    │ Existing Building                 │
+│ Boundaries South                                                    │ 6 mts Wide Road                   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 35416.1 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────────────────────────────────┤
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Work Not Started                                   │
+│ Storm Water Drains :                                    │ YES         │         0 │ Work Not Started                                   │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Work Not Started                                   │
+│ Street Lighting :                                       │ YES         │         0 │ Work Not Started                                   │
+│ Community Buildings :                                   │ YES         │         0 │ Work Not Started                                   │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Work Not Started                                   │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Work Not Started                                   │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Work Not Started                                   │
+│ Energy management :                                     │ YES         │         0 │ Work Not Started                                   │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Work Not Started                                   │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Work Not Started                                   │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Work Not Started                                   │
+│ Internal Roads & Footpaths            :                 │ YES         │         0 │ Work Not Started                                   │
+│ Water Supply :                                          │ YES         │         0 │ Borewell and MunicipalConnection basis feasibility │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

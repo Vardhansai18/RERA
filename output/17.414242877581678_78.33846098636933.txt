@@ -1,0 +1,95 @@
+Application No : P02400006607
+Coordinates    : 17.414242877581678_78.33846098636933
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                                                              │ Value             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Authority Name                                                                                     │ HMDA              │
+│ Plan Approval Number                                                                               │                   │
+│ Project Name                                                                                       │ PRESTIGE SKY TECH │
+│ Project Status                                                                                     │ On-Going Project  │
+│ Approved Date                                                                                      │ 16/12/2020        │
+│ Proposed Date of Completion                                                                        │ 16/12/2026        │
+│ Revised Proposed Date of Completion                                                                │ 16/12/2026        │
+│ Litigations related to the project ?                                                               │ No                │
+│ Project Type                                                                                       │ Commercial        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes               │
+│ Is the project an MSB or a High-Rise?                                                              │                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-472/D/4/34  │
+│ Building Name                    │ Merchant Towers │
+│ Street Name                      │ Road No 4       │
+│ Locality                         │ Banjara Hills   │
+│ Land mark                        │ GVK One Mall    │
+│ State                            │ Telangana       │
+│ District                         │ Hyderabad       │
+│ Mandal                           │                 │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 500034          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                               │ Value                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 332 & 333                         │
+│ Plot No./House No.                                                  │                                   │
+│ Total Area(In sqmts)                                                │ 30781.27                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                 │
+│ Net Area(In sqmts)                                                  │ 30781.27                          │
+│ Total Building Units (as per approved plan)                         │ 1                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                 │
+│ Boundaries East                                                     │ Sy No 334 and 335                 │
+│ Boundaries West                                                     │ Part of land in Sy No 332 and 333 │
+│ Boundaries North                                                    │ Continental Hospital              │
+│ Boundaries South                                                    │ 30m Road                          │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   19846 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │        90 │           │
+│ Water Supply :                                          │ YES         │        80 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        80 │           │
+│ Storm Water Drains :                                    │ YES         │        90 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        55 │           │
+│ Street Lighting :                                       │ YES         │        60 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        50 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        50 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        80 │           │
+│ Energy management :                                     │ YES         │        80 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        90 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │        60 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

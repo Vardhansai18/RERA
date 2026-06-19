@@ -1,0 +1,95 @@
+Application No : P01100007748
+Coordinates    : 17.48352752974531_78.17373867247308
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                   │
+│ Plan Approval Number                                                                               │                        │
+│ Project Name                                                                                       │ BHAVANAS VENKY ESTATES │
+│ Project Status                                                                                     │ On-Going Project       │
+│ Approved Date                                                                                      │ 11/04/2023             │
+│ Proposed Date of Completion                                                                        │ 11/04/2026             │
+│ Revised Proposed Date of Completion                                                                │ 11/04/2026             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                     │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 93                 │
+│ Building Name                    │ Venky Residence    │
+│ Street Name                      │ Street No:4        │
+│ Locality                         │ Balaji Nagar       │
+│ Land mark                        │ Srirama Temple     │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Bachupally         │
+│ Village/City/Town                │ Nizampet           │
+│ Pin Code                         │ 500090             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 275 PART           │
+│ Plot No./House No.                                                  │                    │
+│ Total Area(In sqmts)                                                │ 12266.66           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                  │
+│ Net Area(In sqmts)                                                  │ 12266.66           │
+│ Total Building Units (as per approved plan)                         │ 65                 │
+│ Proposed Building Units(as per agreement)                           │ 65                 │
+│ Boundaries East                                                     │ 10 METERS ROAD     │
+│ Boundaries West                                                     │ NEIGHBOURS LAND    │
+│ Boundaries North                                                    │ SHANKARAPALLY ROAD │
+│ Boundaries South                                                    │ 12 METERS ROAD     │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  501.67 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ 0         │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ YES         │         0 │ 0         │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0         │
+│ Street Lighting :                                       │ YES         │         0 │ 0         │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ 0         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200001308
+Coordinates    : 17.532733_78.48046
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │ 020725/MED/R1/U6/HM │
+│ Project Name                                                                                       │ BECCUN LIFE STYLE   │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 02/07/2019          │
+│ Proposed Date of Completion                                                                        │ 30/06/2025          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 102                  │
+│ Building Name                    │ MODEL HOUSE          │
+│ Street Name                      │ SAI BABA TEMPLE ROAD │
+│ Locality                         │ PUNJAGUTTA           │
+│ Land mark                        │ DWARAKAPURI          │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │ KHAIRTABAD           │
+│ Village/City/Town                │ PUNJAGUTTA           │
+│ Pin Code                         │ 500082               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 105/A             │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 10107.38          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 377.31            │
+│ Net Area(In sqmts)                                                  │ 9730.07           │
+│ Total Building Units (as per approved plan)                         │ 5                 │
+│ Proposed Building Units(as per agreement)                           │ 5                 │
+│ Boundaries East                                                     │ CTS NO            │
+│ Boundaries West                                                     │ ROAD WIDTH 6 MTS  │
+│ Boundaries North                                                    │ ROAD WIDTH 12 MTS │
+│ Boundaries South                                                    │ CTS NO            │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4839.14 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

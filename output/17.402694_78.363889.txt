@@ -1,0 +1,94 @@
+Application No : P02400008156
+Coordinates    : 17.402694_78.363889
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ Marvel      │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 15/12/2023  │
+│ Proposed Date of Completion                                                                        │ 15/12/2028  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No 301               │
+│ Building Name                    │ Pavani Encrore            │
+│ Street Name                      │ Nanakramguda Service Road │
+│ Locality                         │ Puppalguda                │
+│ Land mark                        │ Ratnadeep Supermarket     │
+│ State                            │ Telangana                 │
+│ District                         │ Ranga Reddy               │
+│ Mandal                           │ Gandipet                  │
+│ Village/City/Town                │ Puppalguda                │
+│ Pin Code                         │ 500089                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 198,386,387        │
+│ Plot No./House No.                                                  │                    │
+│ Total Area(In sqmts)                                                │ 17099.41           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                  │
+│ Net Area(In sqmts)                                                  │ 17099.41           │
+│ Total Building Units (as per approved plan)                         │ 2                  │
+│ Proposed Building Units(as per agreement)                           │ 2                  │
+│ Boundaries East                                                     │ Survey No 198      │
+│ Boundaries West                                                     │ Survey No 387      │
+│ Boundaries North                                                    │ Survey No 386      │
+│ Boundaries South                                                    │ Survey No 386 part │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   14931 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ WORKNOTSTARTED │
+│ Water Supply :                                          │ YES         │         0 │ WORKNOTSTARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORKNOTSTARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORKNOTSTARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORKNOTSTARTED │
+│ Street Lighting :                                       │ YES         │         0 │ WORKNOTSTARTED │
+│ Community Buildings :                                   │ YES         │         0 │ WORKNOTSTARTED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ WORKNOTSTARTED │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ WORKNOTSTARTED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORKNOTSTARTED │
+│ Energy management :                                     │ YES         │         0 │ WORKNOTSTARTED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WORKNOTSTARTED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WORKNOTSTARTED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ WORKNOTSTARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

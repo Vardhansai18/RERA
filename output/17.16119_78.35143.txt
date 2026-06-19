@@ -1,0 +1,95 @@
+Application No : P02400010188
+Coordinates    : 17.16119_78.35143
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │ 0006/TKJL/SWBP/2025 │
+│ Project Name                                                                                       │ VAARAHI HEIGHTS     │
+│ Project Status                                                                                     │ On-Going Project    │
+│ Approved Date                                                                                      │ 05/08/2025          │
+│ Proposed Date of Completion                                                                        │ 29/02/2028          │
+│ Revised Proposed Date of Completion                                                                │ 29/02/2028          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │ No                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────╮
+│ Field                            │ Value             │
+├──────────────────────────────────┼───────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 406, 11-13-1181/3 │
+│ Building Name                    │ VAISHNOVI TNR     │
+│ Street Name                      │ VASAVI COLONY     │
+│ Locality                         │ SAROORNAGAR       │
+│ Land mark                        │ SAROORNAGAR       │
+│ State                            │ Telangana         │
+│ District                         │ Hyderabad         │
+│ Mandal                           │                   │
+│ Village/City/Town                │                   │
+│ Pin Code                         │ 500035            │
+╰──────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────╮
+│ Field                                                               │ Value                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 338                         │
+│ Plot No./House No.                                                  │ 119.120.121.130.131 AND 132 │
+│ Total Area(In sqmts)                                                │ 903                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                           │
+│ Net Area(In sqmts)                                                  │ 903.00                      │
+│ Total Building Units (as per approved plan)                         │ 1                           │
+│ Proposed Building Units(as per agreement)                           │ 1                           │
+│ Boundaries East                                                     │ 30FT WIDE ROAD              │
+│ Boundaries West                                                     │ 30FT IDE ROAD               │
+│ Boundaries North                                                    │ PLOT NO 122 AND 129         │
+│ Boundaries South                                                    │ PLOT NO 118 AND 133         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  210.82 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ HMW       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        26 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TSSPDCL   │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

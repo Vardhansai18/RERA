@@ -1,0 +1,95 @@
+Application No : P02400000967
+Coordinates    : 17.45732353501102_78.3620807072898
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │ 1/C20/00435/2022    │
+│ Project Name                                                                                       │ BOLLINENI BION      │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 14/06/2019          │
+│ Proposed Date of Completion                                                                        │ 13/06/2026          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 13/06/2025 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-502/1 A          │
+│ Building Name                    │ JIVI Towers          │
+│ Street Name                      │ Road No. 7           │
+│ Locality                         │ Banjara Hills        │
+│ Land mark                        │ Behind Gemini Office │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500034               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 42(P), 43, 44(P), 45, 46, 47, 54, 55, 56, 57& 75(P) │
+│ Plot No./House No.                                                  │                                                     │
+│ Total Area(In sqmts)                                                │ 35044.52                                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 349.36                                              │
+│ Net Area(In sqmts)                                                  │ 34695.16                                            │
+│ Total Building Units (as per approved plan)                         │ 3                                                   │
+│ Proposed Building Units(as per agreement)                           │ 3                                                   │
+│ Boundaries East                                                     │ PRIVATE PROPERTY                                    │
+│ Boundaries West                                                     │ PRIVATE PROPERTY                                    │
+│ Boundaries North                                                    │ PRIVATE PROPERTY                                    │
+│ Boundaries South                                                    │ 30M WIDE ROAD                                       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   18699 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │        60 │           │
+│ Water Supply :                                          │ YES         │        90 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │           │
+│ Storm Water Drains :                                    │ YES         │        60 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        50 │           │
+│ Street Lighting :                                       │ YES         │        60 │           │
+│ Community Buildings :                                   │ YES         │        65 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        50 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        50 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        60 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        90 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

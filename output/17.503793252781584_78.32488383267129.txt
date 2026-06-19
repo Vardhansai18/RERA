@@ -1,0 +1,94 @@
+Application No : P02400007005
+Coordinates    : 17.503793252781584_78.32488383267129
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                             │
+│ Plan Approval Number                                                                               │                                  │
+│ Project Name                                                                                       │ RAGHAVENDRAs PANCHAJANYA HEIGHTS │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 19/08/2023                       │
+│ Proposed Date of Completion                                                                        │ 19/08/2028                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3-6-475/3/1          │
+│ Building Name                    │ Kalpavruksha Estates │
+│ Street Name                      │ Himayatnagar         │
+│ Locality                         │ Himayatnagar         │
+│ Land mark                        │ Himayatnagar         │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500029               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                               │ Value       │
+├─────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Sy.No/TS No.                                                        │ 268 AND 269 │
+│ Plot No./House No.                                                  │ 4           │
+│ Total Area(In sqmts)                                                │ 9146.15     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0           │
+│ Net Area(In sqmts)                                                  │ 9146.15     │
+│ Total Building Units (as per approved plan)                         │ 1           │
+│ Proposed Building Units(as per agreement)                           │ 1           │
+│ Boundaries East                                                     │ OTHERS LAND │
+│ Boundaries West                                                     │ PLOT NO 3   │
+│ Boundaries North                                                    │ 100FT ROAD  │
+│ Boundaries South                                                    │ OTHERS LAND │
+╰─────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4765.23 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

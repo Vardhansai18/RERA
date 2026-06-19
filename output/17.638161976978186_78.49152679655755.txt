@@ -1,0 +1,94 @@
+Application No : P02200002123
+Coordinates    : 17.638161976978186_78.49152679655755
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 015178/MED/R1/U6/HMD │
+│ Project Name                                                                                       │ MAHESHWARI ENCLAVE   │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 29/11/2018           │
+│ Proposed Date of Completion                                                                        │ 17/07/2021           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 29-1442/20/3         │
+│ Building Name                    │ KAKATIYA NAGAR       │
+│ Street Name                      │ NEREDMET             │
+│ Locality                         │ TIRUMALAGIRI         │
+│ Land mark                        │ NEAR ABHISHEK TOWERS │
+│ State                            │ Telangana            │
+│ District                         │ Medchal-Malkajgiri   │
+│ Mandal                           │ Malkajgiri           │
+│ Village/City/Town                │ Rk Puram             │
+│ Pin Code                         │ 500056               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 91(P),92,93,152(P),159,160,161,162,163(P),164,165,167,168/1,168/2,169,170,171 │
+│ Plot No./House No.                                                  │ 13 AND 14                                                                     │
+│ Total Area(In sqmts)                                                │ 627.05                                                                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                             │
+│ Net Area(In sqmts)                                                  │ 627.05                                                                        │
+│ Total Building Units (as per approved plan)                         │ 1                                                                             │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                             │
+│ Boundaries East                                                     │ PLOT NO 23 AND 24                                                             │
+│ Boundaries West                                                     │ ROAD                                                                          │
+│ Boundaries North                                                    │ PLOT NO 12                                                                    │
+│ Boundaries South                                                    │ PLOT NO 15                                                                    │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  162.99 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA                  │
+│ Water Supply :                                          │ YES         │        70 │ Work under progress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        70 │ Work under progress │
+│ Storm Water Drains :                                    │ YES         │        60 │ Work under progress │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        80 │ Work under progress │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        80 │ Work under progress │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        60 │ Work under progress │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

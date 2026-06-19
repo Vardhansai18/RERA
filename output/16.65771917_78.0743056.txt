@@ -1,0 +1,110 @@
+Application No : P01400009121
+Coordinates    : 16.65771917_78.0743056
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ GANESH ENCLAVE      │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 09/02/2023          │
+│ Proposed Date of Completion                                                                        │ 09/02/2025          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬──────────────╮
+│ Field             │ Value        │
+├───────────────────┼──────────────┤
+│ State             │ Telangana    │
+│ District          │ Mahabubnagar │
+│ Mandal            │ Bhoothpur    │
+│ Village/City/Town │ Kothamolgara │
+│ Street            │ KOTHAMOGARA  │
+│ Locality          │ KOTHAMOLGARA │
+│ Pin Code          │ 509382       │
+╰───────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 274/AA/2,274/E1/2,274/E/2,274/EE/2,274/U/2,276/AA,276/AA1,276/E,276/EE,276/U,27/DHA/2 │
+│ Plot No./House No.                                                  │                                                                                       │
+│ Total Area(In sqmts)                                                │ 4043.59                                                                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                     │
+│ Net Area(In sqmts)                                                  │ 4043.59                                                                               │
+│ Total Building Units (as per approved plan)                         │                                                                                       │
+│ Proposed Building Units(as per agreement)                           │                                                                                       │
+│ Boundaries East                                                     │ OTHERS LAND                                                                           │
+│ Boundaries West                                                     │ 60 FEET ROAD                                                                          │
+│ Boundaries North                                                    │ 100 FEET ROAD                                                                         │
+│ Boundaries South                                                    │ OTHERS LAND                                                                           │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  593.55 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        15 │                 │
+│ Water Supply :                                          │ YES         │         0 │ YET TO BE START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO BE START │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO BE START │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO BE START │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO BE START │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                   239.34 │                                         0 │ No                                                                            │                │
+│                          1 │                   196.55 │                                         0 │ No                                                                            │                │
+│                          1 │                   270.95 │                                         0 │ No                                                                            │                │
+│                          1 │                   258.59 │                                         0 │ No                                                                            │                │
+│                          1 │                   260.81 │                                         0 │ No                                                                            │                │
+│                          1 │                   330.96 │                                         0 │ No                                                                            │                │
+│                          1 │                   262.71 │                                         0 │ No                                                                            │                │
+│                          1 │                    92.13 │                                         0 │ Yes                                                                           │              8 │
+│                          1 │                   256.65 │                                         0 │ No                                                                            │                │
+│                          1 │                    92.13 │                                         0 │ Yes                                                                           │             10 │
+│                          1 │                   240.97 │                                         0 │ No                                                                            │                │
+│                          1 │                    92.13 │                                         0 │ Yes                                                                           │             12 │
+│                          1 │                   145.08 │                                         0 │ Yes                                                                           │             13 │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

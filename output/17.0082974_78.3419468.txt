@@ -1,0 +1,122 @@
+Application No : P02400003480
+Coordinates    : 17.0082974_78.3419468
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ DTCP                 │
+│ Plan Approval Number                                                                               │ TLP.No.07/2020/DTCPO │
+│ Project Name                                                                                       │ RAINBOW CITY         │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 23/09/2020           │
+│ Proposed Date of Completion                                                                        │ 09/03/2022           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Plotted Development  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬──────────────────────────╮
+│ Field             │ Value                    │
+├───────────────────┼──────────────────────────┤
+│ State             │ Telangana                │
+│ District          │ Ranga Reddy              │
+│ Mandal            │ Keshampet                │
+│ Village/City/Town │ Alwal                    │
+│ Street            │ SHADNAGER TO KARTAL ROAD │
+│ Locality          │ THULAVANI GADDA          │
+│ Pin Code          │ 509408                   │
+╰───────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 46/A/E                             │
+│ Plot No./House No.                                                  │                                    │
+│ Total Area(In sqmts)                                                │ 7992                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                  │
+│ Net Area(In sqmts)                                                  │ 7992.00                            │
+│ Total Building Units (as per approved plan)                         │                                    │
+│ Proposed Building Units(as per agreement)                           │                                    │
+│ Boundaries East                                                     │ VILLAGE SHIVARU HOUSES             │
+│ Boundaries West                                                     │ 60 FEET ROAD SHADNAGER TO KESAMPET │
+│ Boundaries North                                                    │ PART OF VENDOR LAND                │
+│ Boundaries South                                                    │ 33 FEET VILLAGE ROAD               │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │     708 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │       100 │           │
+│ Water Supply :                                          │ YES         │       100 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │           │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │           │
+│ Street Lighting :                                       │ YES         │       100 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                      201 │                                        00 │ No                                                                            │                │
+│                          1 │                      198 │                                        00 │ No                                                                            │                │
+│                          1 │                      188 │                                        00 │ No                                                                            │                │
+│                          1 │                      139 │                                        00 │ No                                                                            │                │
+│                          1 │                      158 │                                        00 │ Yes                                                                           │              5 │
+│                          1 │                      188 │                                         0 │ Yes                                                                           │              6 │
+│                          1 │                      188 │                                        00 │ Yes                                                                           │              7 │
+│                          1 │                      169 │                                        00 │ Yes                                                                           │              8 │
+│                          1 │                      205 │                                        00 │ No                                                                            │                │
+│                          1 │                      219 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      148 │                                        00 │ No                                                                            │                │
+│                          1 │                      140 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      137 │                                        00 │ No                                                                            │                │
+│                          1 │                      254 │                                        00 │ No                                                                            │                │
+│                          1 │                      231 │                                        00 │ No                                                                            │                │
+│                          1 │                      209 │                                        00 │ No                                                                            │                │
+│                          1 │                      187 │                                        00 │ No                                                                            │                │
+│                          1 │                      179 │                                        00 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

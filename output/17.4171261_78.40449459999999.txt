@@ -1,0 +1,94 @@
+Application No : P02500003691
+Coordinates    : 17.4171261_78.40449459999999
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                         │
+│ Plan Approval Number                                                                               │                                              │
+│ Project Name                                                                                       │ FUJI AND PARAMOUNT                           │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 24/01/2020                                   │
+│ Proposed Date of Completion                                                                        │ 23/01/2026                                   │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                           │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────╮
+│ Field                            │ Value         │
+├──────────────────────────────────┼───────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 1335  │
+│ Building Name                    │ NA            │
+│ Street Name                      │ ROAD NO 45    │
+│ Locality                         │ JUBILEE HILLS │
+│ Land mark                        │ JUBILEE HILLS │
+│ State                            │ Telangana     │
+│ District                         │ Hyderabad     │
+│ Mandal                           │               │
+│ Village/City/Town                │               │
+│ Pin Code                         │ 500033        │
+╰──────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 403 /PART OF SHAIKPET │
+│ Plot No./House No.                                                  │                       │
+│ Total Area(In sqmts)                                                │ 19285.80              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                     │
+│ Net Area(In sqmts)                                                  │ 19285.80              │
+│ Total Building Units (as per approved plan)                         │ 2                     │
+│ Proposed Building Units(as per agreement)                           │ 2                     │
+│ Boundaries East                                                     │ ROAD                  │
+│ Boundaries West                                                     │ OTHERS LAND           │
+│ Boundaries North                                                    │ OTHERS LAND           │
+│ Boundaries South                                                    │ OTHERS LAND           │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2347.26 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths          :                   │ YES         │         0 │ TO BE STARTED │
+│ Water Supply :                                          │ YES         │         0 │ TO BE STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE STARTED │
+│ Street Lighting :                                       │ YES         │         0 │ TO BE STARTED │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE STARTED │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ TO BE STARTED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE STARTED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200009290
+Coordinates    : 17.451747_78.424302
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│ Field                                                                                              │ Value          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Authority Name                                                                                     │ GHMC           │
+│ Plan Approval Number                                                                               │ TS/061307/2024 │
+│ Project Name                                                                                       │ VENSAI NIVAS   │
+│ Project Status                                                                                     │ New Project    │
+│ Approved Date                                                                                      │ 18/01/2025     │
+│ Proposed Date of Completion                                                                        │ 18/01/2028     │
+│ Litigations related to the project ?                                                               │ No             │
+│ Project Type                                                                                       │ Residential    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No             │
+│ Is the project an MSB or a High-Rise?                                                              │                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────────╮
+│ Field                            │ Value                                │
+├──────────────────────────────────┼──────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-3-169/32                           │
+│ Building Name                    │ SRI SAI NILAYAM                      │
+│ Street Name                      │ SIDDHARTHA NAGAR                     │
+│ Locality                         │ SIDDARTHA NAGAR                      │
+│ Land mark                        │ Siddhartha Nagar Welfare Association │
+│ State                            │ Telangana                            │
+│ District                         │ Hyderabad                            │
+│ Mandal                           │                                      │
+│ Village/City/Town                │                                      │
+│ Pin Code                         │ 500038                               │
+╰──────────────────────────────────┴──────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 31 Old Survey No 129 │
+│ Plot No./House No.                                                  │                      │
+│ Total Area(In sqmts)                                                │ 3153.89              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                    │
+│ Net Area(In sqmts)                                                  │ 3153.89              │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ Road                 │
+│ Boundaries West                                                     │ Others               │
+│ Boundaries North                                                    │ Exiting Building     │
+│ Boundaries South                                                    │ Existing Building    │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1255.22 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Community Buildings        :                            │ YES         │        40 │                 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │                 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET NOT STARTED │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET NOT STARTED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ YET NOT STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET NOT STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET NOT STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET NOT STARTED │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

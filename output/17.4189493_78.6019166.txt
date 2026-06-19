@@ -1,0 +1,98 @@
+Application No : P02200007319
+Coordinates    : 17.4189493_78.6019166
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ Park Edge   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 10/10/2023  │
+│ Proposed Date of Completion                                                                        │ 10/10/2028  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4                   │
+│ Building Name                    │ Road No 12          │
+│ Street Name                      │ Swaroopnagar Colony │
+│ Locality                         │ Uppal               │
+│ Land mark                        │ Swaroopnagar Colony │
+│ State                            │ Telangana           │
+│ District                         │ Medchal-Malkajgiri  │
+│ Mandal                           │ Uppal               │
+│ Village/City/Town                │ Uppal               │
+│ Pin Code                         │ 500039              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 72/P, as per patta passbook 72/KA, 72/KHA and 72/GA │
+│ Plot No./House No.                                                  │ OPEN LAND                                           │
+│ Total Area(In sqmts)                                                │ 6280.83                                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                   │
+│ Net Area(In sqmts)                                                  │ 6280.83                                             │
+│ Total Building Units (as per approved plan)                         │ 1                                                   │
+│ Proposed Building Units(as per agreement)                           │ 1                                                   │
+│ Boundaries East                                                     │ NEIGHBOUR LAND                                      │
+│ Boundaries West                                                     │ NEIGHBOUR LAND                                      │
+│ Boundaries North                                                    │ 12M ROAD                                            │
+│ Boundaries South                                                    │ FOREST LAND                                         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2685.64 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths                      :       │ YES         │        74 │ InProgress │
+│ Water Supply :                                          │ YES         │        75 │ InProgress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        98 │ InProgress │
+│ Storm Water Drains :                                    │ YES         │        65 │ InProgress │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WillDO     │
+│ Street Lighting :                                       │ YES         │         0 │ WillDO     │
+│ Community Buildings :                                   │ YES         │        85 │ InProgress │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        59 │ InProgress │
+│ Solid Waste Management And Disposal :                   │ YES         │        42 │ InProgress │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        19 │ InProgress │
+│ Energy management :                                     │ YES         │        20 │ InProgress │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        25 │ InProgress │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        60 │ InProgress │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA         │
+│ Gym :                                                   │ YES         │         0 │ WillDO     │
+│ Indoor Games :                                          │ YES         │         0 │ WillDO     │
+│ Creche :                                                │ YES         │         0 │ WillDO     │
+│ Banquet Hall :                                          │ YES         │         0 │ WillDO     │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

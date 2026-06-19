@@ -1,0 +1,137 @@
+Application No : P02500001838
+Coordinates    : 17.5098538_78.24476670000001
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                                                              │ Value                           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                            │
+│ Plan Approval Number                                                                               │                                 │
+│ Project Name                                                                                       │ GACHIBOWLI PARADISE PHASE - III │
+│ Project Status                                                                                     │ On-Going Project                │
+│ Approved Date                                                                                      │ 25/10/2019                      │
+│ Proposed Date of Completion                                                                        │ 30/10/2020                      │
+│ Revised Proposed Date of Completion                                                                │ 30/10/2020                      │
+│ Litigations related to the project ?                                                               │ No                              │
+│ Project Type                                                                                       │ Plotted Development             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                              │
+│ Is the project an MSB or a High-Rise?                                                              │                                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-3-214/19/GB   │
+│ Building Name                    │ PLOT 19         │
+│ Street Name                      │ SRINIVASA NAGAR │
+│ Locality                         │ HYDERABAD       │
+│ Land mark                        │ NO              │
+│ State                            │ Telangana       │
+│ District                         │ Hyderabad       │
+│ Mandal                           │                 │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 500038          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────╮
+│ Field                                                               │ Value                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 675/P, 676P, 677P ,678P, 679P, 686P ,687P │
+│ Plot No./House No.                                                  │                                           │
+│ Total Area(In sqmts)                                                │ 13134.86                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1165.70                                   │
+│ Net Area(In sqmts)                                                  │ 11969.16                                  │
+│ Total Building Units (as per approved plan)                         │                                           │
+│ Proposed Building Units(as per agreement)                           │                                           │
+│ Boundaries East                                                     │ SRR FORTUNE INFRA PHASE IV EXTENTION      │
+│ Boundaries West                                                     │ NALA                                      │
+│ Boundaries North                                                    │ SRR FORTUNE INFRA PHASE IV EXT            │
+│ Boundaries South                                                    │ SRR FORTUNE INFRA PHASE IV EXT            │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1780.12 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        75 │ WORK IN PROGRESS │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLTED         │
+│ Storm Water Drains :                                    │ YES         │         0 │ NOT STARTED      │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA               │
+│ Street Lighting :                                       │ YES         │        75 │ WORK IN PROGRESS │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE COMMENCED  │
+│ Energy management :                                     │ NO          │         0 │ NA               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ TO BE COMMENCED  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE COMMENCED  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+│ LandScaping and Tree Planting :                         │ YES         │           │ Tobecommenced    │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                      240 │                                         1 │ No                                                                            │                │
+│                          1 │                      204 │                                         1 │ No                                                                            │                │
+│                          1 │                      204 │                                         1 │ No                                                                            │                │
+│                          1 │                      204 │                                         1 │ No                                                                            │                │
+│                          1 │                      298 │                                         1 │ No                                                                            │                │
+│                          1 │                      399 │                                         1 │ No                                                                            │                │
+│                          1 │                      200 │                                         1 │ Yes                                                                           │              7 │
+│                          1 │                      200 │                                         1 │ Yes                                                                           │              8 │
+│                          1 │                      200 │                                         1 │ Yes                                                                           │              9 │
+│                          1 │                      200 │                                         1 │ Yes                                                                           │             10 │
+│                          1 │                      179 │                                         1 │ Yes                                                                           │             11 │
+│                          1 │                      178 │                                         1 │ Yes                                                                           │             12 │
+│                          1 │                      153 │                                         1 │ Yes                                                                           │             13 │
+│                          1 │                      204 │                                         1 │ Yes                                                                           │             14 │
+│                          1 │                      258 │                                         1 │ Yes                                                                           │             15 │
+│                          1 │                      178 │                                         1 │ Yes                                                                           │             16 │
+│                          1 │                      179 │                                         1 │ Yes                                                                           │             17 │
+│                          1 │                      265 │                                         1 │ No                                                                            │                │
+│                          1 │                      242 │                                         1 │ No                                                                            │                │
+│                          1 │                      371 │                                         1 │ No                                                                            │                │
+│                          1 │                      293 │                                         1 │ No                                                                            │                │
+│                          1 │                      253 │                                         1 │ No                                                                            │                │
+│                          1 │                      268 │                                         1 │ No                                                                            │                │
+│                          1 │                      304 │                                         1 │ No                                                                            │                │
+│                          1 │                      307 │                                         1 │ No                                                                            │                │
+│                          1 │                      200 │                                         1 │ No                                                                            │                │
+│                          1 │                      200 │                                         1 │ No                                                                            │                │
+│                          1 │                      305 │                                         1 │ No                                                                            │                │
+│                          1 │                      329 │                                         1 │ No                                                                            │                │
+│                          1 │                      200 │                                         1 │ No                                                                            │                │
+│                          1 │                      330 │                                         1 │ No                                                                            │                │
+│                          1 │                      360 │                                         1 │ No                                                                            │                │
+│                          1 │                      663 │                                         1 │ No                                                                            │                │
+│                          1 │                      333 │                                         1 │ No                                                                            │                │
+│                          1 │                      513 │                                         1 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

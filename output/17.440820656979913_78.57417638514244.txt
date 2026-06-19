@@ -1,0 +1,95 @@
+Application No : P02200000611
+Coordinates    : 17.440820656979913_78.57417638514244
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ ADITYA HEIGHTS   │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 12/01/2017       │
+│ Proposed Date of Completion                                                                        │ 12/01/2023       │
+│ Revised Proposed Date of Completion                                                                │ 12/01/2023       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4-7-19/21          │
+│ Building Name                    │ NA                 │
+│ Street Name                      │ RAGHAVENDRA NAGAR  │
+│ Locality                         │ NACHARAM           │
+│ Land mark                        │ NACHARAM           │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Uppal              │
+│ Village/City/Town                │ Nacharam           │
+│ Pin Code                         │ 500076             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                               │ Value               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Sy.No/TS No.                                                        │ 111 AND 116         │
+│ Plot No./House No.                                                  │ 152                 │
+│ Total Area(In sqmts)                                                │ 603.77              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                   │
+│ Net Area(In sqmts)                                                  │ 603.77              │
+│ Total Building Units (as per approved plan)                         │ 1                   │
+│ Proposed Building Units(as per agreement)                           │ 1                   │
+│ Boundaries East                                                     │ PLOT NO 153 AND 154 │
+│ Boundaries West                                                     │ PLOT NO 151         │
+│ Boundaries North                                                    │ PLOT NO 157         │
+│ Boundaries South                                                    │ 30 FEET WIDE ROAD   │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  137.12 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │       100 │ COMPLETED │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ COMPLETED │
+│ Street Lighting :                                       │ YES         │       100 │ COMPLETED │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ COMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

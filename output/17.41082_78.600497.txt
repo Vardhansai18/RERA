@@ -1,0 +1,94 @@
+Application No : P02200009330
+Coordinates    : 17.41082_78.600497
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                                                              │ Value                         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                          │
+│ Plan Approval Number                                                                               │ 001743/BP/DTCP/3036/0001/2024 │
+│ Project Name                                                                                       │ MEGHA SREEVENAM BLOCK-A       │
+│ Project Status                                                                                     │ New Project                   │
+│ Approved Date                                                                                      │ 02/07/2024                    │
+│ Proposed Date of Completion                                                                        │ 02/07/2027                    │
+│ Litigations related to the project ?                                                               │ No                            │
+│ Project Type                                                                                       │ Residential                   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                           │
+│ Is the project an MSB or a High-Rise?                                                              │                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────────╮
+│ Field                            │ Value                               │
+├──────────────────────────────────┼─────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H No 2-2-46/1/203, Plot No 140, 141 │
+│ Building Name                    │ Navya Lake View Apartments          │
+│ Street Name                      │ Arunodaya Colony                    │
+│ Locality                         │ Nagole                              │
+│ Land mark                        │ Road No 9                           │
+│ State                            │ Telangana                           │
+│ District                         │ Medchal-Malkajgiri                  │
+│ Mandal                           │ Uppal                               │
+│ Village/City/Town                │ Nagole                              │
+│ Pin Code                         │ 500068                              │
+╰──────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                               │ Value                                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 42 & 41                                      │
+│ Plot No./House No.                                                  │ 33, 32/1 PARTS. 32 PART, 50 PART AND 51 PART │
+│ Total Area(In sqmts)                                                │ 633.29                                       │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                            │
+│ Net Area(In sqmts)                                                  │ 633.29                                       │
+│ Total Building Units (as per approved plan)                         │ 1                                            │
+│ Proposed Building Units(as per agreement)                           │ 1                                            │
+│ Boundaries East                                                     │ Plot Nos 51 part and 32 part                 │
+│ Boundaries West                                                     │ 12                                           │
+│ Boundaries North                                                    │ Plot nos 34 and 50                           │
+│ Boundaries South                                                    │ Plot no 32 Part                              │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  145.72 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │           │ yet to be start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │ yet to be start │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │ yet to be start │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA              │
+│ Energy management :                                     │ YES         │           │ yet to be start │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

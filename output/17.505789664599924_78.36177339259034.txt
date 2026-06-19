@@ -1,0 +1,96 @@
+Application No : P02400002550
+Coordinates    : 17.505789664599924_78.36177339259034
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │ 1/C21/07931/2020    │
+│ Project Name                                                                                       │ MSR S SERENE CITY   │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 23/07/2020          │
+│ Proposed Date of Completion                                                                        │ 22/12/2024          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 23/12/2023 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-48/284              │
+│ Building Name                    │ First Floor           │
+│ Street Name                      │ Urdu University Road, │
+│ Locality                         │ Telecom Nagar         │
+│ Land mark                        │ Gachbowli             │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │ Serilingampally       │
+│ Village/City/Town                │ Gachi Bowli           │
+│ Pin Code                         │ 500032                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 198/2/AA AND 205//2/AA │
+│ Plot No./House No.                                                  │ 1-71/1                 │
+│ Total Area(In sqmts)                                                │ 4869.90                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 963.39                 │
+│ Net Area(In sqmts)                                                  │ 3906.51                │
+│ Total Building Units (as per approved plan)                         │ 1                      │
+│ Proposed Building Units(as per agreement)                           │ 1                      │
+│ Boundaries East                                                     │ OTHER NEIGHBOUR LAND   │
+│ Boundaries West                                                     │ OTHER NEIGHBOUR LAND   │
+│ Boundaries North                                                    │ OTHER NEIGHBOUR LAND   │
+│ Boundaries South                                                    │ ROAD WIDTH 12          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1350 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │       100 │ WORKCOMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ WORKCOMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ WORKCOMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA            │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ WORKCOMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ WORKCOMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+│ Club House :                                            │ YES         │           │               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

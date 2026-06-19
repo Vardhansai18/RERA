@@ -1,0 +1,94 @@
+Application No : P02400009227
+Coordinates    : 17.392029990275006_78.34084029410089
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ HMDA                  │
+│ Plan Approval Number                                                                               │                       │
+│ Project Name                                                                                       │ Godrej Madison Avenue │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 13/12/2024            │
+│ Proposed Date of Completion                                                                        │ 12/12/2029            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                    │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6th Floor               │
+│ Building Name                    │ Navayuga Vizva          │
+│ Street Name                      │ Miyapur-Gachibowli Road │
+│ Locality                         │ Gachibowli              │
+│ Land mark                        │ Navayuga Vizva          │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Serilingampally         │
+│ Village/City/Town                │ Gachi Bowli             │
+│ Pin Code                         │ 500032                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────╮
+│ Field                                                               │ Value                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 147/P                       │
+│ Plot No./House No.                                                  │ 3                           │
+│ Total Area(In sqmts)                                                │ 12444.89                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                           │
+│ Net Area(In sqmts)                                                  │ 12444.89                    │
+│ Total Building Units (as per approved plan)                         │ 1                           │
+│ Proposed Building Units(as per agreement)                           │ 1                           │
+│ Boundaries East                                                     │ 36 Meters Wide Road         │
+│ Boundaries West                                                     │ Village Houses in SyNo 147P │
+│ Boundaries North                                                    │ 12 Meters Wide Road         │
+│ Boundaries South                                                    │ 30 Meters Wide Road         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 12678.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Community Buildings         :                           │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ WORK NOT STARTED │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ WORK NOT STARTED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORK NOT STARTED │
+│ Energy management :                                     │ YES         │         0 │ WORK NOT STARTED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WORK NOT STARTED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WORK NOT STARTED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA               │
+│ Water Supply :                                          │ YES         │         0 │ WORK NOT STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORK NOT STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORK NOT STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK NOT STARTED │
+│ Street Lighting :                                       │ NO          │         0 │ NA               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

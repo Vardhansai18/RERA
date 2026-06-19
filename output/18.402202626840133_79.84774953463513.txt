@@ -1,0 +1,94 @@
+Application No : P00500009786
+Coordinates    : 18.402202626840133_79.84774953463513
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                                                              │ Value             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Authority Name                                                                                     │ DTCP              │
+│ Plan Approval Number                                                                               │ 0057/BP/3001/2025 │
+│ Project Name                                                                                       │ SIRI ELITE        │
+│ Project Status                                                                                     │ New Project       │
+│ Approved Date                                                                                      │ 25/02/2025        │
+│ Proposed Date of Completion                                                                        │ 25/02/2028        │
+│ Litigations related to the project ?                                                               │ No                │
+│ Project Type                                                                                       │ Residential       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes               │
+│ Is the project an MSB or a High-Rise?                                                              │                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────╮
+│ Field                            │ Value                          │
+├──────────────────────────────────┼────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 189,190,190/A,190B,194 AND 195 │
+│ Building Name                    │ SIRI ELITE                     │
+│ Street Name                      │ PULLURI RAMAYYAPALLY, WARD-21  │
+│ Locality                         │ KOMPALLY REVENUE VILLAGE       │
+│ Land mark                        │ KOMPALLY REVENUE VILLAGE       │
+│ State                            │ Telangana                      │
+│ District                         │ Jayashankar                    │
+│ Mandal                           │ Bhupalpally                    │
+│ Village/City/Town                │ Bhupalpally                    │
+│ Pin Code                         │ 506169                         │
+╰──────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 189,190,190/A,190/B,194 AND 195 │
+│ Plot No./House No.                                                  │                                 │
+│ Total Area(In sqmts)                                                │ 686.59                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                               │
+│ Net Area(In sqmts)                                                  │ 686.59                          │
+│ Total Building Units (as per approved plan)                         │ 1                               │
+│ Proposed Building Units(as per agreement)                           │ 1                               │
+│ Boundaries East                                                     │ 40 FEET WIDE ROAD               │
+│ Boundaries West                                                     │ 40 FEET WIDE ROAD               │
+│ Boundaries North                                                    │ PLOT NO 108 AND113              │
+│ Boundaries South                                                    │ 40 FEET WIDE ROAD               │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  176.61 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Sewerage (Chamber, Lines, Septic Tank , STP)     :      │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ YES         │         0 │ 0         │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

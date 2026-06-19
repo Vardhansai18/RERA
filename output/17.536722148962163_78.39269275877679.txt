@@ -1,0 +1,94 @@
+Application No : P02200002935
+Coordinates    : 17.536722148962163_78.39269275877679
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ KSR HOMES PARK VIEW │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 24/02/2021          │
+│ Proposed Date of Completion                                                                        │ 31/12/2022          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────╮
+│ Field                            │ Value             │
+├──────────────────────────────────┼───────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 37                │
+│ Building Name                    │ VEDIRI TOWNSHIP   │
+│ Street Name                      │ VEDIRI TOWNSHIP   │
+│ Locality                         │ VEDIRI TOWNSHIP   │
+│ Land mark                        │ SWARNAPURI COLONY │
+│ State                            │ Telangana         │
+│ District                         │ Sangareddy        │
+│ Mandal                           │ AMEENPUR          │
+│ Village/City/Town                │ AMEENAPUR         │
+│ Pin Code                         │ 502032            │
+╰──────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                               │ Value                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Sy.No/TS No.                                                        │ 151/PART 152,153,154,155 │
+│ Plot No./House No.                                                  │ 36,37,38                 │
+│ Total Area(In sqmts)                                                │ 650.32                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                        │
+│ Net Area(In sqmts)                                                  │ 650.32                   │
+│ Total Building Units (as per approved plan)                         │ 1                        │
+│ Proposed Building Units(as per agreement)                           │ 1                        │
+│ Boundaries East                                                     │ ROAD                     │
+│ Boundaries West                                                     │ PLOT NO 23 24 25         │
+│ Boundaries North                                                    │ PLOT NO 26 35            │
+│ Boundaries South                                                    │ PLOT NO 32 39            │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  168.52 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA             │
+│ Water Supply :                                          │ YES         │       100 │ WORK COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ WORK COMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ WORK COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ WORK COMPLETED │
+│ Street Lighting :                                       │ NO          │         0 │ NA             │
+│ Community Buildings :                                   │ NO          │         0 │ NA             │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA             │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA             │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ WORK COMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA             │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA             │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ WORK COMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA             │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

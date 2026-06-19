@@ -1,0 +1,94 @@
+Application No : P01100010209
+Coordinates    : 17.561179413716218_78.29380681483346
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000030/LO/Plg/HMDA/2025 │
+│ Project Name                                                                                       │ SREE VILLAS             │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 21/03/2025              │
+│ Proposed Date of Completion                                                                        │ 21/03/2030              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │ No                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 14-1-171/3      │
+│ Building Name                    │ CHALLA CONSTRUCTIONS │
+│ Street Name                      │ TULASI NAGAR         │
+│ Locality                         │ BORABANDA            │
+│ Land mark                        │ ALLAPUR              │
+│ State                            │ Telangana            │
+│ District                         │ Medchal-Malkajgiri   │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500018               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NOs 32/AA1, 115/A1/2, 115/A1/1, 115/AA, 115/A1/3, 115/A1/4, 115/A1/5, 119/A AND 119/AA │
+│ Plot No./House No.                                                  │                                                                                           │
+│ Total Area(In sqmts)                                                │ 11432.08                                                                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                         │
+│ Net Area(In sqmts)                                                  │ 11432.08                                                                                  │
+│ Total Building Units (as per approved plan)                         │ 43                                                                                        │
+│ Proposed Building Units(as per agreement)                           │ 43                                                                                        │
+│ Boundaries East                                                     │ 40 FEET ROAD AND PART OF LAND IN SY NO 115                                                │
+│ Boundaries West                                                     │ PART OF LAND IN SY NO 120                                                                 │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                                                                           │
+│ Boundaries South                                                    │ PART OF LAND IN SY NO 113                                                                 │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  778.64 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │        10 │ BT OR CC ROADS      │
+│ Water Supply :                                          │ YES         │        10 │ HMWSSB              │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        10 │ UNDERGROUND         │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        10 │ PARKS               │
+│ Street Lighting :                                       │ YES         │        10 │ ALL ALONG THE ROADS │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        10 │ RWH PITS            │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        10 │ TGSPDCL             │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

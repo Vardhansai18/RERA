@@ -1,0 +1,94 @@
+Application No : P02400002575
+Coordinates    : 17.41348316104271_78.33594794485772
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ HMDA                  │
+│ Plan Approval Number                                                                               │ 028991/SKP/C1/U6/HMD  │
+│ Project Name                                                                                       │ MYSCAPE TERRAZA NORTH │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 27/02/2020            │
+│ Proposed Date of Completion                                                                        │ 01/02/2023            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Commercial            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                   │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No.1219                  │
+│ Building Name                    │ Road No.36                    │
+│ Street Name                      │ Jubilee Hills                 │
+│ Locality                         │ Jubilee Hills                 │
+│ Land mark                        │ Near Jubilee Hills Check Post │
+│ State                            │ Telangana                     │
+│ District                         │ Hyderabad                     │
+│ Mandal                           │                               │
+│ Village/City/Town                │                               │
+│ Pin Code                         │ 500033                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 322 part, 323 part │
+│ Plot No./House No.                                                  │                    │
+│ Total Area(In sqmts)                                                │ 5473.23            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 557.42             │
+│ Net Area(In sqmts)                                                  │ 4915.81            │
+│ Total Building Units (as per approved plan)                         │ 1                  │
+│ Proposed Building Units(as per agreement)                           │ 1                  │
+│ Boundaries East                                                     │ NEIGHBORS LAND     │
+│ Boundaries West                                                     │ ROAD               │
+│ Boundaries North                                                    │ NEIGHBORS LAND     │
+│ Boundaries South                                                    │ 100 FEET WIDE ROAD │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2673.18 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths                       :      │ YES         │        75 │           │
+│ Water Supply :                                          │ YES         │        50 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        90 │           │
+│ Storm Water Drains :                                    │ YES         │        70 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        70 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        85 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        80 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        75 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

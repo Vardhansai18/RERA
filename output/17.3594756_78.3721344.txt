@@ -1,0 +1,95 @@
+Application No : P02400002918
+Coordinates    : 17.3594756_78.3721344
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 036205/SKP/R1/U6/HMD │
+│ Project Name                                                                                       │ PRIMERA ONE          │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 12/10/2020           │
+│ Proposed Date of Completion                                                                        │ 22/03/2022           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────╮
+│ Field                            │ Value                            │
+├──────────────────────────────────┼──────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO.213                      │
+│ Building Name                    │ PHASE II                         │
+│ Street Name                      │ KAVURI HILLS                     │
+│ Locality                         │ MADHAPUR                         │
+│ Land mark                        │ OPPOSITE MADHAPUR POLICE STATION │
+│ State                            │ Telangana                        │
+│ District                         │ Ranga Reddy                      │
+│ Mandal                           │ Serilingampally                  │
+│ Village/City/Town                │                                  │
+│ Pin Code                         │ 500081                           │
+╰──────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 24,IN PART OF 18  │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 1388.68           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00                │
+│ Net Area(In sqmts)                                                  │ 1388.68           │
+│ Total Building Units (as per approved plan)                         │ 1                 │
+│ Proposed Building Units(as per agreement)                           │ 1                 │
+│ Boundaries East                                                     │ PLOT NO 65 AND 66 │
+│ Boundaries West                                                     │ ROAD WIDTH-9      │
+│ Boundaries North                                                    │ ROAD WIDTH 12     │
+│ Boundaries South                                                    │ PLOT NO 76        │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  336.88 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths       :                      │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │         0 │ will commence │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ will commence │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA            │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA            │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA            │
+│ Energy management :                                     │ YES         │         0 │ will commence │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ will commence │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ will commence │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+│ :                                                       │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

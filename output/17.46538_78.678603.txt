@@ -1,0 +1,94 @@
+Application No : P02200002680
+Coordinates    : 17.46538_78.678603
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                                                              │ Value             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Authority Name                                                                                     │ HMDA              │
+│ Plan Approval Number                                                                               │ 3068/NA/2020/0949 │
+│ Project Name                                                                                       │ SERENE PARK       │
+│ Project Status                                                                                     │ New Project       │
+│ Approved Date                                                                                      │ 23/02/2021        │
+│ Proposed Date of Completion                                                                        │ 31/12/2030        │
+│ Litigations related to the project ?                                                               │ No                │
+│ Project Type                                                                                       │ Residential       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                │
+│ Is the project an MSB or a High-Rise?                                                              │                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────╮
+│ Field                            │ Value                                 │
+├──────────────────────────────────┼───────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-120/76/1/B/16, 17 & 18, 4TH FLOOR │
+│ Building Name                    │ ASHOKA HITECH CHAMBERS                │
+│ Street Name                      │ ROAD NO 2                             │
+│ Locality                         │ BANJARA HILLS                         │
+│ Land mark                        │ NEAR TDP OFFICE                       │
+│ State                            │ Telangana                             │
+│ District                         │ Hyderabad                             │
+│ Mandal                           │                                       │
+│ Village/City/Town                │                                       │
+│ Pin Code                         │ 500034                                │
+╰──────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │ 96/P, 97/P, 98/P, 99/P    │
+│ Plot No./House No.                                                  │                           │
+│ Total Area(In sqmts)                                                │ 16931.36                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2282.63                   │
+│ Net Area(In sqmts)                                                  │ 14648.73                  │
+│ Total Building Units (as per approved plan)                         │ 4                         │
+│ Proposed Building Units(as per agreement)                           │ 4                         │
+│ Boundaries East                                                     │ LAND IN SY NO 97P 98P 99P │
+│ Boundaries West                                                     │ ROAD AND SY NO 97P        │
+│ Boundaries North                                                    │ LAND IN SY NO 97P 98P 99P │
+│ Boundaries South                                                    │ LAND IN SY NO 97P 98P     │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 7246.68 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                          │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths                                    : │ YES         │        55 │           │
+│ Water Supply :                                                  │ YES         │        45 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :                  │ YES         │        23 │           │
+│ Storm Water Drains :                                            │ YES         │        40 │           │
+│ Green Strip/TOT LOT/Park :                                      │ YES         │        23 │           │
+│ Street Lighting :                                               │ YES         │        12 │           │
+│ Community Buildings :                                           │ YES         │        35 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :            │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                           │ YES         │         5 │           │
+│ Water Conservation, Rain water Harvesting :                     │ YES         │         5 │           │
+│ Energy management :                                             │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :                  │ YES         │        30 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station :         │ YES         │        15 │           │
+│ Aggregate area of recreational Open Space :                     │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

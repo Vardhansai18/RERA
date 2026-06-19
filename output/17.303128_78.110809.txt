@@ -1,0 +1,94 @@
+Application No : P02400010913
+Coordinates    : 17.303128_78.110809
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 1721/HMDA/SWBP/2026     │
+│ Project Name                                                                                       │ ORGANO DAMARGIDDA EXTEN │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 19/02/2026              │
+│ Proposed Date of Completion                                                                        │ 19/02/2029              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │ No                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 15,8-3-684/3-15 │
+│ Building Name                    │ B                       │
+│ Street Name                      │ LIC EMPLOYEES COLONY    │
+│ Locality                         │ YELLAREDDYGUDA          │
+│ Land mark                        │ ROAD                    │
+│ State                            │ Telangana               │
+│ District                         │ Hyderabad               │
+│ Mandal                           │                         │
+│ Village/City/Town                │                         │
+│ Pin Code                         │ 500073                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 75, 76, 78, 81, 84, 86 │
+│ Plot No./House No.                                                  │ 75, 76, 78, 81, 84, 86 │
+│ Total Area(In sqmts)                                                │ 107925.23              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 522.35                 │
+│ Net Area(In sqmts)                                                  │ 107402.88              │
+│ Total Building Units (as per approved plan)                         │ 41                     │
+│ Proposed Building Units(as per agreement)                           │ 41                     │
+│ Boundaries East                                                     │ NEIGHBOUR LAND         │
+│ Boundaries West                                                     │ 40 FEET ROAD           │
+│ Boundaries North                                                    │ NEIGHBOUR LAND         │
+│ Boundaries South                                                    │ 20 FEET ROAD           │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3538.02 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ YET TO START │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA           │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YET TO START │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

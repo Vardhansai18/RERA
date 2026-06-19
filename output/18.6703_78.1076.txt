@@ -1,0 +1,92 @@
+Application No : P03100006093
+Coordinates    : 18.6703_78.1076
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ KANUGANTI SUDERSHAN │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 15/03/2023          │
+│ Proposed Date of Completion                                                                        │ 15/06/2025          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬───────────────────╮
+│ Field             │ Value             │
+├───────────────────┼───────────────────┤
+│ State             │ Telangana         │
+│ District          │ Nizamabad         │
+│ Mandal            │ NIZAMABAD SOUTH   │
+│ Village/City/Town │                   │
+│ Street            │ KANUGANTI GARDENS │
+│ Locality          │ PRAGATHI NAGAR    │
+│ Pin Code          │ 503001            │
+╰───────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 209                             │
+│ Plot No./House No.                                                  │ PART OF 35                      │
+│ Total Area(In sqmts)                                                │ 656.59                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                               │
+│ Net Area(In sqmts)                                                  │ 656.59                          │
+│ Total Building Units (as per approved plan)                         │ 1                               │
+│ Proposed Building Units(as per agreement)                           │ 1                               │
+│ Boundaries East                                                     │ PART OF PLOT 35                 │
+│ Boundaries West                                                     │ BUILDING OF DR LAXMA REDDY      │
+│ Boundaries North                                                    │ REMAINING LAND IN SURVEY NO 209 │
+│ Boundaries South                                                    │ 40 FEET WIDE ROAD               │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  165.15 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ 0         │
+│ Storm Water Drains :                                    │ YES         │       100 │ 0         │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+│ :                                                       │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

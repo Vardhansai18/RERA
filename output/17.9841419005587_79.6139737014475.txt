@@ -1,0 +1,94 @@
+Application No : P00300008944
+Coordinates    : 17.9841419005587_79.6139737014475
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ DTCP        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ NANDAKAM    │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 09/09/2023  │
+│ Proposed Date of Completion                                                                        │ 08/09/2026  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────╮
+│ Field                            │ Value                              │
+├──────────────────────────────────┼────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-9-126/1, J.P.N ROAD              │
+│ Building Name                    │ SUPADA BUILDERS                    │
+│ Street Name                      │ JPN ROAD, INDIA POST PAYMENTS BANK │
+│ Locality                         │ WARANGAL                           │
+│ Land mark                        │ INDIA POST PAYMENTS BANK           │
+│ State                            │ Telangana                          │
+│ District                         │ Warangal Urban                     │
+│ Mandal                           │ Warangal                           │
+│ Village/City/Town                │ CKM Hospital,WGL                   │
+│ Pin Code                         │ 506002                             │
+╰──────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 45,46/2,47/2,48,49,53/2,57/2,81/2,55/2,56/2 │
+│ Plot No./House No.                                                  │ 1,2 PART,10/1                               │
+│ Total Area(In sqmts)                                                │ 429.1                                       │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 41.78                                       │
+│ Net Area(In sqmts)                                                  │ 387.32                                      │
+│ Total Building Units (as per approved plan)                         │ 1                                           │
+│ Proposed Building Units(as per agreement)                           │ 1                                           │
+│ Boundaries East                                                     │ REMAINING PART OF PLOT NO 10 OF K RAJINI    │
+│ Boundaries West                                                     │ 33 FEET ROAD                                │
+│ Boundaries North                                                    │ EXISTING 50 FEET ROAD                       │
+│ Boundaries South                                                    │ PLOT NO 2 AND 9                             │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  103.21 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA         │
+│ Water Supply :                                          │ YES         │         0 │ TO BE DONE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE DONE │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE DONE │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA         │
+│ Street Lighting :                                       │ NO          │         0 │ NA         │
+│ Community Buildings :                                   │ NO          │         0 │ NA         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE DONE │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

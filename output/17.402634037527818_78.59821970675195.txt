@@ -1,0 +1,3 @@
+Application No : P02200007204
+Coordinates    : 17.402634037527818_78.59821970675195
+[!] Request failed: HTTPSConnectionPool(host='rerait.telangana.gov.in', port=443): Read timed out. (read timeout=30)

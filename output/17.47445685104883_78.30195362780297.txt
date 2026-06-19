@@ -1,0 +1,95 @@
+Application No : P02400005624
+Coordinates    : 17.47445685104883_78.30195362780297
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ GHMC                  │
+│ Plan Approval Number                                                                               │ 2301/GHMC/SLP/2022-BP │
+│ Project Name                                                                                       │ SREE INFRAS ALTAIR    │
+│ Project Status                                                                                     │ On-Going Project      │
+│ Approved Date                                                                                      │ 15/07/2022            │
+│ Proposed Date of Completion                                                                        │ 15/07/2025            │
+│ Revised Proposed Date of Completion                                                                │ 15/07/2025            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                    │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ HIG 239             │
+│ Building Name                    │ SREE INFRA PROJECTS │
+│ Street Name                      │ BHEL                │
+│ Locality                         │ RAMACHANDRAPURAM    │
+│ Land mark                        │ BHEL                │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │                     │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 502032              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NOs 302 TO 310, 320 AND 322, 324 AND 361, 363 TO 365, 384, 385, 387 TO 391 AND 399 │
+│ Plot No./House No.                                                  │ PLOT NO 11 IN CATEGORY HIG                                                            │
+│ Total Area(In sqmts)                                                │ 457.50                                                                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                     │
+│ Net Area(In sqmts)                                                  │ 457.50                                                                                │
+│ Total Building Units (as per approved plan)                         │ 1                                                                                     │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                                     │
+│ Boundaries East                                                     │ PLOT NO 12 HIG                                                                        │
+│ Boundaries West                                                     │ PLOT NO 10 HIG                                                                        │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                                                                       │
+│ Boundaries South                                                    │ 18 M WIDE ROAD                                                                        │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  124.65 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │ HMWSSB    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB    │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ RWH PITS  │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ TSSPDCL   │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

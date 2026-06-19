@@ -1,0 +1,94 @@
+Application No : P01100010902
+Coordinates    : 17.4903314_78.2478694
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │ 001847/HMDA/00530/SWDL/SKP2/2025 │
+│ Project Name                                                                                       │ THE NISARGA                      │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 08/10/2025                       │
+│ Proposed Date of Completion                                                                        │ 07/10/2030                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │ No                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No. 109       │
+│ Building Name                    │ Aparna Green Homes │
+│ Street Name                      │ x                  │
+│ Locality                         │ Nanakramguda       │
+│ Land mark                        │ x                  │
+│ State                            │ Telangana          │
+│ District                         │ Ranga Reddy        │
+│ Mandal                           │ Serilingampally    │
+│ Village/City/Town                │ Nanakaramguda      │
+│ Pin Code                         │ 500032             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                               │ Value                          │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Survey No 417 P, 419 P and 420 │
+│ Plot No./House No.                                                  │                                │
+│ Total Area(In sqmts)                                                │ 68885.87                       │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 3544.88                        │
+│ Net Area(In sqmts)                                                  │ 65340.99                       │
+│ Total Building Units (as per approved plan)                         │ 199                            │
+│ Proposed Building Units(as per agreement)                           │ 199                            │
+│ Boundaries East                                                     │ Survey No 421 P                │
+│ Boundaries West                                                     │ Survey No 417 P                │
+│ Boundaries North                                                    │ Survey No 419 P                │
+│ Boundaries South                                                    │ 60 Feet Master Plan Road       │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2375.23 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │ Percent   │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ YES         │           │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02500010436
+Coordinates    : 17.416410644393356_78.43147077853243
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                                                              │ Value                    │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                     │
+│ Plan Approval Number                                                                               │ 2041/GHMC/SWBP/KHB1/2025 │
+│ Project Name                                                                                       │ SOHO                     │
+│ Project Status                                                                                     │ On-Going Project         │
+│ Approved Date                                                                                      │ 01/12/2025               │
+│ Proposed Date of Completion                                                                        │ 01/12/2030               │
+│ Revised Proposed Date of Completion                                                                │ 01/12/2030               │
+│ Litigations related to the project ?                                                               │ No                       │
+│ Project Type                                                                                       │ Residential              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                       │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 19,2ND FLOOR   │
+│ Building Name                    │ GREEN TECH SQUARE PH 3 │
+│ Street Name                      │ SERILINGAMPALLY        │
+│ Locality                         │ KAVERI HILLS EXTENSION │
+│ Land mark                        │ HYDERABAD              │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500033                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                                                               │ Value                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 403(OLD SURVEY NO 129)                     │
+│ Plot No./House No.                                                  │                                            │
+│ Total Area(In sqmts)                                                │ 15580.82                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 666.88                                     │
+│ Net Area(In sqmts)                                                  │ 14913.94                                   │
+│ Total Building Units (as per approved plan)                         │ 3                                          │
+│ Proposed Building Units(as per agreement)                           │ 3                                          │
+│ Boundaries East                                                     │ 30FT WIDE ROAD                             │
+│ Boundaries West                                                     │ GOVERNMENT LAND PART OF PLOT NO 19         │
+│ Boundaries North                                                    │ PART OF PLOT NO 19 BELONGING TO THE VENDEE │
+│ Boundaries South                                                    │ LAND LEFT BY THE VENDOR BESIDE NALA        │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 5848.42 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │ Percent   │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ YES         │           │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

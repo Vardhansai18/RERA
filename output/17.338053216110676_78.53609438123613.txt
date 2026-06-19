@@ -1,0 +1,95 @@
+Application No : P02400000232
+Coordinates    : 17.338053216110676_78.53609438123613
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ GHMC               │
+│ Plan Approval Number                                                                               │ 2/C23/02102/2018   │
+│ Project Name                                                                                       │ FORT HOUSE PREMIUM │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │                    │
+│ Proposed Date of Completion                                                                        │ 31/10/2019         │
+│ Revised Proposed Date of Completion                                                                │ 31/10/2019         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                 │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-7-142/1        │
+│ Building Name                    │ FORT HOUSE       │
+│ Street Name                      │ ZAMISTANPUR      │
+│ Locality                         │ GOLKONDA X ROADS │
+│ Land mark                        │ OPP.NBK ESTATE   │
+│ State                            │ Telangana        │
+│ District                         │ Hyderabad        │
+│ Mandal                           │ Musheerabad      │
+│ Village/City/Town                │                  │
+│ Pin Code                         │ 500020           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 7/1, 7/2, 8, 9 & 10  │
+│ Plot No./House No.                                                  │ 3, H.NO. 8-5-284 / 3 │
+│ Total Area(In sqmts)                                                │ 611.02               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                    │
+│ Net Area(In sqmts)                                                  │ 611.02               │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ PLOT NO 12           │
+│ Boundaries West                                                     │ NEIGHBOR PROPERTY    │
+│ Boundaries North                                                    │ PLOT NO 2            │
+│ Boundaries South                                                    │ 12 METERS ROAD       │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │     153 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

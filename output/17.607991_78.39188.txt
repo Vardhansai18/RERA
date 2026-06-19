@@ -1,0 +1,91 @@
+Application No : P02200004251
+Coordinates    : 17.607991_78.39188
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 001800/BP/HMDA/0169/MED/2021 │
+│ Project Name                                                                                       │ Galleria Lofts               │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 25/09/2021                   │
+│ Proposed Date of Completion                                                                        │ 31/10/2023                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬────────────────────────────────╮
+│ Field             │ Value                          │
+├───────────────────┼────────────────────────────────┤
+│ State             │ Telangana                      │
+│ District          │ Medchal-Malkajgiri             │
+│ Mandal            │ Dundigal Gandimaisamma         │
+│ Village/City/Town │                                │
+│ Street            │ Narsapur Highway               │
+│ Locality          │ Dream One, Gagillapur village. │
+│ Pin Code          │ 500043                         │
+╰───────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                               │ Value            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Sy.No/TS No.                                                        │ 234 AND 235PART  │
+│ Plot No./House No.                                                  │ 19,20,21,22,38   │
+│ Total Area(In sqmts)                                                │ 848.64           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1.93             │
+│ Net Area(In sqmts)                                                  │ 846.71           │
+│ Total Building Units (as per approved plan)                         │ 1                │
+│ Proposed Building Units(as per agreement)                           │ 8                │
+│ Boundaries East                                                     │ Private property │
+│ Boundaries West                                                     │ 30 feet Road     │
+│ Boundaries North                                                    │ private property │
+│ Boundaries South                                                    │ 40feet Road      │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  144.58 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0         │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ 0         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ 0         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

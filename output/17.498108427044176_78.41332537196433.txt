@@ -1,0 +1,95 @@
+Application No : P02200000156
+Coordinates    : 17.498108427044176_78.41332537196433
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ CHAKRA ASPIRE    │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 13/03/2017       │
+│ Proposed Date of Completion                                                                        │ 12/03/2023       │
+│ Revised Proposed Date of Completion                                                                │ 12/03/2023       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 16 SY NO 115     │
+│ Building Name                    │ CHAKRA ASPIRE            │
+│ Street Name                      │ VIVEKANANDA NAGAR COLONY │
+│ Locality                         │ KUKATPALLY               │
+│ Land mark                        │ OPPBHASYAM SCHOOL        │
+│ State                            │ Telangana                │
+│ District                         │ Ranga Reddy              │
+│ Mandal                           │                          │
+│ Village/City/Town                │                          │
+│ Pin Code                         │ 500072                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO 115       │
+│ Plot No./House No.                                                  │ 8, 14, 15, 16   │
+│ Total Area(In sqmts)                                                │ 2264.34         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0               │
+│ Net Area(In sqmts)                                                  │ 2264.34         │
+│ Total Building Units (as per approved plan)                         │ 1               │
+│ Proposed Building Units(as per agreement)                           │ 1               │
+│ Boundaries East                                                     │ PLOT NO 8 PART  │
+│ Boundaries West                                                     │ PLOT NO 16 PART │
+│ Boundaries North                                                    │ NEIGHBOURS LAND │
+│ Boundaries South                                                    │ 60FEET ROAD     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  605.08 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths           :                  │ YES         │         0 │ WORKINPROGRESS     │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED          │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        60 │ WORKINPROGRESS     │
+│ Storm Water Drains :                                    │ YES         │        60 │ WORKINPROGRESS     │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ ATTIMEOFCOMPLETION │
+│ Street Lighting :                                       │ YES         │       100 │ COMPLETED          │
+│ Community Buildings :                                   │ NO          │         0 │ NA                 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                 │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        60 │ WORKINPROGRESS     │
+│ Energy management :                                     │ NO          │         0 │ NA                 │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        50 │ WORKINPROGRESS     │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        70 │ WORKINPROGRESS     │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details

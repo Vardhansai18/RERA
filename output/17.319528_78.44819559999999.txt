@@ -1,0 +1,91 @@
+Application No : P02400002435
+Coordinates    : 17.319528_78.44819559999999
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 2/C11/18195/2019 │
+│ Project Name                                                                                       │ KAINKARYA SIRI   │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 17/12/2019       │
+│ Proposed Date of Completion                                                                        │ 16/12/2025       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬─────────────────────────╮
+│ Field             │ Value                   │
+├───────────────────┼─────────────────────────┤
+│ State             │ Telangana               │
+│ District          │ Ranga Reddy             │
+│ Mandal            │ Rajendranagar           │
+│ Village/City/Town │ Mailardevpally          │
+│ Street            │ LALBAHADUR NAGAR COLONY │
+│ Locality          │ MAILARDEVPALLY          │
+│ Pin Code          │ 500005                  │
+╰───────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                               │ Value                          │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 160, 162, 163/1, 164 and 165/1 │
+│ Plot No./House No.                                                  │ 248 SOUTH                      │
+│ Total Area(In sqmts)                                                │ 747.67                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                              │
+│ Net Area(In sqmts)                                                  │ 747.67                         │
+│ Total Building Units (as per approved plan)                         │ 1                              │
+│ Proposed Building Units(as per agreement)                           │ 1                              │
+│ Boundaries East                                                     │ PLOT 227                       │
+│ Boundaries West                                                     │ ROAD WIDTH 9                   │
+│ Boundaries North                                                    │ PLOT 248 NORTH PART            │
+│ Boundaries South                                                    │ PLOT 249                       │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  191.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ NA                 │
+│ Water Supply :                                          │ YES         │         0 │ BORE WELL          │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NA                 │
+│ Storm Water Drains :                                    │ YES         │         0 │ NA                 │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                 │
+│ Street Lighting :                                       │ NO          │         0 │ NA                 │
+│ Community Buildings :                                   │ NO          │         0 │ NA                 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                 │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO BE STATRTED │
+│ Energy management :                                     │ NO          │         0 │ NA                 │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                 │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details

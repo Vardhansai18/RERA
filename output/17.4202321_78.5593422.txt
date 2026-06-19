@@ -1,0 +1,94 @@
+Application No : P02200006026
+Coordinates    : 17.4202321_78.5593422
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ WISDOM      │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 10/05/2022  │
+│ Proposed Date of Completion                                                                        │ 10/05/2025  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot no. 5 and 6       │
+│ Building Name                    │ SYC. NO.161/C          │
+│ Street Name                      │ Kompally               │
+│ Locality                         │ Kompally               │
+│ Land mark                        │ Kompally               │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Dundigal Gandimaisamma │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500014                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1115, 1118, 1119, 1115A & 1119/A                                      │
+│ Plot No./House No.                                                  │ 127, 128/PART/SOUTH SIDE PORTION, 131/PART/SOUTH SIDE PORTION AND 132 │
+│ Total Area(In sqmts)                                                │ 415.66                                                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                     │
+│ Net Area(In sqmts)                                                  │ 415.66                                                                │
+│ Total Building Units (as per approved plan)                         │ 1                                                                     │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                     │
+│ Boundaries East                                                     │ 30 FEET WIDE ROAD                                                     │
+│ Boundaries West                                                     │ 30 FEET WIDE ROAD                                                     │
+│ Boundaries North                                                    │ PLOT NOS 128 PART AND 131 PART                                        │
+│ Boundaries South                                                    │ PLOT NOS 126 AND 133                                                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  108.32 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                               │
+│ Water Supply :                                          │ YES         │         0 │ The Works are yet to get started │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ The Works are yet to get started │
+│ Storm Water Drains :                                    │ YES         │         0 │ The Works are yet to get started │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                               │
+│ Street Lighting :                                       │ NO          │         0 │ NA                               │
+│ Community Buildings :                                   │ NO          │         0 │ NA                               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ The Works are yet to get started │
+│ Energy management :                                     │ NO          │         0 │ NA                               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ The Works are yet to get started │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                               │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────────────────╯
+
+[!] Section not found: Plot Details

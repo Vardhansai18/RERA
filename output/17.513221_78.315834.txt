@@ -1,0 +1,94 @@
+Application No : P01100010818
+Coordinates    : 17.513221_78.315834
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 011240/BP/HMDA/2958/SKP/2024 │
+│ Project Name                                                                                       │ AVANTIKA CRISANTO            │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 06/10/2025                   │
+│ Proposed Date of Completion                                                                        │ 05/10/2030                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────╮
+│ Field                            │ Value                           │
+├──────────────────────────────────┼─────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 401 PLOT NO.102                 │
+│ Building Name                    │ AVANTIKA SUMUKHA                │
+│ Street Name                      │ MATRUSRINAGAR ROAD NO 3/2       │
+│ Locality                         │ MIYAPUR                         │
+│ Land mark                        │ NEAR ZENAS INTERNATIONAL SCHOOL │
+│ State                            │ Telangana                       │
+│ District                         │ Ranga Reddy                     │
+│ Mandal                           │ Serilingampally                 │
+│ Village/City/Town                │ Miyapur                         │
+│ Pin Code                         │ 500049                          │
+╰──────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 472,474P,476P,477,478,509P,510,511P,512,516,517,520P,521,522,523,524,525,526,527,528,530,531,533,534,538,539,540,541,542,543 & 544P │
+│ Plot No./House No.                                                  │ 0                                                                                                                                   │
+│ Total Area(In sqmts)                                                │ 99829.88                                                                                                                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 5116.79                                                                                                                             │
+│ Net Area(In sqmts)                                                  │ 94713.09                                                                                                                            │
+│ Total Building Units (as per approved plan)                         │ 10                                                                                                                                  │
+│ Proposed Building Units(as per agreement)                           │ 10                                                                                                                                  │
+│ Boundaries East                                                     │ Main approach and proposed 45 Mtrs Master planroad                                                                                  │
+│ Boundaries West                                                     │ Neighbours land                                                                                                                     │
+│ Boundaries North                                                    │ pheripheral road and neighbours land                                                                                                │
+│ Boundaries South                                                    │ Neighbours land                                                                                                                     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  148981 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths               :              │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

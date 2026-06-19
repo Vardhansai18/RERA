@@ -1,0 +1,94 @@
+Application No : P01100003723
+Coordinates    : 17.452738343811607_78.27427859518731
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ HMDA               │
+│ Plan Approval Number                                                                               │                    │
+│ Project Name                                                                                       │ RAJAPUSHPA IMPERIA │
+│ Project Status                                                                                     │ New Project        │
+│ Approved Date                                                                                      │ 04/09/2021         │
+│ Proposed Date of Completion                                                                        │ 03/09/2027         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────╮
+│ Field                            │ Value                             │
+├──────────────────────────────────┼───────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4TH FLOOR, PLOT NO.34             │
+│ Building Name                    │ RAJAPUSHPA HOUSE                  │
+│ Street Name                      │ SILICON VALLEY                    │
+│ Locality                         │ MADHAPUR                          │
+│ Land mark                        │ IMAGE GARDEN ROAD, NEAR HDFC BANK │
+│ State                            │ Telangana                         │
+│ District                         │ Hyderabad                         │
+│ Mandal                           │                                   │
+│ Village/City/Town                │                                   │
+│ Pin Code                         │ 500081                            │
+╰──────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 447/P,448/P,449/P,450/P,467/P AND 469/P │
+│ Plot No./House No.                                                  │                                         │
+│ Total Area(In sqmts)                                                │ 96990.77                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00                                      │
+│ Net Area(In sqmts)                                                  │ 96990.77                                │
+│ Total Building Units (as per approved plan)                         │ 9                                       │
+│ Proposed Building Units(as per agreement)                           │ 8                                       │
+│ Boundaries East                                                     │ ROAD                                    │
+│ Boundaries West                                                     │ PRIVATE LAND                            │
+│ Boundaries North                                                    │ PRIVATE LAND                            │
+│ Boundaries South                                                    │ PRIVATE LAND                            │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 60008.1 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │        50 │           │
+│ Water Supply :                                          │ YES         │        50 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │           │
+│ Storm Water Drains :                                    │ YES         │        50 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        50 │           │
+│ Street Lighting :                                       │ YES         │        50 │           │
+│ Community Buildings :                                   │ YES         │        65 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        50 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        50 │           │
+│ Energy management :                                     │ YES         │        50 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        60 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │        50 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

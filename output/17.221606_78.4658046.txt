@@ -1,0 +1,94 @@
+Application No : P02400010887
+Coordinates    : 17.221606_78.4658046
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 1314/HMDA/SWDL/2025  │
+│ Project Name                                                                                       │ VERTEX CALISTA SOUTH │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 24/12/2025           │
+│ Proposed Date of Completion                                                                        │ 23/12/2030           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │ No                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 270 M       │
+│ Building Name                    │ VERTEX VIVA PVT LTD │
+│ Street Name                      │ ROAD NO 10          │
+│ Locality                         │ JUBILEE HILLS       │
+│ Land mark                        │ JUBILEE HILLS       │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │ Shaikpet            │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 500033              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 87 PART                             │
+│ Plot No./House No.                                                  │                                     │
+│ Total Area(In sqmts)                                                │ 19566.17                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                   │
+│ Net Area(In sqmts)                                                  │ 19566.17                            │
+│ Total Building Units (as per approved plan)                         │ 62                                  │
+│ Proposed Building Units(as per agreement)                           │ 62                                  │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                     │
+│ Boundaries West                                                     │ 80 FT WIDE ROAD AND NEIGHBOURS LAND │
+│ Boundaries North                                                    │ 80FT WIDE ROAD                      │
+│ Boundaries South                                                    │ NEIGHBOURS LAND                     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1308.84 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ YES         │           │           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

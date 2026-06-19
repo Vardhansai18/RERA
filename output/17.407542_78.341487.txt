@@ -1,0 +1,94 @@
+Application No : P02400006761
+Coordinates    : 17.407542_78.341487
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ ASBL Loft   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 22/06/2023  │
+│ Proposed Date of Completion                                                                        │ 21/06/2029  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Unit-2 Ground Floor Block A │
+│ Building Name                    │ SS Tech Park                │
+│ Street Name                      │ PSR Prime Tower             │
+│ Locality                         │ Gachibowli                  │
+│ Land mark                        │ Opp. DLF Cybercity          │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │                             │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500032                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 312P 313P                                                          │
+│ Plot No./House No.                                                  │ Puppalguda Village Gandipet Village Ranga Reddy District Telangana │
+│ Total Area(In sqmts)                                                │ 19904.97                                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                  │
+│ Net Area(In sqmts)                                                  │ 19904.97                                                           │
+│ Total Building Units (as per approved plan)                         │ 2                                                                  │
+│ Proposed Building Units(as per agreement)                           │ 2                                                                  │
+│ Boundaries East                                                     │ Land in Sy 313                                                     │
+│ Boundaries West                                                     │ Land in Sy 312                                                     │
+│ Boundaries North                                                    │ 100 Feet Road                                                      │
+│ Boundaries South                                                    │ Land in Sy 290                                                     │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 15211.9 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ Yet to Start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to Start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to Start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to Start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to Start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to Start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to Start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to Start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to Start │
+│ Energy management :                                     │ YES         │         0 │ Yet to Start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to Start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to Start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to Start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200006801
+Coordinates    : 17.481342_78.5554838
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ GHMC        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ ANU CASCADE │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 14/11/2022  │
+│ Proposed Date of Completion                                                                        │ 14/11/2025  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO-P N C-47     │
+│ Building Name                    │ B                    │
+│ Street Name                      │ RUKIMINIPURAM COLONY │
+│ Locality                         │ A.S.RAO NAGAR        │
+│ Land mark                        │ NEAR SHARADA THEATRE │
+│ State                            │ Telangana            │
+│ District                         │ Medchal-Malkajgiri   │
+│ Mandal                           │ Kapra                │
+│ Village/City/Town                │ Kapra                │
+│ Pin Code                         │ 500062               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 500                           │
+│ Plot No./House No.                                                  │ PLOT NO.B-28,H.NO.1-19-71/28B │
+│ Total Area(In sqmts)                                                │ 543.4                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                             │
+│ Net Area(In sqmts)                                                  │ 543.40                        │
+│ Total Building Units (as per approved plan)                         │ 1                             │
+│ Proposed Building Units(as per agreement)                           │ 1                             │
+│ Boundaries East                                                     │ PLOT NO B-29                  │
+│ Boundaries West                                                     │ PLOT NO B-27                  │
+│ Boundaries North                                                    │ PLOT NO 30 WIDE ROAD          │
+│ Boundaries South                                                    │ PLOT NO A-14                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  171.14 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA           │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

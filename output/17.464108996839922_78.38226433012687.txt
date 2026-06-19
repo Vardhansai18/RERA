@@ -1,0 +1,94 @@
+Application No : P02400001822
+Coordinates    : 17.464108996839922_78.38226433012687
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ GHMC        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ KOHINOOR    │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 28/01/2020  │
+│ Proposed Date of Completion                                                                        │ 28/01/2026  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────────╮
+│ Field                            │ Value                               │
+├──────────────────────────────────┼─────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-121/1, Sy nos 66(part) & 67(part) │
+│ Building Name                    │ MAHIRA VENTURES PRIVATE LIMITED     │
+│ Street Name                      │ jUBLIE ENCLAVE                      │
+│ Locality                         │ Miyapur                             │
+│ Land mark                        │ HITEX                               │
+│ State                            │ Telangana                           │
+│ District                         │ Ranga Reddy                         │
+│ Mandal                           │ Serilingampally                     │
+│ Village/City/Town                │                                     │
+│ Pin Code                         │ 500050                              │
+╰──────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 41/14                         │
+│ Plot No./House No.                                                  │ Plot1 & Plot2                 │
+│ Total Area(In sqmts)                                                │ 53369.09                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2243.866                      │
+│ Net Area(In sqmts)                                                  │ 51125.22                      │
+│ Total Building Units (as per approved plan)                         │ 3                             │
+│ Proposed Building Units(as per agreement)                           │ 3                             │
+│ Boundaries East                                                     │ Plot 1 - part                 │
+│ Boundaries West                                                     │ 120 feet proposed Road        │
+│ Boundaries North                                                    │ Road Towards KPHB to Khanamet │
+│ Boundaries South                                                    │ Plot 4 and 6                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   16039 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

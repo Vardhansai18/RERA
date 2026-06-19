@@ -1,0 +1,96 @@
+Application No : P02500002612
+Coordinates    : 17.45974913636675_78.42952217076028
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                         │
+│ Plan Approval Number                                                                               │ 1/C19/13246/2020                             │
+│ Project Name                                                                                       │ Kalpataru Avante                             │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 31/12/2020                                   │
+│ Proposed Date of Completion                                                                        │ 31/12/2026                                   │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                           │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────╮
+│ Field                            │ Value             │
+├──────────────────────────────────┼───────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 101               │
+│ Building Name                    │ Kalpataru Synergy │
+│ Street Name                      │ Vakola            │
+│ Locality                         │ Santacruz         │
+│ Land mark                        │ Opp. Grand Hyatt  │
+│ State                            │ Maharashtra       │
+│ District                         │ MUMBAI SUBURBAN   │
+│ Mandal                           │                   │
+│ Village/City/Town                │ Mumbai            │
+│ Pin Code                         │ 400055            │
+╰──────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                                                               │ Value                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 78                                         │
+│ Plot No./House No.                                                  │ 8-4-300/1/A                                │
+│ Total Area(In sqmts)                                                │ 15081.13                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 3012.06                                    │
+│ Net Area(In sqmts)                                                  │ 12069.07                                   │
+│ Total Building Units (as per approved plan)                         │ 1                                          │
+│ Proposed Building Units(as per agreement)                           │ 1                                          │
+│ Boundaries East                                                     │ 30 Feet Wide Road                          │
+│ Boundaries West                                                     │ By Neighbours Property Kalpataru Residency │
+│ Boundaries North                                                    │ S No 81 Kohinoor Factory                   │
+│ Boundaries South                                                    │ 65 Feet Existing Road                      │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 10015.6 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                   │ Available   │   Percent │ Details                                     │
+├──────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────────────────────┤
+│ Internal Roads & Footpaths                :              │ YES         │         0 │ To be done before completion of the Project │
+│ Water Supply :                                           │ YES         │         0 │ Water Supply from Local Authority           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :           │ YES         │         5 │ STP Only                                    │
+│ Storm Water Drains :                                     │ YES         │         0 │ To be done before completion of the Project │
+│ Green Strip/TOT LOT/Park :                               │ YES         │         0 │ To be done before completion of the Project │
+│ Street Lighting :                                        │ YES         │         0 │ To be done before completion of the Project │
+│ Community Buildings :                                    │ NO          │         0 │ NA                                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :     │ YES         │         0 │ To be done before completion of the Project │
+│ Solid Waste Management And Disposal :                    │ YES         │         0 │ To be done before completion of the Project │
+│ Water Conservation, Rain water Harvesting :              │ YES         │         0 │ To be done before completion of the Project │
+│ Energy management :                                      │ YES         │         0 │ To be done before completion of the Project │
+│ Fire Protection And Fire Safety Requirements :           │ YES         │        10 │ To be done before completion of the Project │
+│ Electrical Meter Room, Sub-Station, Receiving Station :  │ YES         │         0 │ Electric meter and Sub Station only         │
+│ Aggregate area of recreational Open Space :              │ YES         │         0 │ To be done before completion of the Project │
+│ Club House, Swimming Pool and other Recreational Areas : │ YES         │        24 │ Common Development as per AFS               │
+│ Other Common Areas and Facilities Amenitiesif any :      │ YES         │        52 │ To be done before completion of the Project │
+╰──────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

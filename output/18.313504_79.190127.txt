@@ -1,0 +1,94 @@
+Application No : P02700010819
+Coordinates    : 18.313504_79.190127
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ DTCP        │
+│ Plan Approval Number                                                                               │ 25/2025/W   │
+│ Project Name                                                                                       │ V RETREAT   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 08/01/2025  │
+│ Proposed Date of Completion                                                                        │ 08/01/2027  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │ No          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-6-319/2/2/A/1 │
+│ Building Name                    │ 8-6-319/2/2/A/1 │
+│ Street Name                      │ ALKAPURI        │
+│ Locality                         │ ALKAPURI        │
+│ Land mark                        │ ALKAPURI        │
+│ State                            │ Telangana       │
+│ District                         │ Karimnagar      │
+│ Mandal                           │                 │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 505001          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 11/2, 11/3, 13/2(11/P, 13/P) │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 15690.64                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                            │
+│ Net Area(In sqmts)                                                  │ 15690.64                     │
+│ Total Building Units (as per approved plan)                         │ 49                           │
+│ Proposed Building Units(as per agreement)                           │ 49                           │
+│ Boundaries East                                                     │ LAND OF OTHERS               │
+│ Boundaries West                                                     │ LAND OF OTHERS               │
+│ Boundaries North                                                    │ LAND OF OTHERS               │
+│ Boundaries South                                                    │ 40 FEET WIDE ROAD            │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  244.25 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NA        │
+│ Storm Water Drains :                                    │ YES         │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ NA        │
+│ Street Lighting :                                       │ YES         │         0 │ NA        │
+│ Community Buildings :                                   │ YES         │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

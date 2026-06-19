@@ -1,0 +1,94 @@
+Application No : P02400001648
+Coordinates    : 17.41828258667057_78.38265545281
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 2/C20/13267/2018 │
+│ Project Name                                                                                       │ HORMIGONS AGATE  │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 13/08/2018       │
+│ Proposed Date of Completion                                                                        │ 13/08/2024       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No.93      │
+│ Building Name                    │ Ravi Enclave    │
+│ Street Name                      │ Kondapur        │
+│ Locality                         │ Kondapur        │
+│ Land mark                        │ Near Hitex      │
+│ State                            │ Telangana       │
+│ District                         │ Ranga Reddy     │
+│ Mandal                           │ Serilingampally │
+│ Village/City/Town                │ Kondapur        │
+│ Pin Code                         │ 500084          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 66/2              │
+│ Plot No./House No.                                                  │ 142 & 143         │
+│ Total Area(In sqmts)                                                │ 880.92            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 880.92            │
+│ Total Building Units (as per approved plan)                         │ 1                 │
+│ Proposed Building Units(as per agreement)                           │ 1                 │
+│ Boundaries East                                                     │ PLOT NO 141       │
+│ Boundaries West                                                     │ PLOT NO 143       │
+│ Boundaries North                                                    │ 30 FEET WIDE ROAD │
+│ Boundaries South                                                    │ NEIGHBOURS LAND   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  213.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │       100 │ WORKCOMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ WORKCOMPLETED │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA            │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ WORKCOMPLETED │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ WORKCOMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ WORKCOMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

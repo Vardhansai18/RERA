@@ -1,0 +1,96 @@
+Application No : P02400006590
+Coordinates    : 17.4141787_78.3845829
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 004294/BP/HMDA/0791/SKP/2022 │
+│ Project Name                                                                                       │ Aparna Aqua                  │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 04/10/2022                   │
+│ Proposed Date of Completion                                                                        │ 31/12/2028                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 802                  │
+│ Building Name                    │ ASTRAL HEIGHTS       │
+│ Street Name                      │ ROAD NO.1            │
+│ Locality                         │ BANJARA HILLS        │
+│ Land mark                        │ ANDHRA BANK BUILDING │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500034               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy No 11(P)of raidurga khalsa ,Sy No 17(P) of raidurga nav khalsa, Sy No80 and 81 of Manikonda Jagir │
+│ Plot No./House No.                                                  │                                                                                                      │
+│ Total Area(In sqmts)                                                │ 21188.3                                                                                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1.05                                                                                                 │
+│ Net Area(In sqmts)                                                  │ 21187.25                                                                                             │
+│ Total Building Units (as per approved plan)                         │ 3                                                                                                    │
+│ Proposed Building Units(as per agreement)                           │ 3                                                                                                    │
+│ Boundaries East                                                     │ Nala and Sy No 82p                                                                                   │
+│ Boundaries West                                                     │ Land in Sy No 246 of Manikonda jagir                                                                 │
+│ Boundaries North                                                    │ 30MT Wide Road                                                                                       │
+│ Boundaries South                                                    │ Land in Sy No 246 of Manikonda jagir                                                                 │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 31658.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths                  :           │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+│ Club House :                                            │ YES         │        30 │           │
+│ Commercial Building :                                   │ YES         │        40 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

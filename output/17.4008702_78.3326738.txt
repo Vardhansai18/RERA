@@ -1,0 +1,94 @@
+Application No : P02400010268
+Coordinates    : 17.4008702_78.3326738
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 003704/BP/HMDA/1091/SKP/2025 │
+│ Project Name                                                                                       │ Ambience Beaumonde           │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 24/09/2025                   │
+│ Proposed Date of Completion                                                                        │ 24/09/2030                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2ND FLOOR                │
+│ Building Name                    │ SHRI GANESH MAGNUM OPUS  │
+│ Street Name                      │ PLOT NO. 25              │
+│ Locality                         │ GACHIBOWLI               │
+│ Land mark                        │ OPP SBIJAYABHERI ENCLAVE │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │                          │
+│ Village/City/Town                │                          │
+│ Pin Code                         │ 500032                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO. 101/RU/1/1 SY NO.101/RU1/1/2 SY NO.101/RU1/2 │
+│ Plot No./House No.                                                  │ 10-31-341                                           │
+│ Total Area(In sqmts)                                                │ 6576.14                                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 797.88                                              │
+│ Net Area(In sqmts)                                                  │ 5778.26                                             │
+│ Total Building Units (as per approved plan)                         │ 2                                                   │
+│ Proposed Building Units(as per agreement)                           │ 2                                                   │
+│ Boundaries East                                                     │ 30M WIDWE PROPOSED ROAD                             │
+│ Boundaries West                                                     │ 12M WIDE EXISTING ROAD                              │
+│ Boundaries North                                                    │ NEIGHBOUR LAND IN SYNO101                           │
+│ Boundaries South                                                    │ OPEN SPACE                                          │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3001.99 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ As per Approval │
+│ Water Supply :                                          │ YES         │         0 │ As per Approval │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ As per Approval │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ As per Approval │
+│ Street Lighting :                                       │ YES         │         0 │ As per Approval │
+│ Community Buildings :                                   │ YES         │         0 │ As per Approval │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ As per Approval │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ As per Approval │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ As per Approval │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per Approval │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ As per Approval │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ As per Approval │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

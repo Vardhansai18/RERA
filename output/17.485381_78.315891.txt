@@ -1,0 +1,95 @@
+Application No : P02400000643
+Coordinates    : 17.485381_78.315891
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ TEAM ABODE       │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 14/08/2018       │
+│ Proposed Date of Completion                                                                        │ 30/03/2021       │
+│ Revised Proposed Date of Completion                                                                │ 30/03/2021       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot 160                   │
+│ Building Name                    │ Sneha Enclave, P house     │
+│ Street Name                      │ Mythrinagar                │
+│ Locality                         │ Madinaguda                 │
+│ Land mark                        │ Venkateswara temple street │
+│ State                            │ Telangana                  │
+│ District                         │ Ranga Reddy                │
+│ Mandal                           │ Serilingampally            │
+│ Village/City/Town                │ Madina Guda                │
+│ Pin Code                         │ 500049                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 147/part,148/A,148/AA │
+│ Plot No./House No.                                                  │                       │
+│ Total Area(In sqmts)                                                │ 3945                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 338.70                │
+│ Net Area(In sqmts)                                                  │ 3606.30               │
+│ Total Building Units (as per approved plan)                         │ 1                     │
+│ Proposed Building Units(as per agreement)                           │ 1                     │
+│ Boundaries East                                                     │ SY NO 148 PART        │
+│ Boundaries West                                                     │ HUDA LAND             │
+│ Boundaries North                                                    │ MUNCIPAL ROAD         │
+│ Boundaries South                                                    │ SY NO 147 148         │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  817.35 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA                          │
+│ Water Supply :                                          │ YES         │         0 │ 0                           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ STPnotProvided              │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOTLOTprovided              │
+│ Street Lighting :                                       │ NO          │         0 │ NA                          │
+│ Community Buildings :                                   │ NO          │         0 │ NA                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                          │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0                           │
+│ Energy management :                                     │ NO          │         0 │ NA                          │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ 0                           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ ElectricalMeterRoomProvided │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,103 @@
+Application No : P01400007675
+Coordinates    : 16.95039881015507_78.17103500578607
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ GALLERIA GARDENS    │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 04/01/2024          │
+│ Proposed Date of Completion                                                                        │ 30/09/2025          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/12/2024 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1st FLOOR            │
+│ Building Name                    │ JUBILEE HEIGHTS      │
+│ Street Name                      │ JUBILEE ENCLAVE      │
+│ Locality                         │ MADHAPUR             │
+│ Land mark                        │ ABOVE OLIVERS SCHOOL │
+│ State                            │ Telangana            │
+│ District                         │ Ranga Reddy          │
+│ Mandal                           │ Serilingampally      │
+│ Village/City/Town                │ Madhapur             │
+│ Pin Code                         │ 500081               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 79/P 80/P 81/P 86/P 87/P &169 │
+│ Plot No./House No.                                                  │                               │
+│ Total Area(In sqmts)                                                │ 139745.02                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00                            │
+│ Net Area(In sqmts)                                                  │ 139745.02                     │
+│ Total Building Units (as per approved plan)                         │                               │
+│ Proposed Building Units(as per agreement)                           │                               │
+│ Boundaries East                                                     │ OWNERS LAND                   │
+│ Boundaries West                                                     │ OWNERS LAND                   │
+│ Boundaries North                                                    │ 30 MTS ROAD                   │
+│ Boundaries South                                                    │ NEIGHBOURS LAND               │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 11853.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        00 │ 00        │
+│ Water Supply :                                          │ YES         │        00 │ 00        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        00 │ 00        │
+│ Storm Water Drains :                                    │ YES         │        00 │ 00        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        00 │ 00        │
+│ Street Lighting :                                       │ YES         │        00 │ 00        │
+│ Community Buildings :                                   │ YES         │        00 │ 00        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        00 │ 00        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        00 │ 00        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        00 │ 00        │
+│ Aggregate area of recreational Open Space :             │ YES         │        00 │ 00        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers                                                                                    │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────┤
+│                        287 │                  64757.5 │                                        00 │ No                                                                            │                                                                                                 │
+│                         35 │                  11853.5 │                                        00 │ Yes                                                                           │ 31,32,33,34,35,36,73,74,75,76,77,78,79,80,81,82,111,112,113,114,115,116,117,118,119,120,121,122 │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────╯

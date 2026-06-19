@@ -1,0 +1,94 @@
+Application No : P02200005238
+Coordinates    : 17.44971_78.606445
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 003721/BP/HMDA/0664/GHT/2022 │
+│ Project Name                                                                                       │ VENKATESWARA ABODE           │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 30/06/2022                   │
+│ Proposed Date of Completion                                                                        │ 30/06/2025                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────────────────────╮
+│ Field                            │ Value                                            │
+├──────────────────────────────────┼──────────────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ B-1 H.No.8-2-293/82/HE/55, Plot No.55            │
+│ Building Name                    │ NCB Towers                                       │
+│ Street Name                      │ Road No.70                                       │
+│ Locality                         │ Jubilee Hills                                    │
+│ Land mark                        │ Near State Bank of India, Nandagiri Hills Branch │
+│ State                            │ Telangana                                        │
+│ District                         │ Hyderabad                                        │
+│ Mandal                           │ Shaikpet                                         │
+│ Village/City/Town                │ JOURNALSIT COLONY                                │
+│ Pin Code                         │ 500110                                           │
+╰──────────────────────────────────┴──────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 33/5 AND 33/6     │
+│ Plot No./House No.                                                  │ 812               │
+│ Total Area(In sqmts)                                                │ 418.06            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 418.06            │
+│ Total Building Units (as per approved plan)                         │ 1                 │
+│ Proposed Building Units(as per agreement)                           │ 1                 │
+│ Boundaries East                                                     │ PLOT NO 847       │
+│ Boundaries West                                                     │ 30 FEET WIDE ROAD │
+│ Boundaries North                                                    │ 30 FEET WIDE ROAD │
+│ Boundaries South                                                    │ PLOT NO 813       │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  115.34 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA                                        │
+│ Water Supply :                                          │ YES         │       100 │ Bore well with Submersible pump Installed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Septic Tank & Soak pit                    │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                                        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK NOT GROUNDED                         │
+│ Street Lighting :                                       │ NO          │         0 │ NA                                        │
+│ Community Buildings :                                   │ NO          │         0 │ NA                                        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                                        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORK NOT GROUNDED                         │
+│ Energy management :                                     │ NO          │         0 │ NA                                        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        30 │ Transformer pedestal erected.             │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

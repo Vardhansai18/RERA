@@ -1,0 +1,94 @@
+Application No : P02200010193
+Coordinates    : 17.626393_78.522898
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │ 005043/HMDA/01513/SWDL/MDL1/2025 │
+│ Project Name                                                                                       │ CASAGRANDCRESTWOOD               │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 16/10/2025                       │
+│ Proposed Date of Completion                                                                        │ 16/10/2030                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                               │
+│ Is the project an MSB or a High-Rise?                                                              │ No                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ D.NO.4-50/P-1/13      │
+│ Building Name                    │ CASAGRAND             │
+│ Street Name                      │ BESIDE 01 Play School │
+│ Locality                         │ GACHIBOWLI            │
+│ Land mark                        │ BESIDE 01 Play School │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │ Serilingampally       │
+│ Village/City/Town                │ Gachi Bowli           │
+│ Pin Code                         │ 500032                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY.No.623/P,626/P      │
+│ Plot No./House No.                                                  │                        │
+│ Total Area(In sqmts)                                                │ 49082.96               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1608.74                │
+│ Net Area(In sqmts)                                                  │ 47474.22               │
+│ Total Building Units (as per approved plan)                         │ 131                    │
+│ Proposed Building Units(as per agreement)                           │ 131                    │
+│ Boundaries East                                                     │ Pudur Village Road     │
+│ Boundaries West                                                     │ Land in Sy no 624      │
+│ Boundaries North                                                    │ Land in Sy no 623 Part │
+│ Boundaries South                                                    │ Land in Sy no 626      │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2298.66 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

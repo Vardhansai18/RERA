@@ -1,0 +1,94 @@
+Application No : P02400010614
+Coordinates    : 17.408139299593905_78.30489869330133
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │ 003762/HMDA/01095/SWBP/SKP1/2025 │
+│ Project Name                                                                                       │ APR OLYMPIA                      │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 20/02/2026                       │
+│ Proposed Date of Completion                                                                        │ 20/02/2031                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                               │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────╮
+│ Field                            │ Value                                 │
+├──────────────────────────────────┼───────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 69                                    │
+│ Building Name                    │ APR GROUP CORPORATE CAPITAL           │
+│ Street Name                      │ MATRUSRI CO-OPERATIVE HOUSING SOCIETY │
+│ Locality                         │ MATRUSRI NAGAR                        │
+│ Land mark                        │ NORTH GATE NO.3                       │
+│ State                            │ Telangana                             │
+│ District                         │ Ranga Reddy                           │
+│ Mandal                           │ Serilingampally                       │
+│ Village/City/Town                │ Miyapur                               │
+│ Pin Code                         │ 500049                                │
+╰──────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                               │ Value                          │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 239 & 240                      │
+│ Plot No./House No.                                                  │ Part of Plot No.11             │
+│ Total Area(In sqmts)                                                │ 12829.32                       │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                              │
+│ Net Area(In sqmts)                                                  │ 12829.32                       │
+│ Total Building Units (as per approved plan)                         │ 1                              │
+│ Proposed Building Units(as per agreement)                           │ 1                              │
+│ Boundaries East                                                     │ 36 M WIDE ROAD                 │
+│ Boundaries West                                                     │ LAND OF YULA CONSTRUCTIONS LLP │
+│ Boundaries North                                                    │ LAND OF YULA CONSTRUCTIONS LLP │
+│ Boundaries South                                                    │ PLOT NO 10                     │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 19228.9 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ YET TO START │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO START │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO START │
+│ Community Buildings :                                   │ YES         │         0 │ YET TO START │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO START │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET TO START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

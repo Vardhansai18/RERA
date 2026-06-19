@@ -1,0 +1,115 @@
+Application No : P02000003759
+Coordinates    : 17.664078855316635_78.70410957570189
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ AXIA GREEN NEST-II  │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 29/09/2021          │
+│ Proposed Date of Completion                                                                        │ 28/09/2026          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────╮
+│ Field                            │ Value                           │
+├──────────────────────────────────┼─────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 18-449 ,PLOT NO 133 FLAT NO 202 │
+│ Building Name                    │ SAI KRUPA KOKKULAS APPTS        │
+│ Street Name                      │ MALLIKARJUNA NAGAR              │
+│ Locality                         │ MALKAJGIRI                      │
+│ Land mark                        │ NA                              │
+│ State                            │ Telangana                       │
+│ District                         │ Medchal-Malkajgiri              │
+│ Mandal                           │ Malkajgiri                      │
+│ Village/City/Town                │ Mallikarjuna Nagar              │
+│ Pin Code                         │ 500047                          │
+╰──────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 78/EE/1/1/2,78/EE/1/1/2 AND 78/EE/2 │
+│ Plot No./House No.                                                  │                                     │
+│ Total Area(In sqmts)                                                │ 11938                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                   │
+│ Net Area(In sqmts)                                                  │ 11938.00                            │
+│ Total Building Units (as per approved plan)                         │                                     │
+│ Proposed Building Units(as per agreement)                           │                                     │
+│ Boundaries East                                                     │ OTHERS LAND                         │
+│ Boundaries West                                                     │ OTHERS LAND                         │
+│ Boundaries North                                                    │ ROAD                                │
+│ Boundaries South                                                    │ OTHERS LAND                         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1246 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ TO BE STARTED │
+│ Water Supply :                                          │ YES         │         0 │ TO BE STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE STARTED │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA            │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA            │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE STARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers   │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                      194 │                                         0 │ No                                                                            │                │
+│                          1 │                      223 │                                         0 │ No                                                                            │                │
+│                          1 │                      229 │                                         0 │ No                                                                            │                │
+│                          1 │                      230 │                                         0 │ Yes                                                                           │ 6              │
+│                          1 │                      232 │                                         0 │ Yes                                                                           │ 4              │
+│                          1 │                      246 │                                         0 │ No                                                                            │                │
+│                          1 │                      249 │                                         0 │ No                                                                            │                │
+│                         13 │                      251 │                                         0 │ Yes                                                                           │ 5              │
+│                          1 │                      252 │                                         0 │ No                                                                            │                │
+│                          2 │                      268 │                                         0 │ Yes                                                                           │ 2 and 3        │
+│                          1 │                      379 │                                         0 │ No                                                                            │                │
+│                          1 │                      385 │                                         0 │ No                                                                            │                │
+│                          1 │                      370 │                                         0 │ No                                                                            │                │
+│                          1 │                      384 │                                         0 │ No                                                                            │                │
+│                          1 │                      272 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

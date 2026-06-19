@@ -1,0 +1,94 @@
+Application No : P02400008532
+Coordinates    : 17.465905106186913_78.34476168368066
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ GHMC        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ VIDHA       │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 16/07/2024  │
+│ Proposed Date of Completion                                                                        │ 16/07/2029  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 187 A            │
+│ Building Name                    │ AURA HOMES       │
+│ Street Name                      │ MASJID BANDA     │
+│ Locality                         │ GOUTAMI ENCLACE  │
+│ Land mark                        │ OPP FORTUNE NEST │
+│ State                            │ Telangana        │
+│ District                         │ Ranga Reddy      │
+│ Mandal                           │ Serilingampally  │
+│ Village/City/Town                │ Kondapur         │
+│ Pin Code                         │ 500084           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 187 P                        │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 4151.51                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                            │
+│ Net Area(In sqmts)                                                  │ 4151.51                      │
+│ Total Building Units (as per approved plan)                         │ 1                            │
+│ Proposed Building Units(as per agreement)                           │ 1                            │
+│ Boundaries East                                                     │ 40 FEET ROAD                 │
+│ Boundaries West                                                     │ LAND IN SURVEY NO 182        │
+│ Boundaries North                                                    │ PAVANI AQUA APARTMENTS       │
+│ Boundaries South                                                    │ GOUTHAMI PARADISE APARTMENTS │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3842.12 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Energy management        :                              │ NO          │         0 │ NA               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Work Not Started │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        20 │ Work in Progress │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA               │
+│ Water Supply :                                          │ YES         │       100 │ Work in Progress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Work Not Started │
+│ Storm Water Drains :                                    │ YES         │         0 │ Work Not Started │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Work Not Started │
+│ Street Lighting :                                       │ NO          │         0 │ NA               │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Work Not Started │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Work Not Started │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Work Not Started │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

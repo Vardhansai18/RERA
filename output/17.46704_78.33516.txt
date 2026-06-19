@@ -1,0 +1,94 @@
+Application No : P02400010191
+Coordinates    : 17.46704_78.33516
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                             │
+│ Plan Approval Number                                                                               │ 000302/GHMC/01622/SWBP/SLP1/2025 │
+│ Project Name                                                                                       │ SUNSHINE HIGH STREET             │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 12/09/2025                       │
+│ Proposed Date of Completion                                                                        │ 30/09/2027                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Commercial                       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │ No                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 2-102 SY NO 284        │
+│ Building Name                    │ SUNSHINE DEVELOPERS         │
+│ Street Name                      │ PUPPALGUDA VILLAGE          │
+│ Locality                         │ GANDIPET MANDAL             │
+│ Land mark                        │ NEAR THE FUTURE KIDS SCHOOL │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │ Gandipet                    │
+│ Village/City/Town                │ Puppalguda                  │
+│ Pin Code                         │ 500075                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO 121/3 AND122/3                               │
+│ Plot No./House No.                                                  │                                                    │
+│ Total Area(In sqmts)                                                │ 1780.28                                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 90.41                                              │
+│ Net Area(In sqmts)                                                  │ 1689.87                                            │
+│ Total Building Units (as per approved plan)                         │ 1                                                  │
+│ Proposed Building Units(as per agreement)                           │ 1                                                  │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                                    │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                                    │
+│ Boundaries North                                                    │ EXISTING 120FT WIDE ROAD LEADING TO KONDAPUR VILLA │
+│ Boundaries South                                                    │ SBI TRAINING CENTRE                                │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  840.42 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details           │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA                │
+│ Water Supply :                                          │ YES         │         0 │ Works in Progress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Works in Progress │
+│ Storm Water Drains :                                    │ YES         │         0 │ Works in Progress │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Works in Progress │
+│ Street Lighting :                                       │ NO          │         0 │ NA                │
+│ Community Buildings :                                   │ NO          │         0 │ NA                │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Works in Progress │
+│ Energy management :                                     │ NO          │         0 │ NA                │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Works in Progress │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────╯
+
+[!] Section not found: Plot Details

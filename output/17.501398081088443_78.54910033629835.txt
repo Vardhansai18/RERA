@@ -1,0 +1,94 @@
+Application No : P02200002075
+Coordinates    : 17.501398081088443_78.54910033629835
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 2/C28/00654/2020 │
+│ Project Name                                                                                       │ Tamanna          │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 20/01/2020       │
+│ Proposed Date of Completion                                                                        │ 31/12/2021       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 20-40                       │
+│ Building Name                    │ PRASADS                     │
+│ Street Name                      │ STREET NO 19                │
+│ Locality                         │ GAUTHAM NAGAR               │
+│ Land mark                        │ NEAR GAUTHAM NAGAR BUS STOP │
+│ State                            │ Telangana                   │
+│ District                         │ Medchal-Malkajgiri          │
+│ Mandal                           │ Malkajgiri                  │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500047                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                               │ Value                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 150, 152 & 154             │
+│ Plot No./House No.                                                  │ 16, 18 & 19                │
+│ Total Area(In sqmts)                                                │ 745.54                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2.08                       │
+│ Net Area(In sqmts)                                                  │ 743.46                     │
+│ Total Building Units (as per approved plan)                         │ 1                          │
+│ Proposed Building Units(as per agreement)                           │ 1                          │
+│ Boundaries East                                                     │ Plot 20 Plot 21            │
+│ Boundaries West                                                     │ 30 Feet Wide Road          │
+│ Boundaries North                                                    │ Plot 16 A and Plot 18 Part │
+│ Boundaries South                                                    │ 40 Feet Wide Road          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  189.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ Yet to start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to start │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to start │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to start │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

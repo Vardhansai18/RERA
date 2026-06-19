@@ -1,0 +1,94 @@
+Application No : P02700002365
+Coordinates    : 18.4641751_79.0875633
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ DTCP                 │
+│ Plan Approval Number                                                                               │ 3145/Laxmipur/2020/0 │
+│ Project Name                                                                                       │ SREE LAXMI TOWERS    │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 30/08/2020           │
+│ Proposed Date of Completion                                                                        │ 30/08/2026           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────╮
+│ Field                            │ Value         │
+├──────────────────────────────────┼───────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-66          │
+│ Building Name                    │ 1-66          │
+│ Street Name                      │ GODISELAPET   │
+│ Locality                         │ GODISELAPET   │
+│ Land mark                        │ GODISELAPET   │
+│ State                            │ Telangana     │
+│ District                         │ Jagithyal     │
+│ Mandal                           │ Velgatoor     │
+│ Village/City/Town                │ GODISHALAPETA │
+│ Pin Code                         │ 505526        │
+╰──────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │ 23                        │
+│ Plot No./House No.                                                  │ 27 & 25(PART)             │
+│ Total Area(In sqmts)                                                │ 842.03                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                         │
+│ Net Area(In sqmts)                                                  │ 842.03                    │
+│ Total Building Units (as per approved plan)                         │ 1                         │
+│ Proposed Building Units(as per agreement)                           │ 1                         │
+│ Boundaries East                                                     │ 33 FEET WIDE ROAD         │
+│ Boundaries West                                                     │ PLOT NO 25 AND PLOT NO 26 │
+│ Boundaries North                                                    │ OPEN PLACE OF OTHERS      │
+│ Boundaries South                                                    │ OPEN PLACE OF OTHERS      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  182.82 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

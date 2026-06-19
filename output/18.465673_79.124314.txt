@@ -1,0 +1,94 @@
+Application No : P02700006005
+Coordinates    : 18.465673_79.124314
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                                                              │ Value         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Authority Name                                                                                     │               │
+│ Plan Approval Number                                                                               │               │
+│ Project Name                                                                                       │ SRI SAI NIVAS │
+│ Project Status                                                                                     │ New Project   │
+│ Approved Date                                                                                      │ 08/02/2023    │
+│ Proposed Date of Completion                                                                        │ 08/02/2026    │
+│ Litigations related to the project ?                                                               │ No            │
+│ Project Type                                                                                       │ Residential   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes           │
+│ Is the project an MSB or a High-Rise?                                                              │               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────╮
+│ Field                            │ Value      │
+├──────────────────────────────────┼────────────┤
+│ House No/Sy. No/Block No/Plot No │ 10-4       │
+│ Building Name                    │ 10-4       │
+│ Street Name                      │ JULAPALLE  │
+│ Locality                         │ JULAPALLE  │
+│ Land mark                        │ JULAPALLE  │
+│ State                            │ Telangana  │
+│ District                         │ Peddapalli │
+│ Mandal                           │            │
+│ Village/City/Town                │            │
+│ Pin Code                         │ 505525     │
+╰──────────────────────────────────┴────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                                                               │ Value                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 351/A                                      │
+│ Plot No./House No.                                                  │                                            │
+│ Total Area(In sqmts)                                                │ 730.79                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                          │
+│ Net Area(In sqmts)                                                  │ 730.79                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                          │
+│ Proposed Building Units(as per agreement)                           │ 1                                          │
+│ Boundaries East                                                     │ 9M WIDE ROAD                               │
+│ Boundaries West                                                     │ OPEN LAND OF DR BHOOM REDDY                │
+│ Boundaries North                                                    │ OPEN LAND OF M SUJATHA                     │
+│ Boundaries South                                                    │ OPEN LAND OF KALAKONDA SATYANARAYANA REDDY │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  183.71 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

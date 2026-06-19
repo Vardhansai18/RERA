@@ -1,0 +1,94 @@
+Application No : P02400003715
+Coordinates    : 17.4017654_78.3382278
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                   │
+│ Plan Approval Number                                                                               │ 048077/Z0A/R1/U6/HMD   │
+│ Project Name                                                                                       │ PRESTIGE BEVERLY HILLS │
+│ Project Status                                                                                     │ New Project            │
+│ Approved Date                                                                                      │ 29/10/2021             │
+│ Proposed Date of Completion                                                                        │ 29/10/2027             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                     │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Level 1         │
+│ Building Name                    │ Merchant Towers │
+│ Street Name                      │ Road No 4       │
+│ Locality                         │ Banjara Hills   │
+│ Land mark                        │ GVK One Mall    │
+│ State                            │ Telangana       │
+│ District                         │ Hyderabad       │
+│ Mandal                           │                 │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 500034          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 100, 109, 114   │
+│ Plot No./House No.                                                  │ 9               │
+│ Total Area(In sqmts)                                                │ 23755.05        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 462.68          │
+│ Net Area(In sqmts)                                                  │ 23292.37        │
+│ Total Building Units (as per approved plan)                         │ 3               │
+│ Proposed Building Units(as per agreement)                           │ 3               │
+│ Boundaries East                                                     │ 36m Road        │
+│ Boundaries West                                                     │ Plot no 8       │
+│ Boundaries North                                                    │ Outer Ring Road │
+│ Boundaries South                                                    │ Plot No 10      │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 15890.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         3 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         3 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         2 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

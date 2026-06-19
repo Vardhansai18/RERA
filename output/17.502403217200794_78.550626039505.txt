@@ -1,0 +1,94 @@
+Application No : P02200004205
+Coordinates    : 17.502403217200794_78.550626039505
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────╮
+│ Field                                                                                              │ Value                                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                  │
+│ Plan Approval Number                                                                               │ 0093/GHMC/SEC/2022-BP                 │
+│ Project Name                                                                                       │ DR PADMASREE AND GVSR LUXURIOUS ABODE │
+│ Project Status                                                                                     │ New Project                           │
+│ Approved Date                                                                                      │ 04/02/2022                            │
+│ Proposed Date of Completion                                                                        │ 04/02/2025                            │
+│ Litigations related to the project ?                                                               │ Yes                                   │
+│ Project Type                                                                                       │ Residential                           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                   │
+│ Is the project an MSB or a High-Rise?                                                              │                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────╮
+│ Field                            │ Value                              │
+├──────────────────────────────────┼────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 37-126/1/1                         │
+│ Building Name                    │ L.K and Dr.Psr Commercial Building │
+│ Street Name                      │ Sree Colony Main Road              │
+│ Locality                         │ Neredmet X Roads                   │
+│ Land mark                        │ Opposite SBI Defence Colony Branch │
+│ State                            │ Telangana                          │
+│ District                         │ Medchal-Malkajgiri                 │
+│ Mandal                           │ Malkajgiri                         │
+│ Village/City/Town                │                                    │
+│ Pin Code                         │ 500056                             │
+╰──────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                               │ Value            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Sy.No/TS No.                                                        │ 137, 140, 150    │
+│ Plot No./House No.                                                  │                  │
+│ Total Area(In sqmts)                                                │ 1377.8           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                │
+│ Net Area(In sqmts)                                                  │ 1377.80          │
+│ Total Building Units (as per approved plan)                         │ 2                │
+│ Proposed Building Units(as per agreement)                           │ 2                │
+│ Boundaries East                                                     │ PLOT NO 64       │
+│ Boundaries West                                                     │ PLOT NO 57       │
+│ Boundaries North                                                    │ PLOT NO 55 TO 50 │
+│ Boundaries South                                                    │ 30 FEET ROAD     │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   376.7 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Green Strip/TOT LOT/Park  :                             │ YES         │         0 │ TO BE DONE │
+│ Street Lighting :                                       │ YES         │         0 │ TO BE DONE │
+│ Community Buildings :                                   │ NO          │         0 │ NA         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE DONE │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE DONE │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA         │
+│ Internal Roads & Footpaths :                            │ YES         │         0 │ TO BE DONE │
+│ Water Supply :                                          │ YES         │         0 │ TO BE DONE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA         │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE DONE │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400008328
+Coordinates    : 17.499142722360503_78.32007999632562
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                    │
+│ Plan Approval Number                                                                               │                         │
+│ Project Name                                                                                       │ SVS AMPLE HOMES-BLOCK-D │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 25/04/2024              │
+│ Proposed Date of Completion                                                                        │ 25/04/2027              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO. 401     │
+│ Building Name                    │ SV RESIDENCY     │
+│ Street Name                      │ MADHAVINAGAR     │
+│ Locality                         │ KUKATPALLY       │
+│ Land mark                        │ OPP. KPHB COLONY │
+│ State                            │ Telangana        │
+│ District                         │ Ranga Reddy      │
+│ Mandal                           │                  │
+│ Village/City/Town                │                  │
+│ Pin Code                         │ 500072           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────╮
+│ Field                                                               │ Value                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 176 AND 176/A/1                       │
+│ Plot No./House No.                                                  │ OPEN LAND IN SURVEY NO S 176& 176/A/1 │
+│ Total Area(In sqmts)                                                │ 4011.51                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                     │
+│ Net Area(In sqmts)                                                  │ 4011.51                               │
+│ Total Building Units (as per approved plan)                         │ 1                                     │
+│ Proposed Building Units(as per agreement)                           │ 1                                     │
+│ Boundaries East                                                     │ 30FT WIDE ROAD                        │
+│ Boundaries West                                                     │ OTHERS LAND AND SY NO 176             │
+│ Boundaries North                                                    │ NALA                                  │
+│ Boundaries South                                                    │ SY NO 186                             │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  856.25 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,96 @@
+Application No : P02400000405
+Coordinates    : 17.39407764566185_78.3569657346984
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                   │
+│ Plan Approval Number                                                                               │                        │
+│ Project Name                                                                                       │ MUPPA AKSHAJA INSIGNIA │
+│ Project Status                                                                                     │ New Project            │
+│ Approved Date                                                                                      │ 16/11/2018             │
+│ Proposed Date of Completion                                                                        │ 30/06/2022             │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/12/2021 00:00:00    │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                    │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO A-6, A-7, 4th FLOOR    │
+│ Building Name                    │ MUPPA AKSHAJA ELYSIUM       │
+│ Street Name                      │ PANCHAVATI COLONY           │
+│ Locality                         │ MANIKONDA                   │
+│ Land mark                        │ ABOVE RATNADEEP SUPERMARKET │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │ Shaikpet                    │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500089                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                               │ Value                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 276,280,281,282,283               │
+│ Plot No./House No.                                                  │                                   │
+│ Total Area(In sqmts)                                                │ 6251.07                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 464.90                            │
+│ Net Area(In sqmts)                                                  │ 5786.17                           │
+│ Total Building Units (as per approved plan)                         │ 1                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                 │
+│ Boundaries East                                                     │ RIDHI RESIDENTIAL APPARTMENTS     │
+│ Boundaries West                                                     │ ALANKRITA RESIDENTIAL APPARTMENTS │
+│ Boundaries North                                                    │ ROAD                              │
+│ Boundaries South                                                    │ 40 FEET ROAD                      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2419.67 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────┤
+│ Internal Roads & Footpaths         :                    │ YES         │       100 │ NA                          │
+│ Water Supply :                                          │ YES         │       100 │ BOREWELL                    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ STPSTRUCTURALWORKSCOMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ NA                          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ ONLY TREE PLANTING          │
+│ Street Lighting :                                       │ YES         │       100 │ NA                          │
+│ Community Buildings :                                   │ YES         │       100 │ CLUB HOUSE                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ NA                          │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ NA                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ ONLY RAIN WATER HARVESTING  │
+│ Energy management :                                     │ YES         │       100 │ NA                          │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ NA                          │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ TRANSFARMER                 │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                          │
+│ Gates and Swimming Pool :                               │ YES         │       100 │ NA                          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────╯
+
+[!] Section not found: Plot Details

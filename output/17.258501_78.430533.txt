@@ -1,0 +1,94 @@
+Application No : P02400010903
+Coordinates    : 17.258501_78.430533
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                                                              │ Value                           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                            │
+│ Plan Approval Number                                                                               │ 001881/HMDA/00543/SWDL/SHZ/2025 │
+│ Project Name                                                                                       │ TRENDSET LEGACY                 │
+│ Project Status                                                                                     │ New Project                     │
+│ Approved Date                                                                                      │ 03/01/2026                      │
+│ Proposed Date of Completion                                                                        │ 02/01/2031                      │
+│ Litigations related to the project ?                                                               │ No                              │
+│ Project Type                                                                                       │ Residential                     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                             │
+│ Is the project an MSB or a High-Rise?                                                              │ No                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6-3-680/ 7 /203, NO 7    │
+│ Building Name                    │ SRIDURGA CHAMBERS        │
+│ Street Name                      │ TAKUR HARI PRASAD LANE   │
+│ Locality                         │ PUNJAGUTTA               │
+│ Land mark                        │ NEAR RAJIV GANDHI STATUE │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │                          │
+│ Village/City/Town                │                          │
+│ Pin Code                         │ 500082                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 184 P,185P,186P,245P,246P,247P&248P         │
+│ Plot No./House No.                                                  │                                             │
+│ Total Area(In sqmts)                                                │ 90345.98                                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2181.09                                     │
+│ Net Area(In sqmts)                                                  │ 88164.89                                    │
+│ Total Building Units (as per approved plan)                         │ 63                                          │
+│ Proposed Building Units(as per agreement)                           │ 63                                          │
+│ Boundaries East                                                     │ Airport Road                                │
+│ Boundaries West                                                     │ Survey No 103 of Shamshabad                 │
+│ Boundaries North                                                    │ Road from Shamshabad to Mamidipalli Village │
+│ Boundaries South                                                    │ international Airport                       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  7690.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │ Yet to start │
+│ Water Supply :                                          │ YES         │         0 │ Yet to start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to start │
+│ Energy management :                                     │ YES         │         0 │ Yet to start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

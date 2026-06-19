@@ -1,0 +1,94 @@
+Application No : P02200008030
+Coordinates    : 17.189145_78.646508
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ VIJAYA BHERI ARCADE │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 06/09/2023          │
+│ Proposed Date of Completion                                                                        │ 06/09/2028          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 107A,4TH FLOOR            │
+│ Building Name                    │ B                         │
+│ Street Name                      │ ARUNODYA NAGAR            │
+│ Locality                         │ NAGOLE                    │
+│ Land mark                        │ ABOVE METRO CITY HOSPITAL │
+│ State                            │ Telangana                 │
+│ District                         │ Medchal-Malkajgiri        │
+│ Mandal                           │ Uppal                     │
+│ Village/City/Town                │ Nagole                    │
+│ Pin Code                         │ 500068                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 410/A, 410/AA                │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 12139.68                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 214.76                       │
+│ Net Area(In sqmts)                                                  │ 11924.92                     │
+│ Total Building Units (as per approved plan)                         │ 3                            │
+│ Proposed Building Units(as per agreement)                           │ 3                            │
+│ Boundaries East                                                     │ LAND BELONGS TO SEKAR REDDY  │
+│ Boundaries West                                                     │ ROAD TO FIRANGI CANAL        │
+│ Boundaries North                                                    │ LAND BELONGS TO P YADI REDDY │
+│ Boundaries South                                                    │ LAND OF VENDORS              │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2975.72 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA           │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

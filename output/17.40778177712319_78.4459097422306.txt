@@ -1,0 +1,94 @@
+Application No : P02400003652
+Coordinates    : 17.40778177712319_78.4459097422306
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ GHMC         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ VASAVI SKYLA │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 22/11/2021   │
+│ Proposed Date of Completion                                                                        │ 22/11/2027   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Residential  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes          │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────╮
+│ Field                            │ Value                              │
+├──────────────────────────────────┼────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1ST FLOOR A-2-120/86/9/A/1 12 2 13 │
+│ Building Name                    │ NORTH END                          │
+│ Street Name                      │ ANILATH MAJA HOUSING SOCIETY       │
+│ Locality                         │ BANJARAHILLS                       │
+│ Land mark                        │ HYDERABAD                          │
+│ State                            │ Telangana                          │
+│ District                         │ Hyderabad                          │
+│ Mandal                           │                                    │
+│ Village/City/Town                │                                    │
+│ Pin Code                         │ 500034                             │
+╰──────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 36,37,38,39,40,41 │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 24552.86          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1473.23           │
+│ Net Area(In sqmts)                                                  │ 23079.63          │
+│ Total Building Units (as per approved plan)                         │ 6                 │
+│ Proposed Building Units(as per agreement)                           │ 6                 │
+│ Boundaries East                                                     │ OTHERS LAND       │
+│ Boundaries West                                                     │ OTHERS LAND       │
+│ Boundaries North                                                    │ OTHERS LAND       │
+│ Boundaries South                                                    │ OTHERS LAND       │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2418.81 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │         0 │ YET TO START │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO START │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO START │
+│ Community Buildings :                                   │ YES         │         0 │ YET TO START │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO START │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YET TO START │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET TO START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YET TO START │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

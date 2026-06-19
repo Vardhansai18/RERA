@@ -1,0 +1,95 @@
+Application No : P02400000270
+Coordinates    : 17.465148_78.378321
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                   │
+│ Plan Approval Number                                                                               │ 1/C12/02711/2017       │
+│ Project Name                                                                                       │ Silversand Cyberdyne 2 │
+│ Project Status                                                                                     │ On-Going Project       │
+│ Approved Date                                                                                      │                        │
+│ Proposed Date of Completion                                                                        │ 26/03/2023             │
+│ Revised Proposed Date of Completion                                                                │ 26/03/2023             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                     │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No 102                 │
+│ Building Name                    │ Silversand Cyberdyne 1      │
+│ Street Name                      │ H.No.2-41/5/A/3 Plot No.5&6 │
+│ Locality                         │ Khanamet                    │
+│ Land mark                        │ Near Hitex                  │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │ Serilingampally             │
+│ Village/City/Town                │ Kannamet                    │
+│ Pin Code                         │ 500084                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 41/5                                                                                              │
+│ Plot No./House No.                                                  │ H.No. 2-45/5/A/3 (PART), ON PLOT No. 6 (PART), H.No. 2-41/5/A/1 (PART), ON PLOT Nos. 7 & 8 (PART) │
+│ Total Area(In sqmts)                                                │ 674.71                                                                                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                                 │
+│ Net Area(In sqmts)                                                  │ 674.71                                                                                            │
+│ Total Building Units (as per approved plan)                         │ 1                                                                                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                                                 │
+│ Boundaries East                                                     │ 30 Feet Road                                                                                      │
+│ Boundaries West                                                     │ Neighbours Land                                                                                   │
+│ Boundaries North                                                    │ Neighbours Land                                                                                   │
+│ Boundaries South                                                    │ Neighbours Land                                                                                   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  170.34 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │ Completed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Completed │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ Completed │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Completed │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Completed │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200004718
+Coordinates    : 17.439166_78.644711
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 039432/GHT/R1/U6/HMDA/25092020 │
+│ Project Name                                                                                       │ Vijaya Hieghts                 │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 07/04/2021                     │
+│ Proposed Date of Completion                                                                        │ 05/04/2027                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H.NO.167           │
+│ Building Name                    │ NA                 │
+│ Street Name                      │ BUDDA NAGAR        │
+│ Locality                         │ MEDCHAL MALKAJGIRI │
+│ Land mark                        │ BUDDA NAGAR        │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Uppal              │
+│ Village/City/Town                │ Uppal              │
+│ Pin Code                         │ 500092             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                               │ Value       │
+├─────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Sy.No/TS No.                                                        │ 1           │
+│ Plot No./House No.                                                  │             │
+│ Total Area(In sqmts)                                                │ 3372.40     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0           │
+│ Net Area(In sqmts)                                                  │ 3372.40     │
+│ Total Building Units (as per approved plan)                         │ 1           │
+│ Proposed Building Units(as per agreement)                           │ 1           │
+│ Boundaries East                                                     │ OTHERS LAND │
+│ Boundaries West                                                     │ OTHERS LAND │
+│ Boundaries North                                                    │ ROAD        │
+│ Boundaries South                                                    │ OTHERS LAND │
+╰─────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  847.65 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │        20 │ WORK UNDER PROGRESS │
+│ Water Supply :                                          │ YES         │         0 │ TO BE STARTED       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED       │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE STARTED       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE STARTED       │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA                  │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

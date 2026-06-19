@@ -1,0 +1,106 @@
+Application No : P02400000102
+Coordinates    : 17.3457378_78.3877913
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000090/LO/Plg/HMDA/2017 │
+│ Project Name                                                                                       │ GKRS Palacio            │
+│ Project Status                                                                                     │ On-Going Project        │
+│ Approved Date                                                                                      │ 20/11/2017              │
+│ Proposed Date of Completion                                                                        │ 31/10/2022              │
+│ Revised Proposed Date of Completion                                                                │ 31/10/2022              │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/10/2021 00:00:00     │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────╮
+│ Field                            │ Value                           │
+├──────────────────────────────────┼─────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No 103 and 104             │
+│ Building Name                    │ fortune chambers                │
+│ Street Name                      │ image garden function hall road │
+│ Locality                         │ Madhapur                        │
+│ Land mark                        │ opp HDFC Bank                   │
+│ State                            │ Telangana                       │
+│ District                         │ Ranga Reddy                     │
+│ Mandal                           │ Serilingampally                 │
+│ Village/City/Town                │ Madhapur                        │
+│ Pin Code                         │ 500081                          │
+╰──────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 41/E and 13/AA/8              │
+│ Plot No./House No.                                                  │ NA                            │
+│ Total Area(In sqmts)                                                │ 32789.04                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0.00                          │
+│ Net Area(In sqmts)                                                  │ 32789.04                      │
+│ Total Building Units (as per approved plan)                         │ 84                            │
+│ Proposed Building Units(as per agreement)                           │ 84                            │
+│ Boundaries East                                                     │ Neighbours Land               │
+│ Boundaries West                                                     │ Neighbours Land               │
+│ Boundaries North                                                    │ SMR Vinay Casa Carino Project │
+│ Boundaries South                                                    │ 40 feet road                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1226.77 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                 │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────────────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │        90 │                                         │
+│ Water Supply :                                          │ YES         │       100 │                                         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │                                         │
+│ Storm Water Drains :                                    │ YES         │       100 │ Not yet started                         │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                                      │
+│ Street Lighting :                                       │ YES         │       100 │ Not yet started                         │
+│ Community Buildings :                                   │ YES         │       100 │                                         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ Not yet started                         │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ Not yet started                         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Not yet started                         │
+│ Energy management :                                     │ YES         │       100 │ Not yet started                         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                      │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Not yet started                         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                      │
+│ Clubhouse :                                             │ YES         │         0 │ Excavation completed Plinth in progress │
+│ Swimming pool with changing rooms :                     │ YES         │         0 │ Not yet started                         │
+│ Tennis Court :                                          │ YES         │         0 │ Not yet started                         │
+│ Badminton Court :                                       │ YES         │         0 │ Not yet started                         │
+│ Half Basket Ball Court :                                │ YES         │         0 │ Not yet started                         │
+│ Children Play Area :                                    │ YES         │         0 │ Not yet started                         │
+│ Seating Spaces :                                        │ YES         │         0 │ Not yet started                         │
+│ Landscaped Lawns :                                      │ YES         │         0 │ Not yet started                         │
+│ Amphitheatre :                                          │ YES         │         0 │ Not yet started                         │
+│ Jogging Track :                                         │ YES         │         0 │ Not yet started                         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

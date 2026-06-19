@@ -1,0 +1,94 @@
+Application No : P02400003990
+Coordinates    : 17.40462_78.363597
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                         │
+│ Plan Approval Number                                                                               │                                              │
+│ Project Name                                                                                       │ THE VUE RESIDENCES                           │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 22/10/2021                                   │
+│ Proposed Date of Completion                                                                        │ 21/10/2027                                   │
+│ Litigations related to the project ?                                                               │ Yes                                          │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                          │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 7-1-79 AND 80, UNIT NO.501 │
+│ Building Name                    │ ANAND CAPITAL              │
+│ Street Name                      │ ANNADORAI STREET           │
+│ Locality                         │ AMEERPET                   │
+│ Land mark                        │ RATNADEEP SUPER MARKET     │
+│ State                            │ Telangana                  │
+│ District                         │ Hyderabad                  │
+│ Mandal                           │ AMEERPET                   │
+│ Village/City/Town                │ GURUDWARA                  │
+│ Pin Code                         │ 500016                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                               │ Value                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Sy.No/TS No.                                                        │ 441,442 & 447 PART       │
+│ Plot No./House No.                                                  │                          │
+│ Total Area(In sqmts)                                                │ 39728.34                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                        │
+│ Net Area(In sqmts)                                                  │ 39728.34                 │
+│ Total Building Units (as per approved plan)                         │ 8                        │
+│ Proposed Building Units(as per agreement)                           │ 8                        │
+│ Boundaries East                                                     │ PROPOSED 30MT ROAD       │
+│ Boundaries West                                                     │ NALA AND ROAD            │
+│ Boundaries North                                                    │ THE VUE COMMERCIAL BLOCK │
+│ Boundaries South                                                    │ NALA AND APPROACH ROAD   │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 22316.1 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

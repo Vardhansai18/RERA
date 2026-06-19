@@ -1,0 +1,95 @@
+Application No : P02200005120
+Coordinates    : 17.54116378846791_78.48866128124948
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │                         │
+│ Project Name                                                                                       │ VAISHNAVI LAMANI ARCADE │
+│ Project Status                                                                                     │ On-Going Project        │
+│ Approved Date                                                                                      │ 23/01/2020              │
+│ Proposed Date of Completion                                                                        │ 23/01/2026              │
+│ Revised Proposed Date of Completion                                                                │ 23/01/2026              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Commercial              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3-5-1139/1 FLAT NO 204 │
+│ Building Name                    │ GNR ARCHIES PLAZA      │
+│ Street Name                      │ RAMKOTI                │
+│ Locality                         │ RAMKOTI                │
+│ Land mark                        │ OPP TARAKARAMA THEATRE │
+│ State                            │ Telangana              │
+│ District                         │ Hyderabad              │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500001                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 158 & 160 PART                  │
+│ Plot No./House No.                                                  │ OPEN                            │
+│ Total Area(In sqmts)                                                │ 2702.29                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 905.92                          │
+│ Net Area(In sqmts)                                                  │ 1796.37                         │
+│ Total Building Units (as per approved plan)                         │ 1                               │
+│ Proposed Building Units(as per agreement)                           │ 1                               │
+│ Boundaries East                                                     │ LAND BELONGS TO P RADHIKA REDDY │
+│ Boundaries West                                                     │ ROAD                            │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                 │
+│ Boundaries South                                                    │ ROAD                            │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  630.57 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │       100 │ Completed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Completed │
+│ Street Lighting :                                       │ YES         │       100 │ Completed │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Completed │
+│ Energy management :                                     │ YES         │       100 │ Completed │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Completed │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

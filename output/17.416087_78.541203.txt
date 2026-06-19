@@ -1,0 +1,94 @@
+Application No : P02200003932
+Coordinates    : 17.416087_78.541203
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                                                              │ Value           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Authority Name                                                                                     │ GHMC            │
+│ Plan Approval Number                                                                               │ 1/C1/09612/2021 │
+│ Project Name                                                                                       │ SHYAM NIVAS     │
+│ Project Status                                                                                     │ New Project     │
+│ Approved Date                                                                                      │ 14/09/2021      │
+│ Proposed Date of Completion                                                                        │ 14/09/2027      │
+│ Litigations related to the project ?                                                               │ No              │
+│ Project Type                                                                                       │ Residential     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes             │
+│ Is the project an MSB or a High-Rise?                                                              │                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3-6-674/74      │
+│ Building Name                    │ LALITHA AVENUE  │
+│ Street Name                      │ STREET NO.10    │
+│ Locality                         │ HIMAYATHNAGAR   │
+│ Land mark                        │ NA              │
+│ State                            │ Telangana       │
+│ District                         │ Hyderabad       │
+│ Mandal                           │ Himayatha Nagar │
+│ Village/City/Town                │                 │
+│ Pin Code                         │ 500029          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 15,15/7,16/1,16/2,11/1,11/2,12,13,14,14/PIKI,14/PIKI,14/PIKI and 14/PIKI │
+│ Plot No./House No.                                                  │ 1-2-99/2, 1-2-99/2/FF AND 1-2-99/R ON PLOT NO.5 AND 6 PART OF BLOCK-A    │
+│ Total Area(In sqmts)                                                │ 1668.69                                                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                        │
+│ Net Area(In sqmts)                                                  │ 1668.69                                                                  │
+│ Total Building Units (as per approved plan)                         │ 1                                                                        │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                        │
+│ Boundaries East                                                     │ Plot No 8 9 and 10 of block a                                            │
+│ Boundaries West                                                     │ 12mt wide road and neighbours land                                       │
+│ Boundaries North                                                    │ Plot No 6 part and Neighbours Labd                                       │
+│ Boundaries South                                                    │ Plot No 4 of block A                                                     │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  360.92 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths               :              │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ STARTED   │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ STARTED   │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ STARTED   │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ STARTED   │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

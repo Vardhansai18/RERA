@@ -1,0 +1,94 @@
+Application No : P02400010642
+Coordinates    : 17.286386018112523_78.41371054861749
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                          │
+│ Plan Approval Number                                                                               │ 2912/GHMC/SWBP/RJN1/2026                      │
+│ Project Name                                                                                       │ SONTHALIA ECORISE BY SREENIVASA CONSTRUCTIONS │
+│ Project Status                                                                                     │ New Project                                   │
+│ Approved Date                                                                                      │ 13/02/2026                                    │
+│ Proposed Date of Completion                                                                        │ 13/02/2031                                    │
+│ Litigations related to the project ?                                                               │ No                                            │
+│ Project Type                                                                                       │ Residential                                   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                           │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3-6-200              │
+│ Building Name                    │ NANDINI ENCLAVE      │
+│ Street Name                      │ 15                   │
+│ Locality                         │ HIMAYATHNAGAR        │
+│ Land mark                        │ BESIDE MINERVA HOTEL │
+│ State                            │ Telangana            │
+│ District                         │ Ranga Reddy          │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500029               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NOs 229/E/1/3, 229/E/3, 229/AA/E/1, 230/AA/1, 230/A AND 231EE/A/1 │
+│ Plot No./House No.                                                  │                                                                      │
+│ Total Area(In sqmts)                                                │ 25743.46                                                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 4085.82                                                              │
+│ Net Area(In sqmts)                                                  │ 21657.64                                                             │
+│ Total Building Units (as per approved plan)                         │ 5                                                                    │
+│ Proposed Building Units(as per agreement)                           │ 5                                                                    │
+│ Boundaries East                                                     │ NH 44 HYDERABAD TO BANGALORE                                         │
+│ Boundaries West                                                     │ LAND IN SURVEY NO 231 PART                                           │
+│ Boundaries North                                                    │ NEIGHBOURS PROPERTY                                                  │
+│ Boundaries South                                                    │ NEIGHBOURS PROPERTY                                                  │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 15383.4 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                 │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                      │
+│ Water Supply :                                          │ YES         │         0 │ BORE WELLS AND MANJEERA │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ UNDERGROUND HMWSSB      │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                      │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOT LOT                 │
+│ Street Lighting :                                       │ NO          │         0 │ NA                      │
+│ Community Buildings :                                   │ YES         │         0 │ CLUB HOUSE              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ STP                     │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                      │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RWH PITS                │
+│ Energy management :                                     │ NO          │         0 │ NA                      │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ TG FIRE DEPT            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TGSPDCL                 │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                      │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────╯
+
+[!] Section not found: Plot Details

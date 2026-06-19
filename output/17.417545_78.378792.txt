@@ -1,0 +1,94 @@
+Application No : P02400005135
+Coordinates    : 17.417545_78.378792
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ GHMC                  │
+│ Plan Approval Number                                                                               │ 0149/GHMC/SLP/2022-BP │
+│ Project Name                                                                                       │ SWAPNA                │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 11/02/2022            │
+│ Proposed Date of Completion                                                                        │ 31/07/2024            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                   │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H.No.9-21-7, Flat No.07,  │
+│ Building Name                    │ Krishna Kutir Apartment   │
+│ Street Name                      │ CBM Compund               │
+│ Locality                         │ Visakapatham              │
+│ Land mark                        │ nearl Alisimetta Junction │
+│ State                            │ ANDHRA PRADESH            │
+│ District                         │ VISAKHAPATNAM             │
+│ Mandal                           │ Visakapatnam              │
+│ Village/City/Town                │ Visakhapatnam             │
+│ Pin Code                         │ 530003                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                               │ Value            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Sy.No/TS No.                                                        │ 66/2             │
+│ Plot No./House No.                                                  │ 254 & 255        │
+│ Total Area(In sqmts)                                                │ 627              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                │
+│ Net Area(In sqmts)                                                  │ 627.00           │
+│ Total Building Units (as per approved plan)                         │ 1                │
+│ Proposed Building Units(as per agreement)                           │ 1                │
+│ Boundaries East                                                     │ PLOT NO 254 PART │
+│ Boundaries West                                                     │ PLOT NO 256      │
+│ Boundaries North                                                    │ 9 MT WIDE ROAD   │
+│ Boundaries South                                                    │ NEIGHBOURS LAND  │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  162.64 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ Not Yet Started │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Not Yet Started │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Not Yet Started │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Not Yet Started │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

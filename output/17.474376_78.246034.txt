@@ -1,0 +1,94 @@
+Application No : P01100005791
+Coordinates    : 17.474376_78.246034
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ AMOGHA      │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 17/01/2023  │
+│ Proposed Date of Completion                                                                        │ 17/01/2026  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 404,4TH FLOOR,8-2-682 A&B │
+│ Building Name                    │ PLOT NO 6B&7B             │
+│ Street Name                      │ MAY FAIR GARDEN           │
+│ Locality                         │ BANJARA HILLS             │
+│ Land mark                        │ ROAD NO 12                │
+│ State                            │ Telangana                 │
+│ District                         │ Hyderabad                 │
+│ Mandal                           │                           │
+│ Village/City/Town                │                           │
+│ Pin Code                         │ 500034                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 127/A4/3,127/A1,127/A5,127/A1/1,127/A4/4,127/A5/1 │
+│ Plot No./House No.                                                  │                                                   │
+│ Total Area(In sqmts)                                                │ 6525.50                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                 │
+│ Net Area(In sqmts)                                                  │ 6525.50                                           │
+│ Total Building Units (as per approved plan)                         │ 1                                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                                 │
+│ Boundaries East                                                     │ LAND OF ALURU SRINIVAS AND ALURU MURALI KRISHNA   │
+│ Boundaries West                                                     │ LAND OF MANDHUMULA KRISHNA                        │
+│ Boundaries North                                                    │ LAND OF HANU PRASAD AND YADAMMA                   │
+│ Boundaries South                                                    │ MANJEERA PIPELINE ROAD AND LAND OF MANNE RAMAIAH  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2881.33 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO START │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO START │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET TO START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YET TO START │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

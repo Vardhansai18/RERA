@@ -1,0 +1,94 @@
+Application No : P03000003130
+Coordinates    : 18.46889_78.863088
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                                                              │ Value                    │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                     │
+│ Plan Approval Number                                                                               │                          │
+│ Project Name                                                                                       │ VAMSHI KRISHNA RESIDENCY │
+│ Project Status                                                                                     │ New Project              │
+│ Approved Date                                                                                      │ 20/01/2019               │
+│ Proposed Date of Completion                                                                        │ 20/01/2025               │
+│ Litigations related to the project ?                                                               │ No                       │
+│ Project Type                                                                                       │ Residential              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                       │
+│ Is the project an MSB or a High-Rise?                                                              │                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-5-18/2              │
+│ Building Name                    │ VENU KAMUTALA         │
+│ Street Name                      │ MALLARAM ROAD         │
+│ Locality                         │ KORUTLA BUSSTAND      │
+│ Land mark                        │ KORUTLA BUSSTAND ROAD │
+│ State                            │ Telangana             │
+│ District                         │ Rajanna Sircilla      │
+│ Mandal                           │ Vemulawada            │
+│ Village/City/Town                │ Sai nagar             │
+│ Pin Code                         │ 505302                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 1377                 │
+│ Plot No./House No.                                                  │ 8-1-70,8-1-71&8-1-72 │
+│ Total Area(In sqmts)                                                │ 946.73               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                    │
+│ Net Area(In sqmts)                                                  │ 946.73               │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ HOUSE OF OTHERS      │
+│ Boundaries West                                                     │ HOUSE OF TOHERS      │
+│ Boundaries North                                                    │ 40FEET ROAD          │
+│ Boundaries South                                                    │ LAND OF OTHERS       │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  204.48 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                 │
+│ Water Supply :                                          │ YES         │        30 │ BOREWATERAVAILABLE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0                  │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0                  │
+│ Street Lighting :                                       │ NO          │         0 │ NA                 │
+│ Community Buildings :                                   │ NO          │         0 │ NA                 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                 │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0                  │
+│ Energy management :                                     │ NO          │         0 │ NA                 │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0                  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,98 @@
+Application No : P02200001915
+Coordinates    : 17.5412112_78.43384809999999
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │ 1/C26/03916/2020    │
+│ Project Name                                                                                       │ JAGSONS PRIDE       │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 17/03/2020          │
+│ Proposed Date of Completion                                                                        │ 16/03/2027          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 16/03/2026 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6-1-103/65          │
+│ Building Name                    │ PITHRUCHAYA         │
+│ Street Name                      │ ABINAV NAGAR        │
+│ Locality                         │ PADMARAO NAGAR      │
+│ Land mark                        │ BESIDE MODEL SCHOOL │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │ Musheerabad         │
+│ Village/City/Town                │ Padma Rao Nagar     │
+│ Pin Code                         │ 500025              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                                                               │ Value                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 168/PART,174/PART,GRAMA KANTAM             │
+│ Plot No./House No.                                                  │                                            │
+│ Total Area(In sqmts)                                                │ 19022.77                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1706.09                                    │
+│ Net Area(In sqmts)                                                  │ 17316.68                                   │
+│ Total Building Units (as per approved plan)                         │ 9                                          │
+│ Proposed Building Units(as per agreement)                           │ 9                                          │
+│ Boundaries East                                                     │ Existing building CMR international school │
+│ Boundaries West                                                     │ OTHERS-NEIGHBORS LAND                      │
+│ Boundaries North                                                    │ ROAD WIDTH 30 METRE                        │
+│ Boundaries South                                                    │ OTHERS-NEIGHBORS LAND                      │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4857.12 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths           :                  │ YES         │        25 │           │
+│ Water Supply :                                          │ YES         │        30 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │        75 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        25 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        25 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+│ Solar system for common lighting :                      │ YES         │         0 │           │
+│ EXCAVATION :                                            │ YES         │        50 │           │
+│ Compound wall :                                         │ YES         │       100 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02400001448
+Coordinates    : 17.384417_78.3355
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 021299/SKP/RI/U6/HMD │
+│ Project Name                                                                                       │ Rich Park            │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 09/04/2019           │
+│ Proposed Date of Completion                                                                        │ 30/06/2023           │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/12/2021 00:00:00  │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Ground Floor       │
+│ Building Name                    │ Hirize Projects    │
+│ Street Name                      │ Gandipet Main Road │
+│ Locality                         │ Kokapet            │
+│ Land mark                        │ Subway Restaurent  │
+│ State                            │ Telangana          │
+│ District                         │ Ranga Reddy        │
+│ Mandal                           │ Gandipet           │
+│ Village/City/Town                │ koKapet            │
+│ Pin Code                         │ 500075             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 158                   │
+│ Plot No./House No.                                                  │                       │
+│ Total Area(In sqmts)                                                │ 5489.99               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                     │
+│ Net Area(In sqmts)                                                  │ 5489.99               │
+│ Total Building Units (as per approved plan)                         │ 1                     │
+│ Proposed Building Units(as per agreement)                           │ 1                     │
+│ Boundaries East                                                     │ 40 Feet widening Road │
+│ Boundaries West                                                     │ 30 Feet Widening Road │
+│ Boundaries North                                                    │ Land in Sy no 158 P   │
+│ Boundaries South                                                    │ Land In Sy No 158 P   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1676 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA         │
+│ Water Supply :                                          │ YES         │         0 │ To be done │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ To be done │
+│ Storm Water Drains :                                    │ YES         │         0 │ To be done │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ To be done │
+│ Street Lighting :                                       │ YES         │         0 │ To be done │
+│ Community Buildings :                                   │ YES         │         0 │ To be done │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ To be done │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ To be done │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

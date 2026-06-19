@@ -1,0 +1,96 @@
+Application No : P02200000037
+Coordinates    : 17.524281_78.358276
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 003075/MED/R1/U6/HMDA/26082017 │
+│ Project Name                                                                                       │ Sukhii9                        │
+│ Project Status                                                                                     │ On-Going Project               │
+│ Approved Date                                                                                      │                                │
+│ Proposed Date of Completion                                                                        │ 01/01/2024                     │
+│ Revised Proposed Date of Completion                                                                │ 01/01/2024                     │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/03/2020 00:00:00            │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO -106        │
+│ Building Name                    │ PLOT NO- 106        │
+│ Street Name                      │ LEELA HOSPITAL ROAD │
+│ Locality                         │ MOTHINAGAR          │
+│ Land mark                        │ NEAR LEELA HOSPITAL │
+│ State                            │ Telangana           │
+│ District                         │ Ranga Reddy         │
+│ Mandal                           │                     │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 500018              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy No 309 Part            │
+│ Plot No./House No.                                                  │                           │
+│ Total Area(In sqmts)                                                │ 12055.51                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                         │
+│ Net Area(In sqmts)                                                  │ 12055.51                  │
+│ Total Building Units (as per approved plan)                         │ 3                         │
+│ Proposed Building Units(as per agreement)                           │ 3                         │
+│ Boundaries East                                                     │ 33 ft road                │
+│ Boundaries West                                                     │ 40 ft road                │
+│ Boundaries North                                                    │ Surya Global School       │
+│ Boundaries South                                                    │ NJR Constructions Pvt Ltd │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    3397 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Community Buildings  :                                  │ YES         │        20 │ As per approval │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        50 │ As per approval │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        60 │ As per approval │
+│ Energy management :                                     │ YES         │        15 │                 │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        70 │ As per approval │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │ As per approval │
+│ Aggregate area of recreational Open Space :             │ YES         │        10 │                 │
+│ Internal Roads & Footpaths :                            │ YES         │        10 │                 │
+│ Water Supply :                                          │ YES         │        20 │ As per approval │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        45 │ As per approval │
+│ Storm Water Drains :                                    │ YES         │        25 │ As per approval │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        15 │ As per approval │
+│ Street Lighting :                                       │ YES         │        10 │ As per approval │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

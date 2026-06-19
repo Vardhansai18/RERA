@@ -1,0 +1,95 @@
+Application No : P02200000314
+Coordinates    : 17.4013546_78.5757017
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ PALMCOVE         │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 18/05/2017       │
+│ Proposed Date of Completion                                                                        │ 17/05/2023       │
+│ Revised Proposed Date of Completion                                                                │ 17/05/2023       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────╮
+│ Field                            │ Value                        │
+├──────────────────────────────────┼──────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-3-724                      │
+│ Building Name                    │ TRICOLOUR PROPERTIES PVT LTD │
+│ Street Name                      │ ZINDA TILSMATH ROAD          │
+│ Locality                         │ AMBERPET                     │
+│ Land mark                        │ 6 (CHEY) NUMBER              │
+│ State                            │ Telangana                    │
+│ District                         │ Hyderabad                    │
+│ Mandal                           │ Amberpet                     │
+│ Village/City/Town                │ ZINDATHILISMATH              │
+│ Pin Code                         │ 500013                       │
+╰──────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 95 & 115, PLOT NO. 1 TO 5 IN sy nO. 110, 111, sUB DIVISION 111/a, 112, 113,114,116,116/a, aa, e & 117 │
+│ Plot No./House No.                                                  │ UPPAL BAGAYATH                                                                                        │
+│ Total Area(In sqmts)                                                │ 6434.17                                                                                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 180.57                                                                                                │
+│ Net Area(In sqmts)                                                  │ 6253.60                                                                                               │
+│ Total Building Units (as per approved plan)                         │ 2                                                                                                     │
+│ Proposed Building Units(as per agreement)                           │ 2                                                                                                     │
+│ Boundaries East                                                     │ STP AND OTHERS LAND                                                                                   │
+│ Boundaries West                                                     │ PLOT NO 6 TO 13                                                                                       │
+│ Boundaries North                                                    │ SURVEY NO 95 AND ROAD                                                                                 │
+│ Boundaries South                                                    │ 30 FEET WIDE ROAD                                                                                     │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1934.33 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │       100 │ Completed │
+│ Water Supply :                                          │ YES         │       100 │ Completed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ YES         │       100 │ Completed │
+│ Community Buildings :                                   │ YES         │       100 │ Completed │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ Completed │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ Completed │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Completed │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Completed │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ Completed │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

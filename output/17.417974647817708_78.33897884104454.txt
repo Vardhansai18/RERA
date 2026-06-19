@@ -1,0 +1,94 @@
+Application No : P02400000690
+Coordinates    : 17.417974647817708_78.33897884104454
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ GHMC                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ PARADIGM RAJAPUSHPA │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 30/11/2018          │
+│ Proposed Date of Completion                                                                        │ 29/11/2022          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Commercial          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────╮
+│ Field                            │ Value                             │
+├──────────────────────────────────┼───────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4TH FLOOR, PLOT NO.34             │
+│ Building Name                    │ RAJAPUSHPA HOUSE                  │
+│ Street Name                      │ SILICON VALLEY                    │
+│ Locality                         │ MADHAPUR                          │
+│ Land mark                        │ IMAGE GARDEN ROAD, NEAR HDFC BANK │
+│ State                            │ Telangana                         │
+│ District                         │ Hyderabad                         │
+│ Mandal                           │                                   │
+│ Village/City/Town                │                                   │
+│ Pin Code                         │ 500081                            │
+╰──────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy.no. 115/35, Nanakramguda(v), Serilingampally(m) & 333/P in Puppalaguda(v), Gandipet(m) in Rangareddy district, Telangana State │
+│ Plot No./House No.                                                  │ 3                                                                                                                                 │
+│ Total Area(In sqmts)                                                │ 10966.291                                                                                                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 208.51                                                                                                                            │
+│ Net Area(In sqmts)                                                  │ 10757.78                                                                                                                          │
+│ Total Building Units (as per approved plan)                         │ 1                                                                                                                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                                                                                 │
+│ Boundaries East                                                     │ Continental Hospital                                                                                                              │
+│ Boundaries West                                                     │ Cyient                                                                                                                            │
+│ Boundaries North                                                    │ Road                                                                                                                              │
+│ Boundaries South                                                    │ Private Land                                                                                                                      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    8303 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │       100 │ COMPLETED │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLETED │
+│ Storm Water Drains :                                    │ YES         │       100 │ COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ COMPLETED │
+│ Street Lighting :                                       │ YES         │       100 │ COMPLETED │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ COMPLETED │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ COMPLETED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED │
+│ Energy management :                                     │ YES         │       100 │ COMPLETED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ COMPLETED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ COMPLETED │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ COMPLETED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

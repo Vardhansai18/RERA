@@ -1,0 +1,95 @@
+Application No : P02400000948
+Coordinates    : 17.4470127_79.3781667
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ GHMC                 │
+│ Plan Approval Number                                                                               │                      │
+│ Project Name                                                                                       │ SANDHYA TRADE CENTRE │
+│ Project Status                                                                                     │ On-Going Project     │
+│ Approved Date                                                                                      │                      │
+│ Proposed Date of Completion                                                                        │ 27/02/2023           │
+│ Revised Proposed Date of Completion                                                                │ 27/02/2023           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Commercial           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ TECHNO-1               │
+│ Building Name                    │ SANDHYA TECHNO-1       │
+│ Street Name                      │ RAIDURGAM MAIN ROAD    │
+│ Locality                         │ RAIDURGAM              │
+│ Land mark                        │ OPP SUNSHINE HOSPITALS │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500032                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 64                                                │
+│ Plot No./House No.                                                  │ 9, 10, 14, 14/1                                   │
+│ Total Area(In sqmts)                                                │ 2597                                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                 │
+│ Net Area(In sqmts)                                                  │ 2597.00                                           │
+│ Total Building Units (as per approved plan)                         │ 1                                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                                 │
+│ Boundaries East                                                     │ 12 METERS WIDE ROAD                               │
+│ Boundaries West                                                     │ 12 METERS WIDE ROAD ALONG WITH 150 FEET WIDE ROAD │
+│ Boundaries North                                                    │ SBR GATEWAY COMMERCIAL COMPLEX                    │
+│ Boundaries South                                                    │ 12 METER WIDE ROAD                                │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  730.35 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA               │
+│ Water Supply :                                          │ YES         │        25 │ HMWSSB           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB           │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORK IN PROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA               │
+│ Street Lighting :                                       │ NO          │         0 │ NA               │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        20 │ WORK IN PROGRESS │
+│ Energy management :                                     │ NO          │         0 │ NA               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        30 │ WORK IN PROGRESS │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        20 │ WORK IN PROGRESS │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

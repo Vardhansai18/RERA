@@ -1,0 +1,95 @@
+Application No : P02400001255
+Coordinates    : 17.3875076_78.36959909999996
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ HMDA             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ AAYKON           │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 03/12/2018       │
+│ Proposed Date of Completion                                                                        │ 31/03/2020       │
+│ Revised Proposed Date of Completion                                                                │ 31/03/2020       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-1-284/OU/279/1 │
+│ Building Name                    │ ABC              │
+│ Street Name                      │ OU COLONY        │
+│ Locality                         │ SHAKEPET         │
+│ Land mark                        │ OU COLONY        │
+│ State                            │ Telangana        │
+│ District                         │ Ranga Reddy      │
+│ Mandal                           │                  │
+│ Village/City/Town                │                  │
+│ Pin Code                         │ 500034           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                               │ Value       │
+├─────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Sy.No/TS No.                                                        │             │
+│ Plot No./House No.                                                  │             │
+│ Total Area(In sqmts)                                                │ 557.42      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0           │
+│ Net Area(In sqmts)                                                  │ 557.42      │
+│ Total Building Units (as per approved plan)                         │ 1           │
+│ Proposed Building Units(as per agreement)                           │ 1           │
+│ Boundaries East                                                     │ 40FEET ROAD │
+│ Boundaries West                                                     │ PLOT 48     │
+│ Boundaries North                                                    │ PLOT 10     │
+│ Boundaries South                                                    │ 40FEET ROAD │
+╰─────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   139.8 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                               │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────────────┤
+│ Water Supply  :                                         │ YES         │        60 │ sumpisdonepipehastobeextendedfromsump │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        60 │ plasteringworkhastobedone             │
+│ Storm Water Drains :                                    │ YES         │         0 │ NA                                    │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        10 │ Excavationstarted                     │
+│ Street Lighting :                                       │ YES         │         0 │ NA                                    │
+│ Community Buildings :                                   │ NO          │         0 │ NA                                    │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                                    │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                    │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        90 │ workinprogress                        │
+│ Energy management :                                     │ YES         │         0 │ NA                                    │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                    │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        60 │ Electricalmeterworkisgoingon          │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                    │
+│ Internal Roads & Footpaths :                            │ YES         │        80 │ Pavingworkisgoingon                   │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────────────╯
+
+[!] Section not found: Plot Details

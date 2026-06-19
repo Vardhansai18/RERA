@@ -1,0 +1,94 @@
+Application No : P01100009385
+Coordinates    : 17.43888_78.2745
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 010164/BP/HMDA/2221/SKP/2023 │
+│ Project Name                                                                                       │ A PROJECT BY RAVIRAJ INFRA   │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 08/02/2025                   │
+│ Proposed Date of Completion                                                                        │ 07/02/2030                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-12-64 BBERAPPA GADDA │
+│ Building Name                    │ SRINIYALAM             │
+│ Street Name                      │ ANNAPURNA COLONY       │
+│ Locality                         │ UPPAL                  │
+│ Land mark                        │ NEAR WATER TANK        │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Uppal                  │
+│ Village/City/Town                │ Uppal                  │
+│ Pin Code                         │ 500039                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────╮
+│ Field                                                               │ Value                                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 33/3                                 │
+│ Plot No./House No.                                                  │                                      │
+│ Total Area(In sqmts)                                                │ 4374.67                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 610.03                               │
+│ Net Area(In sqmts)                                                  │ 3764.64                              │
+│ Total Building Units (as per approved plan)                         │ 1                                    │
+│ Proposed Building Units(as per agreement)                           │ 1                                    │
+│ Boundaries East                                                     │ AGRI LAND IN PART OF SURVEY NO 32 35 │
+│ Boundaries West                                                     │ PROPOSED 100 FEET ROAD               │
+│ Boundaries North                                                    │ AGRI LAND IN PART OF SURVEY NO 33    │
+│ Boundaries South                                                    │ AGRI LAND IN SURVEY NO 33            │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1403.08 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NA        │
+│ Storm Water Drains :                                    │ YES         │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ NA        │
+│ Street Lighting :                                       │ YES         │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA        │
+│ Energy management :                                     │ YES         │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

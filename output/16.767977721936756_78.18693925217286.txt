@@ -1,0 +1,101 @@
+Application No : P01400004077
+Coordinates    : 16.767977721936756_78.18693925217286
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ 129/2018/H          │
+│ Project Name                                                                                       │ B.B.R COLONY        │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 13/12/2018          │
+│ Proposed Date of Completion                                                                        │ 11/12/2026          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-328               │
+│ Building Name                    │ RANGARAO THOTA      │
+│ Street Name                      │ BADEPALLY           │
+│ Locality                         │ BADEPALLY JADCHERLA │
+│ Land mark                        │ BADEPALLY           │
+│ State                            │ Telangana           │
+│ District                         │ Mahabubnagar        │
+│ Mandal                           │ Jadcherla           │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 509301              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 472/P,474/P,475/P,480/P,481/P,482/P,483/P,AND 487/P │
+│ Plot No./House No.                                                  │                                                     │
+│ Total Area(In sqmts)                                                │ 36422                                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                   │
+│ Net Area(In sqmts)                                                  │ 36422.00                                            │
+│ Total Building Units (as per approved plan)                         │                                                     │
+│ Proposed Building Units(as per agreement)                           │                                                     │
+│ Boundaries East                                                     │ OTHERS LAND                                         │
+│ Boundaries West                                                     │ OTHERS LAND                                         │
+│ Boundaries North                                                    │ ROAD AND PLOTS                                      │
+│ Boundaries South                                                    │ OTHERS LAND                                         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    3416 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ TO BE STARTED │
+│ Water Supply :                                          │ NO          │         0 │ NA            │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE STARTED │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA            │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA            │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE STARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers   │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                        111 │                    21651 │                                         0 │ Yes                                                                           │ 28 TO 46       │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

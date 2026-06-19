@@ -1,0 +1,94 @@
+Application No : P01300007717
+Coordinates    : 18.09433_78.86134
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ DTCP             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ MARUTHI SANNIDHI │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 09/06/2023       │
+│ Proposed Date of Completion                                                                        │ 09/06/2026       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No.1344-1388  │
+│ Building Name                    │ NA                 │
+│ Street Name                      │ Lahari estates     │
+│ Locality                         │ Pragathi nagar     │
+│ Land mark                        │ HDFC BANK          │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Bachupally         │
+│ Village/City/Town                │ Pragathi Nagar     │
+│ Pin Code                         │ 500072             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1044/A & 1045/B                                                             │
+│ Plot No./House No.                                                  │ 13,15,15/1,15,16,17,18,191,20,20/A,18/1,20/2,21,21/1,22,22/2,23,24,25 & 26. │
+│ Total Area(In sqmts)                                                │ 3088.82                                                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 70.83                                                                       │
+│ Net Area(In sqmts)                                                  │ 3017.99                                                                     │
+│ Total Building Units (as per approved plan)                         │ 2                                                                           │
+│ Proposed Building Units(as per agreement)                           │ 2                                                                           │
+│ Boundaries East                                                     │ Open Space                                                                  │
+│ Boundaries West                                                     │ 30Ft Road                                                                   │
+│ Boundaries North                                                    │ 30Ft Road                                                                   │
+│ Boundaries South                                                    │ Neighbours peopoerty                                                        │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │     300 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0         │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ YES         │         0 │ 0         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

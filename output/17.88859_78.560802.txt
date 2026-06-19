@@ -1,0 +1,94 @@
+Application No : P02200010817
+Coordinates    : 17.88859_78.560802
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                                                              │ Value                    │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                     │
+│ Plan Approval Number                                                                               │ 2959/GHMC/SWBP/UPL1/2026 │
+│ Project Name                                                                                       │ KRANTI GRAND             │
+│ Project Status                                                                                     │ New Project              │
+│ Approved Date                                                                                      │ 20/02/2026               │
+│ Proposed Date of Completion                                                                        │ 20/02/2031               │
+│ Litigations related to the project ?                                                               │ No                       │
+│ Project Type                                                                                       │ Residential              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                      │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 101 & 102           │
+│ Building Name                    │ KRANTI ICON         │
+│ Street Name                      │ RUKMIMIPURI COLONY  │
+│ Locality                         │ HYDERABAD           │
+│ Land mark                        │ Near Karachi bakery │
+│ State                            │ Telangana           │
+│ District                         │ Medchal-Malkajgiri  │
+│ Mandal                           │ Kapra               │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 500062              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 526, 527, 528, 529                               │
+│ Plot No./House No.                                                  │                                                  │
+│ Total Area(In sqmts)                                                │ 18960.02                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 243.27                                           │
+│ Net Area(In sqmts)                                                  │ 18716.75                                         │
+│ Total Building Units (as per approved plan)                         │ 6                                                │
+│ Proposed Building Units(as per agreement)                           │ 6                                                │
+│ Boundaries East                                                     │ Existing Neighbours Buildings                    │
+│ Boundaries West                                                     │ Road and Neighbours Buildings                    │
+│ Boundaries North                                                    │ Road and Neighbours land belongs to K Chandraiah │
+│ Boundaries South                                                    │ Neighbours land belongs to Y Shankaraiah         │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 5327.93 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200007609
+Coordinates    : 17.421131_78.636772
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                                  │
+│ Plan Approval Number                                                                               │                                                       │
+│ Project Name                                                                                       │ Jains Central Park East and RNK Capital Park by Jains │
+│ Project Status                                                                                     │ New Project                                           │
+│ Approved Date                                                                                      │ 22/12/2023                                            │
+│ Proposed Date of Completion                                                                        │ 22/12/2028                                            │
+│ Litigations related to the project ?                                                               │ No                                                    │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial)          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                                   │
+│ Is the project an MSB or a High-Rise?                                                              │                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO. 203        │
+│ Building Name                    │ FORTUNE CHAMBERS    │
+│ Street Name                      │ IMAGE GARDEN STREET │
+│ Locality                         │ MADHAPUR            │
+│ Land mark                        │ OPPOSITE HDFC BANK  │
+│ State                            │ Telangana           │
+│ District                         │ Ranga Reddy         │
+│ Mandal                           │ Serilingampally     │
+│ Village/City/Town                │ Madhapur            │
+│ Pin Code                         │ 500081              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                                                                                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy no. 28/6 & 29 PART SITUATED AT NARPALLY VILLAGE,764/UU/1,764/A/AA/1,764/E/AA/1,764/AA/AA1 SITUATED AT KORREMULA VILLAGE of Narapally Village,Ghatkesar Mandal,Medchal-Makajgiri District │
+│ Plot No./House No.                                                  │                                                                                                                                                                                             │
+│ Total Area(In sqmts)                                                │ 34386.09                                                                                                                                                                                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2196.99                                                                                                                                                                                     │
+│ Net Area(In sqmts)                                                  │ 32189.10                                                                                                                                                                                    │
+│ Total Building Units (as per approved plan)                         │ 5                                                                                                                                                                                           │
+│ Proposed Building Units(as per agreement)                           │ 5                                                                                                                                                                                           │
+│ Boundaries East                                                     │ Neighbours Property                                                                                                                                                                         │
+│ Boundaries West                                                     │ Road                                                                                                                                                                                        │
+│ Boundaries North                                                    │ Road                                                                                                                                                                                        │
+│ Boundaries South                                                    │ Warangal Highway                                                                                                                                                                            │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 15474.2 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA                 │
+│ Water Supply :                                          │ YES         │         0 │ As per approval    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ As per approval    │
+│ Storm Water Drains :                                    │ YES         │         0 │ As per approval    │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ As per approval    │
+│ Street Lighting :                                       │ YES         │         0 │ As per approval    │
+│ Community Buildings :                                   │ YES         │         0 │ Amenities Building │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ As per approval    │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ As per approval    │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ As per approval    │
+│ Energy management :                                     │ YES         │         0 │ As per approval    │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per approval    │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ As per approval    │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details

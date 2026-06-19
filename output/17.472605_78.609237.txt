@@ -1,0 +1,94 @@
+Application No : P02200003066
+Coordinates    : 17.472605_78.609237
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 1/C1/03905/2021  │
+│ Project Name                                                                                       │ Sikhara Tranquil │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 19/07/2019       │
+│ Proposed Date of Completion                                                                        │ 01/06/2024       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 7-1-282/C/1/74,75,76 & 77 │
+│ Building Name                    │ S.R.S Enclave             │
+│ Street Name                      │ B.K. Guda                 │
+│ Locality                         │ Balkampet                 │
+│ Land mark                        │ Balkampet                 │
+│ State                            │ Telangana                 │
+│ District                         │ Hyderabad                 │
+│ Mandal                           │ AMEERPET                  │
+│ Village/City/Town                │ BALKAMPET                 │
+│ Pin Code                         │ 500016                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 24, 32, 33, 291 part                               │
+│ Plot No./House No.                                                  │                                                    │
+│ Total Area(In sqmts)                                                │ 19229.65                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 407.66                                             │
+│ Net Area(In sqmts)                                                  │ 18821.99                                           │
+│ Total Building Units (as per approved plan)                         │ 65                                                 │
+│ Proposed Building Units(as per agreement)                           │ 65                                                 │
+│ Boundaries East                                                     │ Sai Nagar Survey No 24                             │
+│ Boundaries West                                                     │ 40 feet wide road                                  │
+│ Boundaries North                                                    │ Survey no 34 and Survey No 31 Silver Oak Bungalows │
+│ Boundaries South                                                    │ Survey No 291 Part Silver Oaks Bungalows           │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  782.26 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │              │
+│ Water Supply :                                          │ YES         │         0 │              │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │              │
+│ Storm Water Drains :                                    │ YES         │         0 │              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │              │
+│ Street Lighting :                                       │ YES         │         0 │              │
+│ Community Buildings :                                   │ YES         │         0 │              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │              │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per norms │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ As per norms │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ As per norms │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

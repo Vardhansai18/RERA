@@ -1,0 +1,95 @@
+Application No : P02400000042
+Coordinates    : 17.384773_78.362411
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ HMDA                  │
+│ Plan Approval Number                                                                               │ 6857/P4/PLG/HMDA/2008 │
+│ Project Name                                                                                       │ Accurate Wind Chimes  │
+│ Project Status                                                                                     │ On-Going Project      │
+│ Approved Date                                                                                      │                       │
+│ Proposed Date of Completion                                                                        │ 31/12/2022            │
+│ Revised Proposed Date of Completion                                                                │ 31/12/2022            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                   │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────╮
+│ Field                            │ Value                          │
+├──────────────────────────────────┼────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Survey No. 342/1 & 343         │
+│ Building Name                    │ NA                             │
+│ Street Name                      │ Narsingi-Mehdipatnam Main Road │
+│ Locality                         │ Narsingi                       │
+│ Land mark                        │ Opp. Chaitanya College         │
+│ State                            │ Telangana                      │
+│ District                         │ Ranga Reddy                    │
+│ Mandal                           │ Gandipet                       │
+│ Village/City/Town                │ Narsingi                       │
+│ Pin Code                         │ 500089                         │
+╰──────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Survey No. 342/1 & 343, Narsingi Village, Gandipet Mandal, Ranga Reddy District, Telangana 500089 │
+│ Plot No./House No.                                                  │ Village Narsingi                                                                                  │
+│ Total Area(In sqmts)                                                │ 26304.33                                                                                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                                 │
+│ Net Area(In sqmts)                                                  │ 26304.33                                                                                          │
+│ Total Building Units (as per approved plan)                         │ 4                                                                                                 │
+│ Proposed Building Units(as per agreement)                           │ 4                                                                                                 │
+│ Boundaries East                                                     │ Part of Land in Svy No 342 by 1 P 343 P 340 by 1 1                                                │
+│ Boundaries West                                                     │ Part of Land in Svy No 342 by 1 P and 343 P                                                       │
+│ Boundaries North                                                    │ Part of land in Survey No 342 by 1                                                                │
+│ Boundaries South                                                    │ Musi River                                                                                        │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  7275.3 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths               :              │ YES         │       100 │ Completed  │
+│ Water Supply :                                          │ YES         │       100 │ Completed  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed  │
+│ Storm Water Drains :                                    │ YES         │       100 │ Completed  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Completed  │
+│ Street Lighting :                                       │ YES         │       100 │ Completed  │
+│ Community Buildings :                                   │ YES         │       100 │ Completed. │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ Completed  │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ Completed  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Completed  │
+│ Energy management :                                     │ YES         │       100 │ Completed  │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Completed  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed  │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ Completed  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

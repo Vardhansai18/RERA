@@ -1,0 +1,95 @@
+Application No : P02200009350
+Coordinates    : 17.530175_78.483461
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 013326/BP/HMDA/2977/MED/2023 │
+│ Project Name                                                                                       │ CASAGRAND EVON               │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 18/02/2025                   │
+│ Proposed Date of Completion                                                                        │ 18/02/2030                   │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 18/02/2030 00:00:00          │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                           │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ D.No. 4-50/P-I/13,    │
+│ Building Name                    │ Casagrand             │
+│ Street Name                      │ Beside 01 Play School │
+│ Locality                         │ Gachibowli            │
+│ Land mark                        │ Beside 01 Play School │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │ Serilingampally       │
+│ Village/City/Town                │ Gachi Bowli           │
+│ Pin Code                         │ 500032                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 105/A                                              │
+│ Plot No./House No.                                                  │                                                    │
+│ Total Area(In sqmts)                                                │ 27681.44                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 63.42                                              │
+│ Net Area(In sqmts)                                                  │ 27618.02                                           │
+│ Total Building Units (as per approved plan)                         │ 3                                                  │
+│ Proposed Building Units(as per agreement)                           │ 3                                                  │
+│ Boundaries East                                                     │ NEIGHBOURS PROPERTY IN 105 P                       │
+│ Boundaries West                                                     │ KVR CONVENTION                                     │
+│ Boundaries North                                                    │ 40FEET ROAD AND LAND BELONGS TO RANJITHREDDY AND T │
+│ Boundaries South                                                    │ MANBHUM BOUGAIN VILLE                              │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 11794.6 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │         0 │ Yet to Start │
+│ Water Supply :                                          │ YES         │         0 │ Yet to Start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to Start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to Start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to Start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to Start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to Start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to Start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to Start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to Start │
+│ Energy management :                                     │ YES         │         0 │ Yet to Start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to Start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to Start │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

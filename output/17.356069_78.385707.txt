@@ -1,0 +1,94 @@
+Application No : P02400009727
+Coordinates    : 17.356069_78.385707
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 003209/BP/HMDA/0953/SKP/2025 │
+│ Project Name                                                                                       │ ADVAYA                       │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 12/05/2025                   │
+│ Proposed Date of Completion                                                                        │ 11/05/2028                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                           │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H.NO.2-3-114/32       │
+│ Building Name                    │ PLOT NO.31SP          │
+│ Street Name                      │ SHANTI NAGAR          │
+│ Locality                         │ UPPAL                 │
+│ Land mark                        │ OPP PRAMILA RESIDENCY │
+│ State                            │ Telangana             │
+│ District                         │ Medchal-Malkajgiri    │
+│ Mandal                           │ Uppal                 │
+│ Village/City/Town                │ Uppal                 │
+│ Pin Code                         │ 500039                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SURVEY NO.73                  │
+│ Plot No./House No.                                                  │ PLOT NO 268/PART AND 269/PART │
+│ Total Area(In sqmts)                                                │ 348.39                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                             │
+│ Net Area(In sqmts)                                                  │ 348.39                        │
+│ Total Building Units (as per approved plan)                         │ 1                             │
+│ Proposed Building Units(as per agreement)                           │ 1                             │
+│ Boundaries East                                                     │ 30 FEET WIDE ROAD             │
+│ Boundaries West                                                     │ NEIGHBOURS LAND               │
+│ Boundaries North                                                    │ PLOT NO 268 PART              │
+│ Boundaries South                                                    │ PLOT NO 269 PART              │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  167.48 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths        :                     │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ TO BE COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE COMPLETED │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE COMPLTED  │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE COMPLETED │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE COMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

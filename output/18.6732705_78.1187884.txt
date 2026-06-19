@@ -1,0 +1,94 @@
+Application No : P03100004220
+Coordinates    : 18.6732705_78.1187884
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ DTCP         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ Aditya Pride │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 24/11/2020   │
+│ Proposed Date of Completion                                                                        │ 24/05/2024   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Residential  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No           │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 11-1-1928/5/402    │
+│ Building Name                    │ Sri Laxmi Mansion  │
+│ Street Name                      │ Gangasthan Phase-I │
+│ Locality                         │ Neelakanta Nagar   │
+│ Land mark                        │ Neelakanta Nagar   │
+│ State                            │ Telangana          │
+│ District                         │ Nizamabad          │
+│ Mandal                           │ NIZAMABAD SOUTH    │
+│ Village/City/Town                │ KANTESHWAR         │
+│ Pin Code                         │ 503002             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                               │ Value                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy No 37/P, 37/P1 & 42            │
+│ Plot No./House No.                                                  │ Plot No.78,79,80,81,95,96,97 & 98 │
+│ Total Area(In sqmts)                                                │ 1950.28                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                 │
+│ Net Area(In sqmts)                                                  │ 1950.28                           │
+│ Total Building Units (as per approved plan)                         │ 1                                 │
+│ Proposed Building Units(as per agreement)                           │ 1                                 │
+│ Boundaries East                                                     │ 60 Feet Wide Road                 │
+│ Boundaries West                                                     │ 33 Feet Wide Road                 │
+│ Boundaries North                                                    │ Plot No 77 and 94                 │
+│ Boundaries South                                                    │ 33 Feet Wide Road                 │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  521.28 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                           │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                                │
+│ Water Supply :                                          │ YES         │       100 │ Borewell & Municipal Water Supply │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Septic Tank                       │
+│ Storm Water Drains :                                    │ YES         │       100 │ Rain Water Harvesting             │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │                                   │
+│ Street Lighting :                                       │ NO          │         0 │ NA                                │
+│ Community Buildings :                                   │ NO          │         0 │ NA                                │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │                                   │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Rain Water Harvesting             │
+│ Energy management :                                     │ NO          │         0 │ NA                                │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                                │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────────╯
+
+[!] Section not found: Plot Details

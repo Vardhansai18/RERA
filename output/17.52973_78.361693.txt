@@ -1,0 +1,94 @@
+Application No : P02200008784
+Coordinates    : 17.52973_78.361693
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│ Field                                                                                              │ Value          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Authority Name                                                                                     │ HMDA           │
+│ Plan Approval Number                                                                               │                │
+│ Project Name                                                                                       │ SRR THE ELITES │
+│ Project Status                                                                                     │ New Project    │
+│ Approved Date                                                                                      │ 29/08/2024     │
+│ Proposed Date of Completion                                                                        │ 28/08/2029     │
+│ Litigations related to the project ?                                                               │ No             │
+│ Project Type                                                                                       │ Residential    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes            │
+│ Is the project an MSB or a High-Rise?                                                              │                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────╮
+│ Field                            │ Value                            │
+├──────────────────────────────────┼──────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 101                      │
+│ Building Name                    │ SRI DHEERA'S NORTH EAST BUILDING │
+│ Street Name                      │ RAVINDRA COP HSL                 │
+│ Locality                         │ GUTTALA BEGUMPET                 │
+│ Land mark                        │ RAVINDRA COP HSL                 │
+│ State                            │ Telangana                        │
+│ District                         │ Ranga Reddy                      │
+│ Mandal                           │ Serilingampally                  │
+│ Village/City/Town                │ Guttala begumPet                 │
+│ Pin Code                         │ 500081                           │
+╰──────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 355/1 AND 356/1                     │
+│ Plot No./House No.                                                  │                                     │
+│ Total Area(In sqmts)                                                │ 11534                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                   │
+│ Net Area(In sqmts)                                                  │ 11534.00                            │
+│ Total Building Units (as per approved plan)                         │ 4                                   │
+│ Proposed Building Units(as per agreement)                           │ 4                                   │
+│ Boundaries East                                                     │ SURVEY NO 357 PRIME MEADOWS PROJECT │
+│ Boundaries West                                                     │ SURVEY NOS 352 AND 353              │
+│ Boundaries North                                                    │ SURVEY NO 354                       │
+│ Boundaries South                                                    │ 40 FEET ROAD                        │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4399.82 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │        80 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        90 │           │
+│ Storm Water Drains :                                    │ YES         │        70 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        35 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │        60 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        70 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        80 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │        80 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

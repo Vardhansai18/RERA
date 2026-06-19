@@ -1,0 +1,94 @@
+Application No : P01100006415
+Coordinates    : 17.48009937546919_78.16847081396783
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ West winds  │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 30/12/2022  │
+│ Proposed Date of Completion                                                                        │ 30/12/2027  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No          │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO 202        │
+│ Building Name                    │ PRABHAT SIGNATURE  │
+│ Street Name                      │ KPHB               │
+│ Locality                         │ KPHB               │
+│ Land mark                        │ BESIDE KALAMANDIR  │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Kukatpally         │
+│ Village/City/Town                │ Kukatpally         │
+│ Pin Code                         │ 500072             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────╮
+│ Field                                                               │ Value                                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 353/AA1,353/AA2                      │
+│ Plot No./House No.                                                  │                                      │
+│ Total Area(In sqmts)                                                │ 4400.91                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 392.13                               │
+│ Net Area(In sqmts)                                                  │ 4008.78                              │
+│ Total Building Units (as per approved plan)                         │ 14                                   │
+│ Proposed Building Units(as per agreement)                           │ 14                                   │
+│ Boundaries East                                                     │ ROAD                                 │
+│ Boundaries West                                                     │ PART OF SY NO 353                    │
+│ Boundaries North                                                    │ SY NO354 LAND OF B VENKAT REDDY      │
+│ Boundaries South                                                    │ PART OF SY NO 353 LAND OF M SIVA RAM │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  111.65 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ YET TO BE START │
+│ Water Supply :                                          │ YES         │         0 │ YET TO BE START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO BE START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO BE START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO BE START │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO BE START │
+│ Community Buildings :                                   │ YES         │         0 │ YET TO BE START │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO BE START │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO BE START │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO BE START │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02800000775
+Coordinates    : 18.826865_78.71399859999997
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                                                              │ Value             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Authority Name                                                                                     │ DTCP              │
+│ Plan Approval Number                                                                               │                   │
+│ Project Name                                                                                       │ AMRUTHA RESIDENCY │
+│ Project Status                                                                                     │ New Project       │
+│ Approved Date                                                                                      │ 03/01/2019        │
+│ Proposed Date of Completion                                                                        │ 02/01/2025        │
+│ Litigations related to the project ?                                                               │ No                │
+│ Project Type                                                                                       │ Residential       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes               │
+│ Is the project an MSB or a High-Rise?                                                              │                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-2-240                 │
+│ Building Name                    │ Shreenivasam            │
+│ Street Name                      │ Prakasham Road          │
+│ Locality                         │ Prakasham Road          │
+│ Land mark                        │ Prakasham Road sub Road │
+│ State                            │ Telangana               │
+│ District                         │ Jagithyal               │
+│ Mandal                           │ Korutla                 │
+│ Village/City/Town                │ 31 ward                 │
+│ Pin Code                         │ 505326                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 262,270 & 270/E                             │
+│ Plot No./House No.                                                  │ 5-3-202,5-3-202/1 & 5-3-143/1/2             │
+│ Total Area(In sqmts)                                                │ 1754.40                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 18.09                                       │
+│ Net Area(In sqmts)                                                  │ 1736.31                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                           │
+│ Proposed Building Units(as per agreement)                           │ 1                                           │
+│ Boundaries East                                                     │ SHED OF CH VIJAYALAXMI                      │
+│ Boundaries West                                                     │ HOUSE OF G GOPAL AND OTHERS                 │
+│ Boundaries North                                                    │ N H 63 ROAD AND OPEN PLACE OF GAJAM AMRUTHA │
+│ Boundaries South                                                    │ ROAD                                        │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  311.62 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200010145
+Coordinates    : 17.403206070385362_78.5930604777118
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 000342/BP/HMDA/0096/GHT/2025 │
+│ Project Name                                                                                       │ SRI VASISTA ANANTHAM-2       │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 09/05/2025                   │
+│ Proposed Date of Completion                                                                        │ 09/05/2028                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │ No                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-350/3-2,502           │
+│ Building Name                    │ SRI VASISTA APURVA        │
+│ Street Name                      │ BANJARA HILLS, ROAD NO. 3 │
+│ Locality                         │ BANJARA HILLS             │
+│ Land mark                        │ OPP MJIT                  │
+│ State                            │ Telangana                 │
+│ District                         │ Hyderabad                 │
+│ Mandal                           │ Shaikpet                  │
+│ Village/City/Town                │ UPPER PUNJAGUTTA          │
+│ Pin Code                         │ 500034                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 53/A/ABC                                    │
+│ Plot No./House No.                                                  │                                             │
+│ Total Area(In sqmts)                                                │ 1031.70                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0.00                                        │
+│ Net Area(In sqmts)                                                  │ 1031.70                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                           │
+│ Proposed Building Units(as per agreement)                           │ 1                                           │
+│ Boundaries East                                                     │ LAND BELONGS TO M SURENDER REDDY            │
+│ Boundaries West                                                     │ LAND BELONGS TO BANDI JANGAIAH              │
+│ Boundaries North                                                    │ BALANCE LAND BELONGING TO M AMARENDER REDDY │
+│ Boundaries South                                                    │ EXISTING 9 M ROAD                           │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  211.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │         0 │ WILL COMMENCE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WILL COMMENCE │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA            │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WILL COMMENCE │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WILL COMMENCE │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WILL COMMENCE │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WILL COMMENCE │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400010249
+Coordinates    : 17.358854_78.387093
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 035774/SKP/C1/U6/HMDA/07052020 │
+│ Project Name                                                                                       │ League City Mall               │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 25/09/2021                     │
+│ Proposed Date of Completion                                                                        │ 24/09/2027                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Commercial                     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                            │
+│ Is the project an MSB or a High-Rise?                                                              │ No                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ DNO. 5-106              │
+│ Building Name                    │ SURVEY NO 227/AA        │
+│ Street Name                      │ MANCHIREVULA            │
+│ Locality                         │ NARSING VILLAGE NARSING │
+│ Land mark                        │ HYDERABAD               │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Gandipet                │
+│ Village/City/Town                │ Manchirevula            │
+│ Pin Code                         │ 500075                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────╮
+│ Field                                                               │ Value                                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 19 in Gandamguda,72 in Banlaguda         │
+│ Plot No./House No.                                                  │                                          │
+│ Total Area(In sqmts)                                                │ 4377.56                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 702.25                                   │
+│ Net Area(In sqmts)                                                  │ 3675.31                                  │
+│ Total Building Units (as per approved plan)                         │ 1                                        │
+│ Proposed Building Units(as per agreement)                           │ 1                                        │
+│ Boundaries East                                                     │ Land in Survey no 19p Gandamguda Village │
+│ Boundaries West                                                     │ Land in Survey no19p Gandamguda Village  │
+│ Boundaries North                                                    │ Langer House to Chevella 100 feet road   │
+│ Boundaries South                                                    │ Land in Survey no 19p Gandamguda Village │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1162.53 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ As per Approval │
+│ Water Supply :                                          │ YES         │         0 │ As per Approval │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ As per Approval │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ As per Approval │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ As per Approval │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per Approval │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

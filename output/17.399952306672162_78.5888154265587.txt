@@ -1,0 +1,94 @@
+Application No : P02200003663
+Coordinates    : 17.399952306672162_78.5888154265587
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                                                              │ Value                      │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                       │
+│ Plan Approval Number                                                                               │                            │
+│ Project Name                                                                                       │ HARIHARAS SRI SAI VIRADHYA │
+│ Project Status                                                                                     │ New Project                │
+│ Approved Date                                                                                      │ 29/09/2021                 │
+│ Proposed Date of Completion                                                                        │ 29/10/2027                 │
+│ Litigations related to the project ?                                                               │ No                         │
+│ Project Type                                                                                       │ Residential                │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                        │
+│ Is the project an MSB or a High-Rise?                                                              │                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 1-7-9/3 4TH FLOOR │
+│ Building Name                    │ HARIHARA ESTATE        │
+│ Street Name                      │ STREET NO 8            │
+│ Locality                         │ HABSIGUDA              │
+│ Land mark                        │ OPP ISI BUS STOP       │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Uppal                  │
+│ Village/City/Town                │ Habsiguda              │
+│ Pin Code                         │ 500007                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 63/A/3                              │
+│ Plot No./House No.                                                  │                                     │
+│ Total Area(In sqmts)                                                │ 8700.74                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                   │
+│ Net Area(In sqmts)                                                  │ 8700.74                             │
+│ Total Building Units (as per approved plan)                         │ 1                                   │
+│ Proposed Building Units(as per agreement)                           │ 1                                   │
+│ Boundaries East                                                     │ SRI SAI SOUKYA GATED COMMUNITY      │
+│ Boundaries West                                                     │ PART OFLAND BELONGING TO LAND OWNER │
+│ Boundaries North                                                    │ 50 FEET ROAD                        │
+│ Boundaries South                                                    │ 9 M WIDE NALA                       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3923.82 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │ NOT YET START │
+│ Water Supply :                                          │ YES         │         0 │ NOT YET START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NOT YET START │
+│ Storm Water Drains :                                    │ YES         │         0 │ NOT YET START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ NOT YET START │
+│ Street Lighting :                                       │ YES         │         0 │ NOT YET START │
+│ Community Buildings :                                   │ YES         │         0 │ NOT YET START │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ NOT YET START │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ NOT YET START │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NOT YET START │
+│ Energy management :                                     │ YES         │         0 │ NOT YET START │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ NOT YET START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NOT YET START │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ NOT YET START │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

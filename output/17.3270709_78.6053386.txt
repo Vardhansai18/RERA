@@ -1,0 +1,94 @@
+Application No : P02400005097
+Coordinates    : 17.3270709_78.6053386
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                                                              │ Value           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Authority Name                                                                                     │ GHMC            │
+│ Plan Approval Number                                                                               │ 2/C3/09339/2021 │
+│ Project Name                                                                                       │ WIND CHIMES     │
+│ Project Status                                                                                     │ New Project     │
+│ Approved Date                                                                                      │ 27/08/2021      │
+│ Proposed Date of Completion                                                                        │ 26/08/2027      │
+│ Litigations related to the project ?                                                               │ No              │
+│ Project Type                                                                                       │ Residential     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes             │
+│ Is the project an MSB or a High-Rise?                                                              │                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────────────────────────────────╮
+│ Field                            │ Value                                                       │
+├──────────────────────────────────┼─────────────────────────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 42 OPP. ITI COLLEGE NEARGRAND PROJECT CAPITAL, KAZA │
+│ Building Name                    │ NEAR GRAND PROJECT CAPITAL                                  │
+│ Street Name                      │ NEAR NH-5                                                   │
+│ Locality                         │ CHINNAKAKANI                                                │
+│ Land mark                        │ OPP. ITI COLLEGE                                            │
+│ State                            │ ANDHRA PRADESH                                              │
+│ District                         │ GUNTUR                                                      │
+│ Mandal                           │                                                             │
+│ Village/City/Town                │ CHINNAKAKANI                                                │
+│ Pin Code                         │ 522003                                                      │
+╰──────────────────────────────────┴─────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 207               │
+│ Plot No./House No.                                                  │ 28,30             │
+│ Total Area(In sqmts)                                                │ 464.44            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 464.44            │
+│ Total Building Units (as per approved plan)                         │ 1                 │
+│ Proposed Building Units(as per agreement)                           │ 1                 │
+│ Boundaries East                                                     │ PLOT NO 26        │
+│ Boundaries West                                                     │ PLOT NO 32        │
+│ Boundaries North                                                    │ PLOT NO 29 AND 31 │
+│ Boundaries South                                                    │ ROAD              │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  135.15 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths        :                     │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │        50 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │ NA        │
+│ Storm Water Drains :                                    │ YES         │        50 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        50 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        30 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        50 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

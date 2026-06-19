@@ -1,0 +1,94 @@
+Application No : P02200006359
+Coordinates    : 17.418140997058572_78.53996212694848
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                                                              │ Value                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                              │
+│ Plan Approval Number                                                                               │                                   │
+│ Project Name                                                                                       │ B V S SUNSHINE MEADOWS APARTMENTS │
+│ Project Status                                                                                     │ New Project                       │
+│ Approved Date                                                                                      │ 19/02/2022                        │
+│ Proposed Date of Completion                                                                        │ 19/02/2025                        │
+│ Litigations related to the project ?                                                               │ No                                │
+│ Project Type                                                                                       │ Residential                       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                               │
+│ Is the project an MSB or a High-Rise?                                                              │                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-2-25/1           │
+│ Building Name                    │ NA                 │
+│ Street Name                      │ STREET NO 3        │
+│ Locality                         │ HABSIGUDA          │
+│ Land mark                        │ HYDERABAD          │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │                    │
+│ Village/City/Town                │                    │
+│ Pin Code                         │ 500007             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 15/7,16/1,16/2,11/1,11/2,12,13,14,14 PALKI,14 PALKI AND 14 PALKI │
+│ Plot No./House No.                                                  │ PLOT NO 1 WESTERN PART                                           │
+│ Total Area(In sqmts)                                                │ 635.24                                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                │
+│ Net Area(In sqmts)                                                  │ 635.24                                                           │
+│ Total Building Units (as per approved plan)                         │ 1                                                                │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                │
+│ Boundaries East                                                     │ H NO 1-1-92 ON PLOT NO1PART                                      │
+│ Boundaries West                                                     │ OTHERS LAND                                                      │
+│ Boundaries North                                                    │ 30FT WIDE ROAD                                                   │
+│ Boundaries South                                                    │ PLOR NO 2                                                        │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   173.3 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02200000038
+Coordinates    : 17.599016330995_78.46784738888
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 000603/ZOC/R1/U6/HMDA/03032017 │
+│ Project Name                                                                                       │ Saket Pranamam                 │
+│ Project Status                                                                                     │ On-Going Project               │
+│ Approved Date                                                                                      │ 13/09/2017                     │
+│ Proposed Date of Completion                                                                        │ 12/09/2023                     │
+│ Revised Proposed Date of Completion                                                                │ 12/09/2023                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Retail Building       │
+│ Building Name                    │ Saket                 │
+│ Street Name                      │ Near Kompally         │
+│ Locality                         │ Gowdavelly            │
+│ Land mark                        │ Nehru Outer Ring Road │
+│ State                            │ Telangana             │
+│ District                         │ Medchal-Malkajgiri    │
+│ Mandal                           │ Medchal               │
+│ Village/City/Town                │ Gowdavelly            │
+│ Pin Code                         │ 501401                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────╮
+│ Field                                                               │ Value     │
+├─────────────────────────────────────────────────────────────────────┼───────────┤
+│ Sy.No/TS No.                                                        │ 425(part) │
+│ Plot No./House No.                                                  │           │
+│ Total Area(In sqmts)                                                │ 22935.36  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0         │
+│ Net Area(In sqmts)                                                  │ 22935.36  │
+│ Total Building Units (as per approved plan)                         │ 1         │
+│ Proposed Building Units(as per agreement)                           │ 1         │
+│ Boundaries East                                                     │ 425       │
+│ Boundaries West                                                     │ 425       │
+│ Boundaries North                                                    │ 425       │
+│ Boundaries South                                                    │ 435       │
+╰─────────────────────────────────────────────────────────────────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1231 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────┤
+│ Internal Roads & Footpaths                   :          │ YES         │        98 │ PROVIDED                  │
+│ Water Supply :                                          │ YES         │        98 │ PROVIDED                  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        98 │ PROVIDED                  │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        98 │ PROVIDED                  │
+│ Street Lighting :                                       │ YES         │       100 │ PROVIDED                  │
+│ Community Buildings :                                   │ YES         │        98 │ PROVIDED                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ PROVIDED                  │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ PROVIDED                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ PROVIDED                  │
+│ Energy management :                                     │ NO          │         0 │ NA                        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ PROVIDED                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ ELECTRICMETREROOMPROVIDED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ PROVIDED                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────╯
+
+[!] Section not found: Plot Details

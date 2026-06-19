@@ -1,0 +1,94 @@
+Application No : P02700009436
+Coordinates    : 18.45518_79.137822
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                                                              │ Value             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Authority Name                                                                                     │                   │
+│ Plan Approval Number                                                                               │ 0144/BP/3011/2025 │
+│ Project Name                                                                                       │ KAMAKSHI ELITE    │
+│ Project Status                                                                                     │ New Project       │
+│ Approved Date                                                                                      │ 06/01/2025        │
+│ Proposed Date of Completion                                                                        │ 06/01/2028        │
+│ Litigations related to the project ?                                                               │ No                │
+│ Project Type                                                                                       │ Residential       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes               │
+│ Is the project an MSB or a High-Rise?                                                              │                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-4-15                 │
+│ Building Name                    │ 1-4-15                 │
+│ Street Name                      │ BRAHMIN STREET         │
+│ Locality                         │ OLD BAZAR CIRCLE       │
+│ Land mark                        │ BESIDE OLD CI BUILDING │
+│ State                            │ Telangana              │
+│ District                         │ Karimnagar             │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 505001                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                                                               │ Value                                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 276/B                                      │
+│ Plot No./House No.                                                  │ 38, 39, 40 & 40/A                          │
+│ Total Area(In sqmts)                                                │ 546.12                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                          │
+│ Net Area(In sqmts)                                                  │ 546.12                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                          │
+│ Proposed Building Units(as per agreement)                           │ 1                                          │
+│ Boundaries East                                                     │ 30 FEET WIDE ROAD                          │
+│ Boundaries West                                                     │ LAND OF OTHERS EXISTING BUILDING OF OTHERS │
+│ Boundaries North                                                    │ EXISTING BUILDING OF OTHERS                │
+│ Boundaries South                                                    │ EXISTING BUILDING OF OTHERS                │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  138.82 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA        │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

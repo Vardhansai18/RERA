@@ -1,0 +1,94 @@
+Application No : P02200001788
+Coordinates    : 17.57396_78.488962
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │                                  │
+│ Project Name                                                                                       │ MYPI VILLAS CONSTRUCTIONS PHASE2 │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 03/06/2019                       │
+│ Proposed Date of Completion                                                                        │ 01/06/2025                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-7-133/2              │
+│ Building Name                    │ 2ND FLOOR              │
+│ Street Name                      │ GOURI NAGAR            │
+│ Locality                         │ OLD BOWENPALLY         │
+│ Land mark                        │ NEAR INDANE GAS GODOWN │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Balanagar              │
+│ Village/City/Town                │ Olb Bowenpally         │
+│ Pin Code                         │ 500011                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SYNO 53P                                    │
+│ Plot No./House No.                                                  │                                             │
+│ Total Area(In sqmts)                                                │ 22125.73                                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                           │
+│ Net Area(In sqmts)                                                  │ 22125.73                                    │
+│ Total Building Units (as per approved plan)                         │ 51                                          │
+│ Proposed Building Units(as per agreement)                           │ 51                                          │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                             │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                             │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                             │
+│ Boundaries South                                                    │ MYPI VILLAS CONSTRUCTIONS AND APPROACH ROAD │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  999.76 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

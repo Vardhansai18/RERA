@@ -1,0 +1,96 @@
+Application No : P01900009414
+Coordinates    : 17.147807_79.590689
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                                                              │ Value                         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                          │
+│ Plan Approval Number                                                                               │ 005851/BP/SURY/3049/0014/2024 │
+│ Project Name                                                                                       │ VGS Vista Grande              │
+│ Project Status                                                                                     │ On-Going Project              │
+│ Approved Date                                                                                      │ 18/10/2024                    │
+│ Proposed Date of Completion                                                                        │ 18/10/2027                    │
+│ Revised Proposed Date of Completion                                                                │ 18/10/2027                    │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 18/10/2027 00:00:00           │
+│ Litigations related to the project ?                                                               │ No                            │
+│ Project Type                                                                                       │ Residential                   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                           │
+│ Is the project an MSB or a High-Rise?                                                              │                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 5-4-187/3 & 4, 2 Floor    │
+│ Building Name                    │ Soham Mansion             │
+│ Street Name                      │ M.G Road                  │
+│ Locality                         │ Karbala Maidan Ranigunj   │
+│ Land mark                        │ Opp :- Bharat Petrol Pump │
+│ State                            │ Telangana                 │
+│ District                         │ Hyderabad                 │
+│ Mandal                           │ Secunderabad              │
+│ Village/City/Town                │ VICTORIA RANIGUNJ         │
+│ Pin Code                         │ 500003                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 745/P                                            │
+│ Plot No./House No.                                                  │ N.A                                              │
+│ Total Area(In sqmts)                                                │ 16187.31                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 877.82                                           │
+│ Net Area(In sqmts)                                                  │ 15309.49                                         │
+│ Total Building Units (as per approved plan)                         │ 5                                                │
+│ Proposed Building Units(as per agreement)                           │ 5                                                │
+│ Boundaries East                                                     │ 9 mtrs wiide road and Chandana Nursing Institute │
+│ Boundaries West                                                     │ 12 mtrs road and Survey No                       │
+│ Boundaries North                                                    │ Part of Sy No 745                                │
+│ Boundaries South                                                    │ 9 mtrs road and sy no                            │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4047.73 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Water Supply   :                                        │ YES         │         0 │ Not Yet Started │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Not Yet Started │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Not Yet Started │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ YES         │         0 │ Not Yet Started │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Not Yet Started │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │ Not Yet Started │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │ Not Yet Started │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+│ Internal Roads & Footpaths :                            │ YES         │         0 │ Not Yet Started │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

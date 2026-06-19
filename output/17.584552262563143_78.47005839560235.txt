@@ -1,0 +1,94 @@
+Application No : P02200007842
+Coordinates    : 17.584552262563143_78.47005839560235
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│ Field                                                                                              │ Value          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Authority Name                                                                                     │ HMDA           │
+│ Plan Approval Number                                                                               │                │
+│ Project Name                                                                                       │ SHRIVEN SERENE │
+│ Project Status                                                                                     │ New Project    │
+│ Approved Date                                                                                      │ 24/11/2023     │
+│ Proposed Date of Completion                                                                        │ 24/11/2026     │
+│ Litigations related to the project ?                                                               │ No             │
+│ Project Type                                                                                       │ Residential    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No             │
+│ Is the project an MSB or a High-Rise?                                                              │                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────────────────────────╮
+│ Field                            │ Value                                                     │
+├──────────────────────────────────┼───────────────────────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No 401, Plot No 16 & 17,                             │
+│ Building Name                    │ Shankara Krupa                                            │
+│ Street Name                      │ Sapthagiri Enclave, SBI Colony, Shankara Krupa Apartments │
+│ Locality                         │ Bachupally                                                │
+│ Land mark                        │ Miyapur Road                                              │
+│ State                            │ Telangana                                                 │
+│ District                         │ Hyderabad                                                 │
+│ Mandal                           │                                                           │
+│ Village/City/Town                │                                                           │
+│ Pin Code                         │ 500090                                                    │
+╰──────────────────────────────────┴───────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 681/1, 682/2, 681/2/1, 682/2/1, 681/21/1. 682/2/2, 681/2/1/2, 682/2/3 │
+│ Plot No./House No.                                                  │ 17                                                                    │
+│ Total Area(In sqmts)                                                │ 836                                                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                     │
+│ Net Area(In sqmts)                                                  │ 836.00                                                                │
+│ Total Building Units (as per approved plan)                         │ 1                                                                     │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                     │
+│ Boundaries East                                                     │ ROAD                                                                  │
+│ Boundaries West                                                     │ PLOT NO 26                                                            │
+│ Boundaries North                                                    │ PLOT NO 18                                                            │
+│ Boundaries South                                                    │ PLOT NO 16                                                            │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  205.47 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

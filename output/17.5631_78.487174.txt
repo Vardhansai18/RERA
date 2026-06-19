@@ -1,0 +1,94 @@
+Application No : P02200005699
+Coordinates    : 17.5631_78.487174
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │                                  │
+│ Project Name                                                                                       │ Jains Fairmount Sri Ram Garden 2 │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 12/12/2022                       │
+│ Proposed Date of Completion                                                                        │ 12/12/2028                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO. 203        │
+│ Building Name                    │ FORTUNE CHAMBERS    │
+│ Street Name                      │ IMAGE GARDEN STREET │
+│ Locality                         │ MADHAPUR            │
+│ Land mark                        │ OPPOSITE HDFC BANK  │
+│ State                            │ Telangana           │
+│ District                         │ Ranga Reddy         │
+│ Mandal                           │ Serilingampally     │
+│ Village/City/Town                │ Madhapur            │
+│ Pin Code                         │ 500081              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy no 164/2 and 164/3  │
+│ Plot No./House No.                                                  │                        │
+│ Total Area(In sqmts)                                                │ 11368.24               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                      │
+│ Net Area(In sqmts)                                                  │ 11368.24               │
+│ Total Building Units (as per approved plan)                         │ 3                      │
+│ Proposed Building Units(as per agreement)                           │ 3                      │
+│ Boundaries East                                                     │ Road                   │
+│ Boundaries West                                                     │ Land bearing sy no 164 │
+│ Boundaries North                                                    │ Land bearing sy no 162 │
+│ Boundaries South                                                    │ sy no 164              │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4707.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA                           │
+│ Water Supply :                                          │ YES         │         0 │ As per approval              │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        80 │ Work in Progress             │
+│ Storm Water Drains :                                    │ YES         │        60 │ Work in Progress             │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ As per approval              │
+│ Street Lighting :                                       │ YES         │         0 │ As per Approval              │
+│ Community Buildings :                                   │ YES         │         0 │ Club house - Amenities Block │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ As per approval              │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ As per approval              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ As per approval              │
+│ Energy management :                                     │ YES         │         0 │ As per approval              │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per approval              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ As per approval              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────────────╯
+
+[!] Section not found: Plot Details

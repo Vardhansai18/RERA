@@ -1,0 +1,95 @@
+Application No : P02200010691
+Coordinates    : 17.574350042829717_78.49190230581964
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                         │
+│ Plan Approval Number                                                                               │ 009611/BP/HMDA/2482/MED/2024                 │
+│ Project Name                                                                                       │ EMERALD HEIGHTS PHASE - I                    │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 24/09/2025                                   │
+│ Proposed Date of Completion                                                                        │ 23/09/2030                                   │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                          │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO:69/A/ES MANSION │
+│ Building Name                    │ SANJEEVAIAH COLONY      │
+│ Street Name                      │ TARBUND ROAD            │
+│ Locality                         │ SECUNDERABAD            │
+│ Land mark                        │ HYDERABAD               │
+│ State                            │ Telangana               │
+│ District                         │ Hyderabad               │
+│ Mandal                           │ Secunderabad-Cantonment │
+│ Village/City/Town                │ Sanjeevaiah Colony      │
+│ Pin Code                         │ 500011                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 50/1/2,50/2,53/A,53/A/1,53 PART │
+│ Plot No./House No.                                                  │                                 │
+│ Total Area(In sqmts)                                                │ 27306.35                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                               │
+│ Net Area(In sqmts)                                                  │ 27306.35                        │
+│ Total Building Units (as per approved plan)                         │ 3                               │
+│ Proposed Building Units(as per agreement)                           │ 4                               │
+│ Boundaries East                                                     │ NATIONAL HIGHWAY 44             │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                 │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                 │
+│ Boundaries South                                                    │ NEIGHBOURS LAND                 │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1066.05 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │ 0         │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ YES         │         0 │ 0         │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0         │
+│ Street Lighting :                                       │ YES         │         0 │ 0         │
+│ Community Buildings :                                   │ YES         │         0 │ 0         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ YES         │         0 │ 0         │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ 0         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 0         │
+│ AMENITIES :                                             │ YES         │         0 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

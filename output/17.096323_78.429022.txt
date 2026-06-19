@@ -1,0 +1,121 @@
+Application No : P02400002828
+Coordinates    : 17.096323_78.429022
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                                                              │ Value                      │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                       │
+│ Plan Approval Number                                                                               │                            │
+│ Project Name                                                                                       │ Sree Ganesh Infra Projects │
+│ Project Status                                                                                     │ New Project                │
+│ Approved Date                                                                                      │ 30/09/2019                 │
+│ Proposed Date of Completion                                                                        │ 31/03/2020                 │
+│ Litigations related to the project ?                                                               │ No                         │
+│ Project Type                                                                                       │ Plotted Development        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                         │
+│ Is the project an MSB or a High-Rise?                                                              │                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat no 101                │
+│ Building Name                    │ The Orchid                 │
+│ Street Name                      │ Matrusri Nagar,road no 2/2 │
+│ Locality                         │ Miyapur                    │
+│ Land mark                        │ Near miyapur metro station │
+│ State                            │ Telangana                  │
+│ District                         │ Ranga Reddy                │
+│ Mandal                           │ Serilingampally            │
+│ Village/City/Town                │                            │
+│ Pin Code                         │ 500049                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                               │ Value       │
+├─────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Sy.No/TS No.                                                        │ 118/p       │
+│ Plot No./House No.                                                  │             │
+│ Total Area(In sqmts)                                                │ 36448.86    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0           │
+│ Net Area(In sqmts)                                                  │ 36448.86    │
+│ Total Building Units (as per approved plan)                         │             │
+│ Proposed Building Units(as per agreement)                           │             │
+│ Boundaries East                                                     │ vacant land │
+│ Boundaries West                                                     │ Vacant land │
+│ Boundaries North                                                    │ Vacant land │
+│ Boundaries South                                                    │ road        │
+╰─────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4287.23 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │        65 │           │
+│ Water Supply :                                          │ YES         │        65 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │           │
+│ Storm Water Drains :                                    │ YES         │       100 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        25 │           │
+│ Street Lighting :                                       │ YES         │        65 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers                                      │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────┤
+│                         78 │                      167 │                                         0 │ Yes                                                                           │ 3,4,5,6,7,8,9,10,11,12,15,16,17,18,19,21,22,23,24 │
+│                          3 │                      213 │                                         0 │ No                                                                            │                                                   │
+│                          2 │                      197 │                                         0 │ No                                                                            │                                                   │
+│                          2 │                      232 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      200 │                                         0 │ No                                                                            │                                                   │
+│                          0 │                      123 │                                         0 │ Yes                                                                           │ 1                                                 │
+│                          0 │                      151 │                                         0 │ Yes                                                                           │ 2                                                 │
+│                          0 │                      188 │                                         0 │ Yes                                                                           │ 13                                                │
+│                          0 │                      190 │                                         0 │ Yes                                                                           │ 14                                                │
+│                          0 │                      169 │                                         0 │ Yes                                                                           │ 25                                                │
+│                          0 │                      151 │                                         0 │ Yes                                                                           │ 26                                                │
+│                          0 │                      135 │                                         0 │ Yes                                                                           │ 27                                                │
+│                          1 │                      231 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      183 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      212 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      261 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      155 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      162 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      185 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      238 │                                         0 │ No                                                                            │                                                   │
+│                          1 │                      269 │                                         0 │ No                                                                            │                                                   │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────╯

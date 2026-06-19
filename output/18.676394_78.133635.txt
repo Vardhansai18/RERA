@@ -1,0 +1,94 @@
+Application No : P03100010572
+Coordinates    : 18.676394_78.133635
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ 0022/NIZA/SWDL/2025 │
+│ Project Name                                                                                       │ SANSKRITHI          │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 12/11/2025          │
+│ Proposed Date of Completion                                                                        │ 12/11/2028          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │ No                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 11-1-281/2            │
+│ Building Name                    │ Residence             │
+│ Street Name                      │ Greenpark             │
+│ Locality                         │ Gangasthan-II         │
+│ Land mark                        │ Near Vijetha Towers   │
+│ State                            │ Telangana             │
+│ District                         │ Nizamabad             │
+│ Mandal                           │ NIZAMABAD RURAL (NEW) │
+│ Village/City/Town                │ Gopanpalle            │
+│ Pin Code                         │ 503002                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 209 & 318         │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 20536.24          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 20536.24          │
+│ Total Building Units (as per approved plan)                         │ 33                │
+│ Proposed Building Units(as per agreement)                           │ 33                │
+│ Boundaries East                                                     │ Open land         │
+│ Boundaries West                                                     │ Sanskrithi Part-A │
+│ Boundaries North                                                    │ Stream            │
+│ Boundaries South                                                    │ Others land       │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  518.89 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │ Work in Progress │
+│ Water Supply :                                          │ YES         │           │ Work in Progress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │ Work in Progress │
+│ Storm Water Drains :                                    │ YES         │           │ Work in Progress │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │ Work in Progress │
+│ Street Lighting :                                       │ YES         │           │ Work in Progress │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │ Work in Progress │
+│ Solid Waste Management And Disposal :                   │ YES         │           │ Work in Progress │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │ Work in Progress │
+│ Energy management :                                     │ YES         │           │ Work in Progress │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA               │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │ Work in Progress │
+│ Aggregate area of recreational Open Space :             │ YES         │           │ Work in Progress │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

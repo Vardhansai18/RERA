@@ -1,0 +1,100 @@
+Application No : P02200001930
+Coordinates    : 17.532911358319318_78.39365835402215
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                                                              │ Value                     │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                      │
+│ Plan Approval Number                                                                               │ 019042/MED/R1/U6/HMD      │
+│ Project Name                                                                                       │ TIRUMALA HILLS - SESHADRI │
+│ Project Status                                                                                     │ New Project               │
+│ Approved Date                                                                                      │ 18/11/2019                │
+│ Proposed Date of Completion                                                                        │ 30/12/2020                │
+│ Litigations related to the project ?                                                               │ No                        │
+│ Project Type                                                                                       │ Residential               │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                       │
+│ Is the project an MSB or a High-Rise?                                                              │                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat 104, Plot 3643 & 3658 │
+│ Building Name                    │ SR HEIGGHTS                │
+│ Street Name                      │ MAIN ROAD                  │
+│ Locality                         │ PRAGATHI NAGAR             │
+│ Land mark                        │ BAWARCHI RESTAURANT        │
+│ State                            │ Telangana                  │
+│ District                         │ Medchal-Malkajgiri         │
+│ Mandal                           │ Bachupally                 │
+│ Village/City/Town                │ Pragathi Nagar             │
+│ Pin Code                         │ 500090                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                               │ Value                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Sy.No/TS No.                                                        │ 147,148,156/P,161,180/A │
+│ Plot No./House No.                                                  │ 1-20                    │
+│ Total Area(In sqmts)                                                │ 3302.44                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                       │
+│ Net Area(In sqmts)                                                  │ 3302.44                 │
+│ Total Building Units (as per approved plan)                         │ 1                       │
+│ Proposed Building Units(as per agreement)                           │ 1                       │
+│ Boundaries East                                                     │ 100 FEET WIDE ROAD      │
+│ Boundaries West                                                     │ 30 FEET WIDE ROAD       │
+│ Boundaries North                                                    │ 30 FEET WIDE ROAD       │
+│ Boundaries South                                                    │ 30 FEET WIDE ROAD       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   864.7 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA         │
+│ Water Supply :                                          │ YES         │       100 │ Completed  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed  │
+│ Storm Water Drains :                                    │ YES         │       100 │ Completed  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Completed  │
+│ Street Lighting :                                       │ NO          │         0 │ NA         │
+│ Community Buildings :                                   │ NO          │         0 │ NA         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA         │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Completed  │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed  │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ Completed  │
+│ Solar Fencing :                                         │ YES         │         0 │ Notstarted │
+│ CCTV Surveillance :                                     │ YES         │       100 │ Completed  │
+│ Water Softner :                                         │ YES         │       100 │ Completed  │
+│ Intercom for Flats :                                    │ YES         │       100 │ Completed  │
+│ Jogging or Walking Track :                              │ YES         │       100 │ Completed  │
+│ Water Meters :                                          │ YES         │       100 │ Completed  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

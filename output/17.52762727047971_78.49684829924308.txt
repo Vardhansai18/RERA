@@ -1,0 +1,96 @@
+Application No : P02200000324
+Coordinates    : 17.52762727047971_78.49684829924308
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                    │
+│ Plan Approval Number                                                                               │ 53433/HO/NZ/Cir-15/2016 │
+│ Project Name                                                                                       │ Sanman Trinity Villas   │
+│ Project Status                                                                                     │ On-Going Project        │
+│ Approved Date                                                                                      │                         │
+│ Proposed Date of Completion                                                                        │ 31/05/2022              │
+│ Revised Proposed Date of Completion                                                                │ 31/05/2022              │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 30/09/2020 00:00:00     │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 303                  │
+│ Building Name                    │ SHR Apex             │
+│ Street Name                      │ Ganga Enclave        │
+│ Locality                         │ Petbasheerabad       │
+│ Land mark                        │ Lane Beside SBI Bank │
+│ State                            │ Telangana            │
+│ District                         │ Medchal-Malkajgiri   │
+│ Mandal                           │                      │
+│ Village/City/Town                │                      │
+│ Pin Code                         │ 500067               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 25/1                         │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 22969.70                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2273.08                      │
+│ Net Area(In sqmts)                                                  │ 20696.62                     │
+│ Total Building Units (as per approved plan)                         │ 73                           │
+│ Proposed Building Units(as per agreement)                           │ 73                           │
+│ Boundaries East                                                     │ Owners Land                  │
+│ Boundaries West                                                     │ Land of S Peddasomababu Raju │
+│ Boundaries North                                                    │ Land of Narsing Rao          │
+│ Boundaries South                                                    │ Land of D Ravi Kumar         │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  751.23 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────────────────────────────┤
+│ Internal Roads & Footpaths        :                     │ YES         │         0 │ NA                                             │
+│ Water Supply :                                          │ YES         │         0 │ NA                                             │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Capacity150KLD.44FTLENGTH.16FTWIDTH.12FTHEIGHT │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                                             │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ NA                                             │
+│ Street Lighting :                                       │ YES         │         0 │ NA                                             │
+│ Community Buildings :                                   │ YES         │       100 │ Completed                                      │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ NA                                             │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                             │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA                                             │
+│ Energy management :                                     │ NO          │         0 │ NA                                             │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                             │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NA                                             │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                             │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

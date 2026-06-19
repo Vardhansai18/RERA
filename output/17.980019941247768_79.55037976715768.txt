@@ -1,0 +1,94 @@
+Application No : P00300004298
+Coordinates    : 17.980019941247768_79.55037976715768
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                                                              │ Value           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Authority Name                                                                                     │ DTCP            │
+│ Plan Approval Number                                                                               │                 │
+│ Project Name                                                                                       │ TULIPS EMERLAND │
+│ Project Status                                                                                     │ New Project     │
+│ Approved Date                                                                                      │ 02/12/2021      │
+│ Proposed Date of Completion                                                                        │ 02/12/2027      │
+│ Litigations related to the project ?                                                               │ No              │
+│ Project Type                                                                                       │ Residential     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes             │
+│ Is the project an MSB or a High-Rise?                                                              │                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-9-1235/90/101 │
+│ Building Name                    │ APR RESIDENCY   │
+│ Street Name                      │ SAHAKAR NAGAR   │
+│ Locality                         │ NANDI HILLS     │
+│ Land mark                        │ HUNTER ROAD     │
+│ State                            │ Telangana       │
+│ District                         │ Warangal Urban  │
+│ Mandal                           │ Hanamkonda      │
+│ Village/City/Town                │ GMH Hanmakonda  │
+│ Pin Code                         │ 506001          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 151 (NEW),103 (OLD)                 │
+│ Plot No./House No.                                                  │ 1,2,3 & 4                           │
+│ Total Area(In sqmts)                                                │ 1413.37                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 123.83                              │
+│ Net Area(In sqmts)                                                  │ 1289.54                             │
+│ Total Building Units (as per approved plan)                         │ 1                                   │
+│ Proposed Building Units(as per agreement)                           │ 1                                   │
+│ Boundaries East                                                     │ HOUSE OF DR NARSIMHA REDDYOTHERSAND │
+│ Boundaries West                                                     │ PLOT OF K PAPI REDDY                │
+│ Boundaries North                                                    │ 60 FEET ROAD                        │
+│ Boundaries South                                                    │ PLOT OF INNA REDDY AND OTHERS       │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  393.28 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │         0 │ WILL COMMENCE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WILL COMMENCE │
+│ Storm Water Drains :                                    │ YES         │         0 │ WILL COMMENCE │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WILL COMMENCE │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WILL COMMENCE │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WILL COMMENCE │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WILL COMMENCE │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02200000152
+Coordinates    : 17.366089332165004_78.58126278135978
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 1/C3/12846/2017  │
+│ Project Name                                                                                       │ ACE AJANTA       │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 19/12/2017       │
+│ Proposed Date of Completion                                                                        │ 30/06/2020       │
+│ Revised Proposed Date of Completion                                                                │ 30/06/2020       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 505                     │
+│ Building Name                    │ ACE KRISHNA PRIME       │
+│ Street Name                      │ ROAD NO :01, LAXMINAGAR │
+│ Locality                         │ KOTHAPET                │
+│ Land mark                        │ OMNI HOSPITAL,KOTHAPET  │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Saroornagar             │
+│ Village/City/Town                │ Laxminagar              │
+│ Pin Code                         │ 500035                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 47P & 48                      │
+│ Plot No./House No.                                                  │                               │
+│ Total Area(In sqmts)                                                │ 10269.26                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 85.55                         │
+│ Net Area(In sqmts)                                                  │ 10183.71                      │
+│ Total Building Units (as per approved plan)                         │ 4                             │
+│ Proposed Building Units(as per agreement)                           │ 4                             │
+│ Boundaries East                                                     │ INDU ARANYA PALLAVI APARTMENT │
+│ Boundaries West                                                     │ LAND BELONGING TO GSI         │
+│ Boundaries North                                                    │ 100 FEET ROAD                 │
+│ Boundaries South                                                    │ LAND BELONGING TO GSI         │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2314.06 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │       100 │ 0         │
+│ Water Supply :                                          │ YES         │       100 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ 0         │
+│ Storm Water Drains :                                    │ YES         │       100 │ 0         │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ 0         │
+│ Street Lighting :                                       │ YES         │       100 │ 0         │
+│ Community Buildings :                                   │ YES         │       100 │ 0         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ 0         │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ 0         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ 0         │
+│ Energy management :                                     │ YES         │       100 │ 0         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ 0         │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

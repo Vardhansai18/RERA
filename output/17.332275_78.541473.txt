@@ -1,0 +1,94 @@
+Application No : P02400008016
+Coordinates    : 17.332275_78.541473
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ GHMC         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ MSK s AAROHA │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 19/02/2024   │
+│ Proposed Date of Completion                                                                        │ 19/02/2027   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Residential  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes          │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────╮
+│ Field                            │ Value                           │
+├──────────────────────────────────┼─────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLOT NO 101,PLOT NO 16-2-751/97 │
+│ Building Name                    │ LOTUS RESIDENCY                 │
+│ Street Name                      │ SBH COLONY                      │
+│ Locality                         │ SAIDABAD                        │
+│ Land mark                        │ HYDERABAD                       │
+│ State                            │ Telangana                       │
+│ District                         │ Hyderabad                       │
+│ Mandal                           │                                 │
+│ Village/City/Town                │                                 │
+│ Pin Code                         │ 500036                          │
+╰──────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 58 PART AND 58/1N               │
+│ Plot No./House No.                                                  │ 91,92EAST PART AND 92 WEST PART │
+│ Total Area(In sqmts)                                                │ 399.36                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                               │
+│ Net Area(In sqmts)                                                  │ 445.93                          │
+│ Total Building Units (as per approved plan)                         │ 1                               │
+│ Proposed Building Units(as per agreement)                           │ 1                               │
+│ Boundaries East                                                     │ PLOT NO 90                      │
+│ Boundaries West                                                     │ PLOT NO 93                      │
+│ Boundaries North                                                    │ 30FT ROAD                       │
+│ Boundaries South                                                    │ OTHERS LAND                     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  115.96 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA        │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400001111
+Coordinates    : 17.4073639_78.38822210000001
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 1/C20/10553/2019 │
+│ Project Name                                                                                       │ ADITYA ATHENA    │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 09/07/2019       │
+│ Proposed Date of Completion                                                                        │ 09/07/2025       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────╮
+│ Field                            │ Value          │
+├──────────────────────────────────┼────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-332/8/A    │
+│ Building Name                    │ ADITYA HOUSE   │
+│ Street Name                      │ ROAD NO.3      │
+│ Locality                         │ BANJARA HILLS  │
+│ Land mark                        │ OPP: HDFC BANK │
+│ State                            │ Telangana      │
+│ District                         │ Hyderabad      │
+│ Mandal                           │ KHAIRTABAD     │
+│ Village/City/Town                │                │
+│ Pin Code                         │ 500034         │
+╰──────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────╮
+│ Field                                                               │ Value                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 18/A,18/AA,19,26/A,26/AA,27,28/P,30,31,32 │
+│ Plot No./House No.                                                  │                                           │
+│ Total Area(In sqmts)                                                │ 24555.29                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 281.21                                    │
+│ Net Area(In sqmts)                                                  │ 24274.08                                  │
+│ Total Building Units (as per approved plan)                         │ 6                                         │
+│ Proposed Building Units(as per agreement)                           │ 6                                         │
+│ Boundaries East                                                     │ SURVEY NO 20 AND 21                       │
+│ Boundaries West                                                     │ SURVEY NO 30 PART 33 AND 34               │
+│ Boundaries North                                                    │ SURVEY NO 16 AND 17                       │
+│ Boundaries South                                                    │ ROAD WIDTH 24                             │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   15522 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths           :                  │ YES         │       100 │           │
+│ Water Supply :                                          │ YES         │       100 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │           │
+│ Storm Water Drains :                                    │ YES         │       100 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │           │
+│ Street Lighting :                                       │ YES         │       100 │           │
+│ Community Buildings :                                   │ YES         │       100 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

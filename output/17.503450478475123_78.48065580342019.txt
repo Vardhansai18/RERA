@@ -1,0 +1,95 @@
+Application No : P02200004005
+Coordinates    : 17.503450478475123_78.48065580342019
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                    │
+│ Plan Approval Number                                                                               │ 1/C25/10025/2021        │
+│ Project Name                                                                                       │ PRAGATHI HOMES INFINITY │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 23/10/2021              │
+│ Proposed Date of Completion                                                                        │ 31/03/2023              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                      │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 12                │
+│ Building Name                    │ SUGAN KUNJ                │
+│ Street Name                      │ SAMRAT COLONY             │
+│ Locality                         │ WEST MARREDPALLY          │
+│ Land mark                        │ NEAR LIONS PATNY HOSPITAL │
+│ State                            │ Telangana                 │
+│ District                         │ Hyderabad                 │
+│ Mandal                           │                           │
+│ Village/City/Town                │                           │
+│ Pin Code                         │ 500026                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────╮
+│ Field                                                               │ Value                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 71, 72  AND 73                            │
+│ Plot No./House No.                                                  │ 2-166/1 PART AND  2-167/PART              │
+│ Total Area(In sqmts)                                                │ 2781.38                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                         │
+│ Net Area(In sqmts)                                                  │ 2781.38                                   │
+│ Total Building Units (as per approved plan)                         │ 1                                         │
+│ Proposed Building Units(as per agreement)                           │ 1                                         │
+│ Boundaries East                                                     │ NEIGHBOURS LAND IN PART OF SY No 71 72 73 │
+│ Boundaries West                                                     │ NEIGHBOURS LAND IN PART OF SY No 71 72 73 │
+│ Boundaries North                                                    │ NEIGHBOURS LAND IN PART OF SY NO 71 72 73 │
+│ Boundaries South                                                    │ 40 FEET WIDE ROAD                         │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  800.21 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths     :                        │ NO          │         0 │ NA             │
+│ Water Supply :                                          │ YES         │        40 │ PROVIDED       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        90 │ PROVIDED       │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE PROVIDED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE PROVIDED │
+│ Street Lighting :                                       │ NO          │         0 │ NA             │
+│ Community Buildings :                                   │ NO          │         0 │ NA             │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA             │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA             │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        10 │ PROVIDED       │
+│ Energy management :                                     │ NO          │         0 │ NA             │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        10 │ PROVIDED       │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        40 │ PROVIDED       │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE PROVIDED │
+│ SWIMMING POOL :                                         │ YES         │        60 │ TO BE PROVIDED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

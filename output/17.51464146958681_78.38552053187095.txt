@@ -1,0 +1,95 @@
+Application No : P02200000317
+Coordinates    : 17.51464146958681_78.38552053187095
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ HMDA             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ Vazhraa Prathik  │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │                  │
+│ Proposed Date of Completion                                                                        │ 30/06/2022       │
+│ Revised Proposed Date of Completion                                                                │ 30/06/2022       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────╮
+│ Field                            │ Value                            │
+├──────────────────────────────────┼──────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat # 101-104, Plot # 451 & 452 │
+│ Building Name                    │ Bhavana Enclave                  │
+│ Street Name                      │ KPHB Phase 6                     │
+│ Locality                         │ Kukatpally                       │
+│ Land mark                        │ Near JNTUH                       │
+│ State                            │ Telangana                        │
+│ District                         │ Medchal-Malkajgiri               │
+│ Mandal                           │ Kukatpally                       │
+│ Village/City/Town                │ Kukatpally                       │
+│ Pin Code                         │ 500072                           │
+╰──────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 150,151,152,153,154,155,157,159,170,171 │
+│ Plot No./House No.                                                  │                                         │
+│ Total Area(In sqmts)                                                │ 17551.12                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1430.53                                 │
+│ Net Area(In sqmts)                                                  │ 16120.59                                │
+│ Total Building Units (as per approved plan)                         │ 4                                       │
+│ Proposed Building Units(as per agreement)                           │ 4                                       │
+│ Boundaries East                                                     │ Existing Building                       │
+│ Boundaries West                                                     │ Open Land                               │
+│ Boundaries North                                                    │ Open Land                               │
+│ Boundaries South                                                    │ Road Width -30M                         │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 5612.51 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA         │
+│ Water Supply :                                          │ YES         │        94 │ INPROGRESS │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        94 │ INPROGRESS │
+│ Storm Water Drains :                                    │ YES         │        94 │ INPROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        94 │ INPROGRESS │
+│ Street Lighting :                                       │ NO          │         0 │ NA         │
+│ Community Buildings :                                   │ YES         │        94 │ INPROGRESS │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        94 │ INPROGRESS │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        94 │ INPROGRESS │
+│ Energy management :                                     │ NO          │         0 │ NA         │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        94 │ INPROGRESS │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        94 │ INPROGRESS │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────╯
+
+[!] Section not found: Plot Details

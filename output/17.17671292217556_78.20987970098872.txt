@@ -1,0 +1,94 @@
+Application No : P02400002379
+Coordinates    : 17.17671292217556_78.20987970098872
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │                      │
+│ Project Name                                                                                       │ KAIVALYADHAM PHASE 2 │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 22/12/2018           │
+│ Proposed Date of Completion                                                                        │ 22/12/2026           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ NA                          │
+│ Building Name                    │ MEERASHANTIVANAM APARTMENTS │
+│ Street Name                      │ NA                          │
+│ Locality                         │ KANHA VILLAGE               │
+│ Land mark                        │ NA                          │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │ Nandigama                   │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 509325                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │                           │
+│ Plot No./House No.                                                  │                           │
+│ Total Area(In sqmts)                                                │ 7804.12                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                         │
+│ Net Area(In sqmts)                                                  │ 7804.12                   │
+│ Total Building Units (as per approved plan)                         │ 3                         │
+│ Proposed Building Units(as per agreement)                           │ 3                         │
+│ Boundaries East                                                     │ Agrl land of Md Iqbal     │
+│ Boundaries West                                                     │ Agrl land of Prasad Reddy │
+│ Boundaries North                                                    │ Chegur Damarlapally Road  │
+│ Boundaries South                                                    │ Agrl land of Md Iqbal     │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1196.11 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │        30 │ WILL COMMENCE │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WILL COMMENCE │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA            │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA            │
+│ Street Lighting :                                       │ NO          │         0 │ NA            │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WILL COMMENCE │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WILL COMMENCE │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

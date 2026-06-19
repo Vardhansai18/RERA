@@ -1,0 +1,95 @@
+Application No : P02200001590
+Coordinates    : 17.592238065927827_78.48586197111808
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ HMDA               │
+│ Plan Approval Number                                                                               │                    │
+│ Project Name                                                                                       │ Sanjanas Courtyard │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │ 14/09/2019         │
+│ Proposed Date of Completion                                                                        │ 31/12/2025         │
+│ Revised Proposed Date of Completion                                                                │ 31/12/2025         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                 │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────────╮
+│ Field                            │ Value                                │
+├──────────────────────────────────┼──────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Survey no. 191/204                   │
+│ Building Name                    │ Sanjana's Courtyard                  │
+│ Street Name                      │ Kandlakoya Village                   │
+│ Locality                         │ Kandlakoya                           │
+│ Land mark                        │ Road Opp: Niraj International school │
+│ State                            │ Telangana                            │
+│ District                         │ Medchal-Malkajgiri                   │
+│ Mandal                           │ Medchal                              │
+│ Village/City/Town                │ Kandlakoi                            │
+│ Pin Code                         │ 501401                               │
+╰──────────────────────────────────┴──────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 191/P&204/P            │
+│ Plot No./House No.                                                  │                        │
+│ Total Area(In sqmts)                                                │ 26094.69               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 880.1                  │
+│ Net Area(In sqmts)                                                  │ 25214.59               │
+│ Total Building Units (as per approved plan)                         │ 6                      │
+│ Proposed Building Units(as per agreement)                           │ 6                      │
+│ Boundaries East                                                     │ Existing 30 feet road  │
+│ Boundaries West                                                     │ Existing 30 feet road  │
+│ Boundaries North                                                    │ Neighbouring open land │
+│ Boundaries South                                                    │ Neighbours land        │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  2004.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths         :                    │ YES         │       100 │ COMPLETE  │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETE  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLETE  │
+│ Storm Water Drains :                                    │ YES         │       100 │ COMPLETE  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ COMPLETE  │
+│ Street Lighting :                                       │ YES         │       100 │ COMPLETE  │
+│ Community Buildings :                                   │ YES         │       100 │ COMPLETE  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETE  │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ COMPLETE  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02200003659
+Coordinates    : 17.489088830223217_78.66091946407748
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                         │
+│ Plan Approval Number                                                                               │                                              │
+│ Project Name                                                                                       │ MADADI'S PRATAPA RUDRA LUXURY VILLAS PROJECT │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 22/10/2021                                   │
+│ Proposed Date of Completion                                                                        │ 22/10/2027                                   │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 22/10/2024 00:00:00                          │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Residential                                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                          │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 101/109A       │
+│ Building Name                    │ B                      │
+│ Street Name                      │ PHASE 3 SAKET TOWNSHIP │
+│ Locality                         │ MEDCHAL-MALKAJGIRI     │
+│ Land mark                        │ ROAD NO 20             │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │                        │
+│ Village/City/Town                │                        │
+│ Pin Code                         │ 500062                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 581 PART,582 PART & 583 PART                      │
+│ Plot No./House No.                                                  │                                                   │
+│ Total Area(In sqmts)                                                │ 21449.58                                          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                 │
+│ Net Area(In sqmts)                                                  │ 21449.58                                          │
+│ Total Building Units (as per approved plan)                         │ 57                                                │
+│ Proposed Building Units(as per agreement)                           │ 57                                                │
+│ Boundaries East                                                     │ MADADI RAGHAVA REDDY s LAND                       │
+│ Boundaries West                                                     │ CURRENTLY 40 FEET ROAD PROPOSED FOR 100 FEET ROAD │
+│ Boundaries North                                                    │ JUBILEE HILLS PUBLIC SCHOOL                       │
+│ Boundaries South                                                    │ KIRAN KUMAR REDDY s OTHERS LAND                   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  633.26 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA           │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO START │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

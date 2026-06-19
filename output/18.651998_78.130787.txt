@@ -1,0 +1,94 @@
+Application No : P03100003865
+Coordinates    : 18.651998_78.130787
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│ Field                                                                                              │ Value          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Authority Name                                                                                     │ DTCP           │
+│ Plan Approval Number                                                                               │                │
+│ Project Name                                                                                       │ ASHOKA HEIGHTS │
+│ Project Status                                                                                     │ New Project    │
+│ Approved Date                                                                                      │ 04/12/2020     │
+│ Proposed Date of Completion                                                                        │ 02/11/2026     │
+│ Litigations related to the project ?                                                               │ No             │
+│ Project Type                                                                                       │ Residential    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes            │
+│ Is the project an MSB or a High-Rise?                                                              │                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 11-1-1797                     │
+│ Building Name                    │ Shobha Nilayam                │
+│ Street Name                      │ Maruthi Nagar                 │
+│ Locality                         │ Kanteshwar                    │
+│ Land mark                        │ Behind Laxmi Kalyana Mandapam │
+│ State                            │ Telangana                     │
+│ District                         │ Nizamabad                     │
+│ Mandal                           │ NIZAMABAD EAST (NEW)          │
+│ Village/City/Town                │ KANTESHWAR                    │
+│ Pin Code                         │ 503001                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 358,359                                          │
+│ Plot No./House No.                                                  │                                                  │
+│ Total Area(In sqmts)                                                │ 13623.68                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 189.89                                           │
+│ Net Area(In sqmts)                                                  │ 13433.79                                         │
+│ Total Building Units (as per approved plan)                         │ 4                                                │
+│ Proposed Building Units(as per agreement)                           │ 4                                                │
+│ Boundaries East                                                     │ 33 WIDE ROAD AND OPEN PLOTS                      │
+│ Boundaries West                                                     │ PROPOSED 80 WIDE ROAD                            │
+│ Boundaries North                                                    │ OPEN PLOTS OF ASHOKA LAND MARK AND OTHERS        │
+│ Boundaries South                                                    │ NEIGHBOURS LAND AND REMAINING LAND OF LAND OWNER │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3288.04 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────────────────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                                                 │
+│ Water Supply :                                          │ YES         │         0 │ SEPERATE OVERHEAD TANKS AND SUMPS FOR EACH BLOCK   │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ SEPERATE SEPTIC TANKS PROVIDED FOR EACH BLOCK      │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                                                 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ ROUND THE BUILDING AND IN TOT LOT AREA LANDSCAPING │
+│ Street Lighting :                                       │ YES         │         0 │ ROUND THE BUILDING AND OUTSIDE OF BUILDING         │
+│ Community Buildings :                                   │ YES         │         0 │ CLUB HOUSE ALONG WITH POOL & VISITORS ROOMS        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                                                 │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                                                 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RWHPS PROVIDED SEPERATELY                          │
+│ Energy management :                                     │ NO          │         0 │ NA                                                 │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                                                 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ EACH BLOCK SEPERATE PANEL BOARDS WILL BE PROVIDED  │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 1159.76 SQ MTS CLUB HOUSE                          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

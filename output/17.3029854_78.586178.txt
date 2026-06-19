@@ -1,0 +1,94 @@
+Application No : P02400005012
+Coordinates    : 17.3029854_78.586178
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                                   │
+│ Plan Approval Number                                                                               │ 3127/W1/2021/0604                      │
+│ Project Name                                                                                       │ SMT.BOKKA ARUNA MANMOHAN REDDY NILIYAM │
+│ Project Status                                                                                     │ New Project                            │
+│ Approved Date                                                                                      │ 05/10/2021                             │
+│ Proposed Date of Completion                                                                        │ 02/07/2026                             │
+│ Litigations related to the project ?                                                               │ No                                     │
+│ Project Type                                                                                       │ Residential                            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                    │
+│ Is the project an MSB or a High-Rise?                                                              │                                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────╮
+│ Field                            │ Value       │
+├──────────────────────────────────┼─────────────┤
+│ House No/Sy. No/Block No/Plot No │ 10-4-796    │
+│ Building Name                    │ .           │
+│ Street Name                      │ BLOCK NO 35 │
+│ Locality                         │ AUTO NAGAR  │
+│ Land mark                        │ AUTO NAGAR  │
+│ State                            │ Telangana   │
+│ District                         │ Ranga Reddy │
+│ Mandal                           │ Hayathnagar │
+│ Village/City/Town                │ Auto Nagar  │
+│ Pin Code                         │ 500070      │
+╰──────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                               │ Value                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 252/A                            │
+│ Plot No./House No.                                                  │ PLOT NO 3 NORTH PART & PLOT NO 4 │
+│ Total Area(In sqmts)                                                │ 708.17                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                │
+│ Net Area(In sqmts)                                                  │ 708.17                           │
+│ Total Building Units (as per approved plan)                         │ 1                                │
+│ Proposed Building Units(as per agreement)                           │ 1                                │
+│ Boundaries East                                                     │ 30FT ROAD                        │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                  │
+│ Boundaries North                                                    │ NEIGHBOURS LAND                  │
+│ Boundaries South                                                    │ NEIGHBOURS LAND                  │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   189.6 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │        30 │ INPROGRESS      │
+│ Water Supply :                                          │ YES         │        30 │ INPROGRESS      │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        30 │ WILL INPROGRESS │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        30 │ INPROGRESS      │
+│ Street Lighting :                                       │ YES         │        30 │ INPROGRESS      │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        30 │ INPROGRESS      │
+│ Energy management :                                     │ YES         │        30 │ INPROGRESS      │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        30 │ INPROGRESS      │
+│ Aggregate area of recreational Open Space :             │ YES         │           │ INPROGRESS      │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

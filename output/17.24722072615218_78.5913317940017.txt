@@ -1,0 +1,94 @@
+Application No : P02400010710
+Coordinates    : 17.24722072615218_78.5913317940017
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                                                              │ Value                           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                            │
+│ Plan Approval Number                                                                               │ 005325/HMDA/01590/SWDL/GTK/2025 │
+│ Project Name                                                                                       │ SQUAREFOOT ORIGIN               │
+│ Project Status                                                                                     │ New Project                     │
+│ Approved Date                                                                                      │ 09/12/2025                      │
+│ Proposed Date of Completion                                                                        │ 08/12/2030                      │
+│ Litigations related to the project ?                                                               │ No                              │
+│ Project Type                                                                                       │ Residential                     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                             │
+│ Is the project an MSB or a High-Rise?                                                              │ No                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────╮
+│ Field                            │ Value         │
+├──────────────────────────────────┼───────────────┤
+│ House No/Sy. No/Block No/Plot No │ Villa No: 356 │
+│ Building Name                    │ MAK PROJECTS  │
+│ Street Name                      │ BTR Villas    │
+│ Locality                         │ Thummaloor    │
+│ Land mark                        │ Thummaloor    │
+│ State                            │ Telangana     │
+│ District                         │ Ranga Reddy   │
+│ Mandal                           │ Maheshwaram   │
+│ Village/City/Town                │ Tummaloor     │
+│ Pin Code                         │ 501359        │
+╰──────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 36E               │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 10486.08          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 10486.08          │
+│ Total Building Units (as per approved plan)                         │ 28                │
+│ Proposed Building Units(as per agreement)                           │ 28                │
+│ Boundaries East                                                     │ Part of Sy No 36  │
+│ Boundaries West                                                     │ 40 FEET WIDE ROAD │
+│ Boundaries North                                                    │ Part of Sy No 36  │
+│ Boundaries South                                                    │ 30FEET WIDE ROAD  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │     537 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         0 │ Yet to start │
+│ Water Supply :                                          │ YES         │         0 │ Yet to start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to start │
+│ Energy management :                                     │ YES         │         0 │ Yet to start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

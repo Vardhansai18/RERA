@@ -1,0 +1,94 @@
+Application No : P02200004177
+Coordinates    : 17.5677498_78.4753238
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                                                              │ Value         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Authority Name                                                                                     │ HMDA          │
+│ Plan Approval Number                                                                               │               │
+│ Project Name                                                                                       │ CASA TRAIMBAK │
+│ Project Status                                                                                     │ New Project   │
+│ Approved Date                                                                                      │ 25/10/2021    │
+│ Proposed Date of Completion                                                                        │ 24/10/2025    │
+│ Litigations related to the project ?                                                               │ No            │
+│ Project Type                                                                                       │ Residential   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes           │
+│ Is the project an MSB or a High-Rise?                                                              │               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO.19,5TH FLOOR  │
+│ Building Name                    │ GREENTECH SQUARE      │
+│ Street Name                      │ PHASE - III           │
+│ Locality                         │ KAVURI HILLS          │
+│ Land mark                        │ BEHIND VASANTH MOTORS │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │ Serilingampally       │
+│ Village/City/Town                │ Madhapur              │
+│ Pin Code                         │ 500081                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 466/3             │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 8453.98           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                 │
+│ Net Area(In sqmts)                                                  │ 8453.98           │
+│ Total Building Units (as per approved plan)                         │ 2                 │
+│ Proposed Building Units(as per agreement)                           │ 2                 │
+│ Boundaries East                                                     │ Neighbours Land   │
+│ Boundaries West                                                     │ Neighbours Land   │
+│ Boundaries North                                                    │ Neighbours Land   │
+│ Boundaries South                                                    │ 40 Feet Wide Road │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2213.16 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────┤
+│ Internal Roads & Footpaths           :                  │ NO          │         0 │ NA          │
+│ Water Supply :                                          │ YES         │       100 │ COMPLETED   │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ COMPLETED   │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        60 │ WORKSTARTED │
+│ Street Lighting :                                       │ NO          │         0 │ NA          │
+│ Community Buildings :                                   │ YES         │       100 │ COMPLETED   │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ COMPLETED   │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED   │
+│ Energy management :                                     │ NO          │         0 │ NA          │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA          │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ COMPLETED   │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────╯
+
+[!] Section not found: Plot Details

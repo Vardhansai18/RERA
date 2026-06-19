@@ -1,0 +1,95 @@
+Application No : P02200005920
+Coordinates    : 17.413302014292636_78.60628651349182
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 049188/GHT/C1/U6/HMDA/29092021 │
+│ Project Name                                                                                       │ VSR CENTRAL                    │
+│ Project Status                                                                                     │ On-Going Project               │
+│ Approved Date                                                                                      │ 07/01/2022                     │
+│ Proposed Date of Completion                                                                        │ 06/01/2028                     │
+│ Revised Proposed Date of Completion                                                                │ 06/01/2028                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Commercial                     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                            │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 3B-02                 │
+│ Building Name                    │ SADASHIVA NAGAR       │
+│ Street Name                      │ KORREMULA ROAD        │
+│ Locality                         │ NARAPALLY             │
+│ Land mark                        │ NEAR NARAPALLY X ROAD │
+│ State                            │ Telangana             │
+│ District                         │ Medchal-Malkajgiri    │
+│ Mandal                           │ Ghatkesar             │
+│ Village/City/Town                │ Narapally             │
+│ Pin Code                         │ 500088                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 29 PART, 36, 37 AND 38             │
+│ Plot No./House No.                                                  │ 52,54,55 AND 56                    │
+│ Total Area(In sqmts)                                                │ 2995                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 878.47                             │
+│ Net Area(In sqmts)                                                  │ 2116.53                            │
+│ Total Building Units (as per approved plan)                         │ 1                                  │
+│ Proposed Building Units(as per agreement)                           │ 1                                  │
+│ Boundaries East                                                     │ MEDIPALLY TO CHENGICHERLA ROAD     │
+│ Boundaries West                                                     │ PLOT NO 50 AND 51 AND 30 FEET ROAD │
+│ Boundaries North                                                    │ PLOT NO 53 AND 57                  │
+│ Boundaries South                                                    │ 35 FEET ROAD                       │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  754.36 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                               │
+│ Water Supply :                                          │ YES         │       100 │ Bore well and internal pipe line │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ chamberlines                     │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                               │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │                                  │
+│ Street Lighting :                                       │ NO          │         0 │ NA                               │
+│ Community Buildings :                                   │ NO          │         0 │ NA                               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │                                  │
+│ Energy management :                                     │ NO          │         0 │ NA                               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Two Cellars only                 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Transformer                      │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────────────────╯
+
+[!] Section not found: Plot Details

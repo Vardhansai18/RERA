@@ -1,0 +1,94 @@
+Application No : P02200004835
+Coordinates    : 17.53910577058082_78.35863406870568
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 047543/MED/R1/U6/HMDA/26072021 │
+│ Project Name                                                                                       │ ON CLOUD 33                    │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 02/11/2021                     │
+│ Proposed Date of Completion                                                                        │ 31/03/2027                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1st FLOOR            │
+│ Building Name                    │ JUBILEE HEIGHTS      │
+│ Street Name                      │ JUBILEE ENCLAVE      │
+│ Locality                         │ MADHAPUR             │
+│ Land mark                        │ ABOVE OLIVERS SCHOOL │
+│ State                            │ Telangana            │
+│ District                         │ Ranga Reddy          │
+│ Mandal                           │ Serilingampally      │
+│ Village/City/Town                │ Madhapur             │
+│ Pin Code                         │ 500081               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                               │ Value                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Sy.No/TS No.                                                        │ 488/P, 489/P            │
+│ Plot No./House No.                                                  │                         │
+│ Total Area(In sqmts)                                                │ 37050.93                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1373.89                 │
+│ Net Area(In sqmts)                                                  │ 35677.04                │
+│ Total Building Units (as per approved plan)                         │ 1                       │
+│ Proposed Building Units(as per agreement)                           │ 1                       │
+│ Boundaries East                                                     │ 200 FEET ROAD           │
+│ Boundaries West                                                     │ NEIGHBOURS LAND         │
+│ Boundaries North                                                    │ KENNEDY HIGH SCHOOL     │
+│ Boundaries South                                                    │ MAMATHA MEDICAL COLLEGE │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  4814.9 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │   Details │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        00 │        00 │
+│ Water Supply :                                          │ YES         │        00 │        00 │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        00 │        00 │
+│ Storm Water Drains :                                    │ YES         │        00 │        00 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        00 │        00 │
+│ Street Lighting :                                       │ YES         │        00 │        00 │
+│ Community Buildings :                                   │ YES         │        00 │        00 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        00 │        00 │
+│ Solid Waste Management And Disposal :                   │ YES         │        00 │        00 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        00 │        00 │
+│ Energy management :                                     │ YES         │        00 │        00 │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        00 │        00 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        00 │        00 │
+│ Aggregate area of recreational Open Space :             │ YES         │        00 │        00 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

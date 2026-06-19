@@ -1,0 +1,94 @@
+Application No : P02400010056
+Coordinates    : 17.4670556_78.3035278
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ GHMC                  │
+│ Plan Approval Number                                                                               │ 1185/GHMC/SLP/2025-BP │
+│ Project Name                                                                                       │ SAI TEJA ELIXIR       │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 23/06/2025            │
+│ Proposed Date of Completion                                                                        │ 23/06/2028            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                    │
+│ Is the project an MSB or a High-Rise?                                                              │ No                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-3-214/52/G2        │
+│ Building Name                    │ PARKVIEW APARTMENTS  │
+│ Street Name                      │ SRINIVASACOLONY WEST │
+│ Locality                         │ AMEERPET             │
+│ Land mark                        │ NEAR SARADHI STUDIOS │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │ AMEERPET             │
+│ Village/City/Town                │ SR NAGAR             │
+│ Pin Code                         │ 500038               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 302 TO 310,320 TO 322,324 TO 361,363 TO 365,384,385,387 TO 391 AND 399 │
+│ Plot No./House No.                                                  │ PLOT NO 67/F                                                           │
+│ Total Area(In sqmts)                                                │ 432.05                                                                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                      │
+│ Net Area(In sqmts)                                                  │ 432.05                                                                 │
+│ Total Building Units (as per approved plan)                         │ 1                                                                      │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                      │
+│ Boundaries East                                                     │ PLOT NO 67 E HIG                                                       │
+│ Boundaries West                                                     │ 9 MTS WIDE ROAD                                                        │
+│ Boundaries North                                                    │ PLOT NO 67 A HIG                                                       │
+│ Boundaries South                                                    │ 9 MTS WIDE ROAD                                                        │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  121.16 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA             │
+│ Water Supply :                                          │ YES         │         0 │ TO BE PROVIDED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA             │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA             │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA             │
+│ Street Lighting :                                       │ NO          │         0 │ NA             │
+│ Community Buildings :                                   │ NO          │         0 │ NA             │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA             │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA             │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE PROVIDED │
+│ Energy management :                                     │ NO          │         0 │ NA             │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA             │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE PROVIDED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA             │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200008204
+Coordinates    : 17.392233_78.573723
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ MEGHA PEARL-BLOCK B │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 22/02/2024          │
+│ Proposed Date of Completion                                                                        │ 22/02/2030          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────────╮
+│ Field                            │ Value                               │
+├──────────────────────────────────┼─────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H No 2-2-46/1/203, Plot No 140, 141 │
+│ Building Name                    │ Navya Lake View Apartments          │
+│ Street Name                      │ Arunodaya Colony                    │
+│ Locality                         │ Nagole                              │
+│ Land mark                        │ Road No 9                           │
+│ State                            │ Telangana                           │
+│ District                         │ Medchal-Malkajgiri                  │
+│ Mandal                           │ Uppal                               │
+│ Village/City/Town                │ Nagole                              │
+│ Pin Code                         │ 500068                              │
+╰──────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1-40,282-368,369(P),370-373,374(P),375-387,395-401,454,456-459,505(P),510-564 │
+│ Plot No./House No.                                                  │ 1422 WEST PART BLOCK B                                                        │
+│ Total Area(In sqmts)                                                │ 735.68                                                                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                             │
+│ Net Area(In sqmts)                                                  │ 735.68                                                                        │
+│ Total Building Units (as per approved plan)                         │ 1                                                                             │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                             │
+│ Boundaries East                                                     │ PLOT NO 1422 EAST PART                                                        │
+│ Boundaries West                                                     │ PLOT NO 1421                                                                  │
+│ Boundaries North                                                    │ 80 FEET ROAD                                                                  │
+│ Boundaries South                                                    │ PLOT NO 1429                                                                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  178.54 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ yet to be Start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ yet to be Start │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ yet to be Start │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ yet to be Start │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ yet to be Start │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

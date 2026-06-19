@@ -1,0 +1,95 @@
+Application No : P02400004786
+Coordinates    : 17.3983314_78.3649319
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 044616/SKP/R1/U6/HMDA/26032021 │
+│ Project Name                                                                                       │ INSPIRE ARENA                  │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 18/04/2022                     │
+│ Proposed Date of Completion                                                                        │ 31/05/2024                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                            │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ III, IIA                    │
+│ Building Name                    │ CHALLAS MY SPACE III , IIIA │
+│ Street Name                      │ ROAD NO 15                  │
+│ Locality                         │ ALKAPOOR TOWNSHIP           │
+│ Land mark                        │ OPP GALLEN HOSPITAL         │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │ Gandipet                    │
+│ Village/City/Town                │ Neknapur                    │
+│ Pin Code                         │ 500089                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 239                                │
+│ Plot No./House No.                                                  │ 15,16,16/A,17/WEST PART            │
+│ Total Area(In sqmts)                                                │ 1062.62                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 177.66                             │
+│ Net Area(In sqmts)                                                  │ 884.96                             │
+│ Total Building Units (as per approved plan)                         │ 1                                  │
+│ Proposed Building Units(as per agreement)                           │ 1                                  │
+│ Boundaries East                                                     │ PLOT NO 17 PART                    │
+│ Boundaries West                                                     │ 40 FEET ROAD PROPOSED 60 FEET ROAD │
+│ Boundaries North                                                    │ PLOT NO 13 AND 14                  │
+│ Boundaries South                                                    │ 20 FEET ROAD                       │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  269.53 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths        :                     │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ WORK IN PROCESS │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA              │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK IN PROCESS │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORK IN PROCESS │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WORK IN PROCESS │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ NOT YET STARTED │
+│ :                                                       │ YES         │           │                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

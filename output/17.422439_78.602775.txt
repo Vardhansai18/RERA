@@ -1,0 +1,96 @@
+Application No : P02200006236
+Coordinates    : 17.422439_78.602775
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ KRISHE PEARL        │
+│ Project Status                                                                                     │ On-Going Project    │
+│ Approved Date                                                                                      │ 15/11/2021          │
+│ Proposed Date of Completion                                                                        │ 15/11/2027          │
+│ Revised Proposed Date of Completion                                                                │ 15/11/2027          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 15/11/2027 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-626/2, 2ND FLOOR    │
+│ Building Name                    │ SRI KRISHNA HOUSE       │
+│ Street Name                      │ ROAD NO 10              │
+│ Locality                         │ BANAJARA HILLS          │
+│ Land mark                        │ OPP TO CITY CENTER MALL │
+│ State                            │ Telangana               │
+│ District                         │ Hyderabad               │
+│ Mandal                           │ KHAIRTABAD              │
+│ Village/City/Town                │                         │
+│ Pin Code                         │ 500034                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                               │ Value                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Sy.No/TS No.                                                        │ 72/A part, 72/AA and 72/P │
+│ Plot No./House No.                                                  │                           │
+│ Total Area(In sqmts)                                                │ 24786.89                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                         │
+│ Net Area(In sqmts)                                                  │ 24786.89                  │
+│ Total Building Units (as per approved plan)                         │ 3                         │
+│ Proposed Building Units(as per agreement)                           │ 3                         │
+│ Boundaries East                                                     │ Land in sy no 72          │
+│ Boundaries West                                                     │ Proposed 40 Feet Road     │
+│ Boundaries North                                                    │ Land in sy no 78          │
+│ Boundaries South                                                    │ Neighbours Land           │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 9306.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │         0 │ WORKNOTSTARTED │
+│ Water Supply :                                          │ YES         │         0 │ WORKNOTSTARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORKNOTSTARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORKNOTSTARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORKNOTSTARTED │
+│ Street Lighting :                                       │ YES         │         0 │ WORKNOTSTARTED │
+│ Community Buildings :                                   │ YES         │         0 │ WORKNOTSTARTED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ WORKNOTSTARTED │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ WORKNOTSTARTED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORKNOTSTARTED │
+│ Energy management :                                     │ YES         │         0 │ WORKNOTSTARTED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WORKNOTSTARTED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ WORKNOTSTARTED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ WORKNOTSTARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

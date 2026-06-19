@@ -1,0 +1,119 @@
+Application No : P01100003923
+Coordinates    : 17.671034300773833_77.67487682096254
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ DTCP                  │
+│ Plan Approval Number                                                                               │ TLP.No.12/2020/HRO/H1 │
+│ Project Name                                                                                       │ USHA KIRAN ENCLAVE    │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 24/01/2020            │
+│ Proposed Date of Completion                                                                        │ 23/01/2024            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Plotted Development   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                    │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 1-1-10 FIRST FLOOR │
+│ Building Name                    │ RAM LAXMI ARCADE        │
+│ Street Name                      │ HABSIGUDA X ROAD        │
+│ Locality                         │ HABSIGUDA               │
+│ Land mark                        │ SIGNAL                  │
+│ State                            │ Telangana               │
+│ District                         │ Medchal-Malkajgiri      │
+│ Mandal                           │ Uppal                   │
+│ Village/City/Town                │ Habsiguda               │
+│ Pin Code                         │ 500007                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                               │ Value            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Sy.No/TS No.                                                        │ 62/1/AA,62/1/A/1 │
+│ Plot No./House No.                                                  │                  │
+│ Total Area(In sqmts)                                                │ 17017            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                │
+│ Net Area(In sqmts)                                                  │ 17017.00         │
+│ Total Building Units (as per approved plan)                         │                  │
+│ Proposed Building Units(as per agreement)                           │                  │
+│ Boundaries East                                                     │ OTHERS LAND      │
+│ Boundaries West                                                     │ OTHERS LAND      │
+│ Boundaries North                                                    │ ROAD             │
+│ Boundaries South                                                    │ OTHERS LAND      │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1062 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        10 │ Work under progress │
+│ Water Supply :                                          │ YES         │        10 │ Work under progress │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        10 │ Work under progress │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        10 │ Work under progress │
+│ Street Lighting :                                       │ YES         │        10 │ Work under progress │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA                  │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                  │
+│ Aggregate area of recreational Open Space :             │ YES         │        10 │ Work under progress │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers             │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│                          4 │                      163 │                                         0 │ Yes                                                                           │ 31 and 34                │
+│                          1 │                      153 │                                         0 │ No                                                                            │                          │
+│                         16 │                      167 │                                         0 │ Yes                                                                           │ 28,29,30,32,33,35,and 36 │
+│                          4 │                      209 │                                         0 │ No                                                                            │                          │
+│                          1 │                      214 │                                         0 │ No                                                                            │                          │
+│                          1 │                      217 │                                         0 │ No                                                                            │                          │
+│                          3 │                      218 │                                         0 │ No                                                                            │                          │
+│                          1 │                      271 │                                         0 │ No                                                                            │                          │
+│                          1 │                      252 │                                         0 │ No                                                                            │                          │
+│                          1 │                      281 │                                         0 │ No                                                                            │                          │
+│                          1 │                      265 │                                         0 │ No                                                                            │                          │
+│                          1 │                      496 │                                         0 │ No                                                                            │                          │
+│                          1 │                      355 │                                         0 │ No                                                                            │                          │
+│                          1 │                      348 │                                         0 │ No                                                                            │                          │
+│                          1 │                      337 │                                         0 │ No                                                                            │                          │
+│                          1 │                      333 │                                         0 │ No                                                                            │                          │
+│                          2 │                      289 │                                         0 │ No                                                                            │                          │
+│                          1 │                      329 │                                         0 │ No                                                                            │                          │
+│                          1 │                      523 │                                         0 │ No                                                                            │                          │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴──────────────────────────╯

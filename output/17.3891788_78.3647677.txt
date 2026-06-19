@@ -1,0 +1,95 @@
+Application No : P02400000992
+Coordinates    : 17.3891788_78.3647677
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ HMDA               │
+│ Plan Approval Number                                                                               │                    │
+│ Project Name                                                                                       │ NAKSHATRA PRISTINE │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │                    │
+│ Proposed Date of Completion                                                                        │ 20/04/2019         │
+│ Revised Proposed Date of Completion                                                                │ 20/04/2019         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 12-5-35/A/9 T-9               │
+│ Building Name                    │ BALLAD ESTATE                 │
+│ Street Name                      │ TARNAKA                       │
+│ Locality                         │ TARNAKA                       │
+│ Land mark                        │ OPP TO DAVID MEMORIAL COLLEGE │
+│ State                            │ Telangana                     │
+│ District                         │ Hyderabad                     │
+│ Mandal                           │ Maredpally                    │
+│ Village/City/Town                │ TARNAKA                       │
+│ Pin Code                         │ 500017                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────╮
+│ Field                                                               │ Value                                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 110,111,111/E                          │
+│ Plot No./House No.                                                  │                                        │
+│ Total Area(In sqmts)                                                │ 2800.62                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                      │
+│ Net Area(In sqmts)                                                  │ 2800.62                                │
+│ Total Building Units (as per approved plan)                         │ 1                                      │
+│ Proposed Building Units(as per agreement)                           │ 1                                      │
+│ Boundaries East                                                     │ NEIGHBOURS PROPERTY                    │
+│ Boundaries West                                                     │ PROPERTY OF NAKSHATRA APARTMENTS       │
+│ Boundaries North                                                    │ NEIGHBOURS PROPERTY                    │
+│ Boundaries South                                                    │ PROPERTY OF NAKSHATRA PRIDE APARTMENTS │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  678.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                     │
+│ Water Supply :                                          │ YES         │       100 │ TUBEWELL               │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA                     │
+│ Storm Water Drains :                                    │ YES         │       100 │ RCC PIPES              │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                     │
+│ Street Lighting :                                       │ NO          │         0 │ NA                     │
+│ Community Buildings :                                   │ YES         │       100 │ MULTIPURPOSE HALL      │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                     │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                     │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ PITS                   │
+│ Energy management :                                     │ NO          │         0 │ NA                     │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                     │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ ELECTRICAL PANEL BOARD │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                     │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────╯
+
+[!] Section not found: Plot Details

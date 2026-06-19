@@ -1,0 +1,94 @@
+Application No : P02200005226
+Coordinates    : 17.3854839519783_78.5517355336893
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────╮
+│ Field                                                                                              │ Value                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                              │
+│ Plan Approval Number                                                                               │ 3475/GHMC/LBN/2022-BP             │
+│ Project Name                                                                                       │ SREE SUMERU by Sukhii and Pravara │
+│ Project Status                                                                                     │ New Project                       │
+│ Approved Date                                                                                      │ 01/10/2022                        │
+│ Proposed Date of Completion                                                                        │ 03/07/2028                        │
+│ Litigations related to the project ?                                                               │ No                                │
+│ Project Type                                                                                       │ Residential                       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                │
+│ Is the project an MSB or a High-Rise?                                                              │                                   │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────╮
+│ Field                            │ Value         │
+├──────────────────────────────────┼───────────────┤
+│ House No/Sy. No/Block No/Plot No │ 59            │
+│ Building Name                    │ Sagar Society │
+│ Street Name                      │ Road No 2     │
+│ Locality                         │ Banjarahills  │
+│ Land mark                        │ Road no 2     │
+│ State                            │ Telangana     │
+│ District                         │ Hyderabad     │
+│ Mandal                           │               │
+│ Village/City/Town                │               │
+│ Pin Code                         │ 500034        │
+╰──────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 403,404,405 and 428             │
+│ Plot No./House No.                                                  │ C1, C2                          │
+│ Total Area(In sqmts)                                                │ 5371.11                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                               │
+│ Net Area(In sqmts)                                                  │ 5371.11                         │
+│ Total Building Units (as per approved plan)                         │ 1                               │
+│ Proposed Building Units(as per agreement)                           │ 1                               │
+│ Boundaries East                                                     │ 80 Feet Road                    │
+│ Boundaries West                                                     │ 60 Feet Road                    │
+│ Boundaries North                                                    │ Plot No 66 and Temple HMDA Land │
+│ Boundaries South                                                    │ Plot No C3                      │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2767.62 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │        15 │ Work not Started │
+│ Water Supply :                                          │ YES         │        35 │ InProgress       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        40 │ InProgress       │
+│ Storm Water Drains :                                    │ YES         │        10 │ InProgress       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Work not Started │
+│ Street Lighting :                                       │ YES         │         0 │ Work not Started │
+│ Community Buildings :                                   │ YES         │         0 │ Work not Started │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        25 │ InProgress       │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Work not Started │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         5 │ Work not Started │
+│ Energy management :                                     │ YES         │         0 │ Work not Started │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        30 │ InProgress       │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        10 │ Work not Started │
+│ Aggregate area of recreational Open Space :             │ YES         │        10 │ Work not Started │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

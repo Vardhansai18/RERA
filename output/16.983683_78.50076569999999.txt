@@ -1,0 +1,109 @@
+Application No : P02400008807
+Coordinates    : 16.983683_78.50076569999999
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────╮
+│ Field                                                                                              │ Value                       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                        │
+│ Plan Approval Number                                                                               │                             │
+│ Project Name                                                                                       │ FORTUNE NRI TOWNSHIP-4 11LP │
+│ Project Status                                                                                     │ On-Going Project            │
+│ Approved Date                                                                                      │ 06/06/2018                  │
+│ Proposed Date of Completion                                                                        │ 15/07/2020                  │
+│ Revised Proposed Date of Completion                                                                │ 15/07/2020                  │
+│ Litigations related to the project ?                                                               │ No                          │
+│ Project Type                                                                                       │ Plotted Development         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                          │
+│ Is the project an MSB or a High-Rise?                                                              │                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H.NO.1299H ROAD NO.68    │
+│ Building Name                    │ FORTUNE HOUSE            │
+│ Street Name                      │ JUBILEE HILLS            │
+│ Locality                         │ HYDERABAD                │
+│ Land mark                        │ BACK SIDE LAND OF SUBWAY │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │                          │
+│ Village/City/Town                │                          │
+│ Pin Code                         │ 500033                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 790/49/A                           │
+│ Plot No./House No.                                                  │ 0                                  │
+│ Total Area(In sqmts)                                                │ 7284.33                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                  │
+│ Net Area(In sqmts)                                                  │ 7284.33                            │
+│ Total Building Units (as per approved plan)                         │                                    │
+│ Proposed Building Units(as per agreement)                           │                                    │
+│ Boundaries East                                                     │ NEIGHBOURS LAND                    │
+│ Boundaries West                                                     │ EXISTING PLOTS AND NEIGHBOURS LAND │
+│ Boundaries North                                                    │ EXISTING PLOTS                     │
+│ Boundaries South                                                    │ NEIGHBOURS LAND                    │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  611.07 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │        50 │ WORK IN PROGRESS │
+│ Water Supply :                                          │ YES         │         0 │ WORK IN PROGRESS │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORK IN PROGRESS │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORK IN PROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK IN PROGRESS │
+│ Street Lighting :                                       │ YES         │         0 │ WORK IN PROGRESS │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA               │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA               │
+│ Energy management :                                     │ NO          │         0 │ NA               │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA               │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA               │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers   │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          2 │                    334.4 │                                         0 │ No                                                                            │                │
+│                          1 │                    418.2 │                                         0 │ No                                                                            │                │
+│                          1 │                    331.5 │                                         0 │ No                                                                            │                │
+│                          1 │                    520.2 │                                         0 │ No                                                                            │                │
+│                          1 │                    433   │                                         0 │ No                                                                            │                │
+│                          1 │                    639.5 │                                         0 │ No                                                                            │                │
+│                          1 │                    598   │                                         0 │ No                                                                            │                │
+│                          1 │                    446   │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

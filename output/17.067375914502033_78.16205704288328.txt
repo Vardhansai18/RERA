@@ -1,0 +1,123 @@
+Application No : P02400003920
+Coordinates    : 17.067375914502033_78.16205704288328
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000337/LO/Plg/HMDA/2021 │
+│ Project Name                                                                                       │ NATURE CITY             │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 07/10/2021              │
+│ Proposed Date of Completion                                                                        │ 06/10/2025              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Plotted Development     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                      │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────╮
+│ Field                            │ Value                           │
+├──────────────────────────────────┼─────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ B102 DELTA SEACON               │
+│ Building Name                    │ DELTA SEACON                    │
+│ Street Name                      │ ROAD NO 11                      │
+│ Locality                         │ OPP CARE HOSPITAL MITHILA NAGAR │
+│ Land mark                        │ BANJARA HILLS                   │
+│ State                            │ Telangana                       │
+│ District                         │ Hyderabad                       │
+│ Mandal                           │                                 │
+│ Village/City/Town                │                                 │
+│ Pin Code                         │ 500034                          │
+╰──────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────╮
+│ Field                                                               │ Value                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────┤
+│ Sy.No/TS No.                                                        │ 210/P , 216/P OF ELKATTA │
+│ Plot No./House No.                                                  │                          │
+│ Total Area(In sqmts)                                                │ 22859.96                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 196.91                   │
+│ Net Area(In sqmts)                                                  │ 22663.05                 │
+│ Total Building Units (as per approved plan)                         │                          │
+│ Proposed Building Units(as per agreement)                           │                          │
+│ Boundaries East                                                     │ OTHERS LAND              │
+│ Boundaries West                                                     │ OTHERS LAND              │
+│ Boundaries North                                                    │ ROAD                     │
+│ Boundaries South                                                    │ OTHERS LAND              │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1860.42 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        10 │ WORK UNDER PROGRESS │
+│ Water Supply :                                          │ YES         │         0 │ TO BE STARTED       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED       │
+│ Storm Water Drains :                                    │ YES         │         0 │ TO BE STARTED       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE STARTED       │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA                  │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA                  │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE STARTED       │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers                     │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│                         23 │                      200 │                                         0 │ Yes                                                                           │ 53 ,54,55, AND 57,58,58,59,60,61 │
+│                          1 │                      355 │                                         0 │ Yes                                                                           │ 62                               │
+│                          2 │                      270 │                                         0 │ Yes                                                                           │ 56                               │
+│                          1 │                      195 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      198 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      205 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      210 │                                         0 │ No                                                                            │                                  │
+│                         18 │                      266 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      371 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      302 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      300 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      255 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      284 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      268 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      481 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      120 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      248 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      231 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      215 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      200 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      200 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      185 │                                         0 │ No                                                                            │                                  │
+│                          1 │                      170 │                                         0 │ No                                                                            │                                  │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯

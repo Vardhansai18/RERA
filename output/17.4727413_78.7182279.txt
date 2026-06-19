@@ -1,0 +1,145 @@
+Application No : P02500005350
+Coordinates    : 17.4727413_78.7182279
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000088/L0/Plg/HMDA/2022 │
+│ Project Name                                                                                       │ INDIVIDUAL              │
+│ Project Status                                                                                     │ On-Going Project        │
+│ Approved Date                                                                                      │ 22/05/2022              │
+│ Proposed Date of Completion                                                                        │ 20/05/2025              │
+│ Revised Proposed Date of Completion                                                                │ 20/05/2025              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Plotted Development     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                      │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────╮
+│ Field                            │ Value          │
+├──────────────────────────────────┼────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-3-64/10/A/66 │
+│ Building Name                    │ MADU           │
+│ Street Name                      │ SRINIVAS NAGAR │
+│ Locality                         │ BAGH AMBEERPET │
+│ Land mark                        │ JAISWAL GARDEN │
+│ State                            │ Telangana      │
+│ District                         │ Hyderabad      │
+│ Mandal                           │ Amberpet       │
+│ Village/City/Town                │ PATEL NAGAR    │
+│ Pin Code                         │ 500013         │
+╰──────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │                       │
+│ Plot No./House No.                                                  │                       │
+│ Total Area(In sqmts)                                                │ 11735.3               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 11735.3               │
+│ Net Area(In sqmts)                                                  │ 0.00                  │
+│ Total Building Units (as per approved plan)                         │                       │
+│ Proposed Building Units(as per agreement)                           │                       │
+│ Boundaries East                                                     │ AUSHAPUR VILLAGE      │
+│ Boundaries West                                                     │ AGRICULTURE LAND      │
+│ Boundaries North                                                    │ AGRICULTURE LAND      │
+│ Boundaries South                                                    │ LAND OF MADU BEEMAIAH │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1017.41 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths        :                     │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                   147.86 │                                         0 │ No                                                                            │                │
+│                          1 │                   142.72 │                                         0 │ No                                                                            │                │
+│                          1 │                   161    │                                         0 │ No                                                                            │                │
+│                          1 │                   178    │                                         0 │ No                                                                            │                │
+│                          1 │                   194.4  │                                         0 │ No                                                                            │                │
+│                          1 │                   187.4  │                                         0 │ No                                                                            │                │
+│                          1 │                   141.27 │                                         0 │ No                                                                            │                │
+│                          1 │                   141.27 │                                         0 │ No                                                                            │                │
+│                          1 │                   141.27 │                                         0 │ No                                                                            │                │
+│                          1 │                   141.27 │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   140    │                                         0 │ No                                                                            │                │
+│                          1 │                   156.24 │                                         0 │ Yes                                                                           │             25 │
+│                          1 │                   140    │                                         0 │ Yes                                                                           │             26 │
+│                          1 │                   140    │                                         0 │ Yes                                                                           │             27 │
+│                          1 │                   140    │                                         0 │ Yes                                                                           │             41 │
+│                          1 │                   140    │                                         0 │ Yes                                                                           │             42 │
+│                          1 │                   140    │                                         0 │ Yes                                                                           │             43 │
+│                          1 │                   161.07 │                                         0 │ Yes                                                                           │             44 │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

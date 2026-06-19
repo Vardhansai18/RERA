@@ -1,0 +1,95 @@
+Application No : P02400005051
+Coordinates    : 17.149587_78.438198
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000105/LO/Plg/HMDA/2022 │
+│ Project Name                                                                                       │ SIRI ELITE              │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 13/06/2022              │
+│ Proposed Date of Completion                                                                        │ 19/06/2026              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────╮
+│ Field                            │ Value                          │
+├──────────────────────────────────┼────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4TH FLOOR,                     │
+│ Building Name                    │ MR PRIME                       │
+│ Street Name                      │ BP RAJU MARG                   │
+│ Locality                         │ BEHIND RATNA DEEP SUPER MARKET │
+│ Land mark                        │ WHITEFIELDS, KONDAPUR          │
+│ State                            │ Telangana                      │
+│ District                         │ Hyderabad                      │
+│ Mandal                           │                                │
+│ Village/City/Town                │                                │
+│ Pin Code                         │ 500081                         │
+╰──────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 65/B/A3,65/B/B2,66/A2,65/B/A2,66/A3,66/B2,65/B/B3/1,66/B3/1,65/B/A1,66/A1,65/B/B1,66/B1 │
+│ Plot No./House No.                                                  │                                                                                         │
+│ Total Area(In sqmts)                                                │ 26952.35                                                                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 670.32                                                                                  │
+│ Net Area(In sqmts)                                                  │ 26282.03                                                                                │
+│ Total Building Units (as per approved plan)                         │ 93                                                                                      │
+│ Proposed Building Units(as per agreement)                           │ 93                                                                                      │
+│ Boundaries East                                                     │ 40 FEET WIDE ROAD                                                                       │
+│ Boundaries West                                                     │ PROPOSED 60 FEET WIDE ROAD                                                              │
+│ Boundaries North                                                    │ PART OF SY NO S 65 AND 66                                                               │
+│ Boundaries South                                                    │ LAND BELONGS TO JANGAMMA                                                                │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1161 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths        :                     │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+│ Compound Wall :                                         │ YES         │        50 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

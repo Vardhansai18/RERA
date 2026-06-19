@@ -1,0 +1,94 @@
+Application No : P02400003071
+Coordinates    : 17.40886_78.34859
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │ 042365/SKP/R1/U6/HM │
+│ Project Name                                                                                       │ ASBL SPECTRA        │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 05/05/2021          │
+│ Proposed Date of Completion                                                                        │ 04/05/2027          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ UNIT-2, GROUND FLOOR, BLOCK-A │
+│ Building Name                    │ SS TECH PARK                  │
+│ Street Name                      │ PSR PRIME TOWER               │
+│ Locality                         │ GACHIBOWLI                    │
+│ Land mark                        │ ADJACENT TO DLF CYBERCITY     │
+│ State                            │ Telangana                     │
+│ District                         │ Ranga Reddy                   │
+│ Mandal                           │                               │
+│ Village/City/Town                │                               │
+│ Pin Code                         │ 500032                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ Sy. No. 315                                                         │
+│ Plot No./House No.                                                  │ Poppalaguda Village, Gandipet Mandal, Ranga Reddy District - 500089 │
+│ Total Area(In sqmts)                                                │ 32071.337                                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                   │
+│ Net Area(In sqmts)                                                  │ 32071.34                                                            │
+│ Total Building Units (as per approved plan)                         │ 4                                                                   │
+│ Proposed Building Units(as per agreement)                           │ 4                                                                   │
+│ Boundaries East                                                     │ Neighbors Land                                                      │
+│ Boundaries West                                                     │ Sy No 314 Neighbors Land                                            │
+│ Boundaries North                                                    │ 100 Feet Road                                                       │
+│ Boundaries South                                                    │ Sy No 314 Neighbors Land                                            │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 36600.7 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ Yet to Start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to Start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to Start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to Start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to Start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to Start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to Start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to Start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to Start │
+│ Energy management :                                     │ YES         │         0 │ Yet to Start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to Start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to Start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to Start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

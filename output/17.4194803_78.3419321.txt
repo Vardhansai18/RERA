@@ -1,0 +1,94 @@
+Application No : P02400003653
+Coordinates    : 17.4194803_78.3419321
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                                                              │ Value         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Authority Name                                                                                     │ DTCP          │
+│ Plan Approval Number                                                                               │ IIC/0275/2021 │
+│ Project Name                                                                                       │ Hyderabad One │
+│ Project Status                                                                                     │ New Project   │
+│ Approved Date                                                                                      │ 05/10/2021    │
+│ Proposed Date of Completion                                                                        │ 05/10/2027    │
+│ Litigations related to the project ?                                                               │ No            │
+│ Project Type                                                                                       │ Commercial    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No            │
+│ Is the project an MSB or a High-Rise?                                                              │               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Hno 8-2-616/1               │
+│ Building Name                    │ Saha Building               │
+│ Street Name                      │ Road No 11                  │
+│ Locality                         │ Banjara Hills               │
+│ Land mark                        │ Near By Hotel Minerva Grand │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │                             │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500034                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 118P, 120P, 121P, 122P, 138P │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 3399                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00                           │
+│ Net Area(In sqmts)                                                  │ 3399.00                      │
+│ Total Building Units (as per approved plan)                         │ 1                            │
+│ Proposed Building Units(as per agreement)                           │ 1                            │
+│ Boundaries East                                                     │ Neighbours Property          │
+│ Boundaries West                                                     │ Neighbours Property          │
+│ Boundaries North                                                    │ Neighbours property          │
+│ Boundaries South                                                    │ 100 feet wide raod           │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 7023.47 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA              │
+│ Water Supply :                                          │ YES         │         0 │ As per approval │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ As per approval │
+│ Storm Water Drains :                                    │ YES         │         0 │ As per approval │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA              │
+│ Street Lighting :                                       │ NO          │         0 │ NA              │
+│ Community Buildings :                                   │ NO          │         0 │ NA              │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ As per approval │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ As per approval │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ As per approval │
+│ Energy management :                                     │ NO          │         0 │ NA              │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ As per approval │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ As per approval │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ As per approval │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02200008690
+Coordinates    : 17.502937038324287_78.39082877182081
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                   │
+│ Plan Approval Number                                                                               │                        │
+│ Project Name                                                                                       │ SPEED SIGNATURE TOWERS │
+│ Project Status                                                                                     │ New Project            │
+│ Approved Date                                                                                      │ 24/01/2024             │
+│ Proposed Date of Completion                                                                        │ 24/01/2029             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                    │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────╮
+│ Field                            │ Value                             │
+├──────────────────────────────────┼───────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 43, SAGAR CO-OP SOCIETY   │
+│ Building Name                    │ SPEED CORPORATE OFFICE            │
+│ Street Name                      │ ROAD NO 2                         │
+│ Locality                         │ BANJARA HILLS                     │
+│ Land mark                        │ NEAR MUGDHA SHOWROOM BANJARAHILLS │
+│ State                            │ Telangana                         │
+│ District                         │ Hyderabad                         │
+│ Mandal                           │ Shaikpet                          │
+│ Village/City/Town                │ SRINAGAR COLONY                   │
+│ Pin Code                         │ 500034                            │
+╰──────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │                                    │
+│ Plot No./House No.                                                  │                                    │
+│ Total Area(In sqmts)                                                │ 6442.43                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 195.43                             │
+│ Net Area(In sqmts)                                                  │ 6247.00                            │
+│ Total Building Units (as per approved plan)                         │ 2                                  │
+│ Proposed Building Units(as per agreement)                           │ 2                                  │
+│ Boundaries East                                                     │ SKY DECK APARTMENTS                │
+│ Boundaries West                                                     │ VILLAGE ROAD OF KUKATPALLY VILLAGE │
+│ Boundaries North                                                    │ SURVEY NUMBER 119                  │
+│ Boundaries South                                                    │ 60 FEET ROAD                       │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4591.41 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths           :                  │ YES         │        10 │               │
+│ Water Supply :                                          │ YES         │        40 │               │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │               │
+│ Storm Water Drains :                                    │ YES         │        50 │               │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │               │
+│ Street Lighting :                                       │ YES         │         0 │ NOTAPPLICABLE │
+│ Community Buildings :                                   │ YES         │        25 │               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        35 │               │
+│ Solid Waste Management And Disposal :                   │ YES         │        35 │               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        35 │               │
+│ Energy management :                                     │ YES         │        10 │               │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ NIL           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        35 │               │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+│ OTHERS :                                                │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

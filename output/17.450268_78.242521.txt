@@ -1,0 +1,96 @@
+Application No : P01100002796
+Coordinates    : 17.450268_78.242521
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 030141/SKP/R1/U6/HMD │
+│ Project Name                                                                                       │ SIGNATURE ALTIUS     │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 16/03/2021           │
+│ Proposed Date of Completion                                                                        │ 15/02/2027           │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 15/09/2025 00:00:00  │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────╮
+│ Field                            │ Value             │
+├──────────────────────────────────┼───────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Survey no.58/AA1  │
+│ Building Name                    │ signature altius  │
+│ Street Name                      │ Kollur            │
+│ Locality                         │ Kollur            │
+│ Land mark                        │ near Elite Villas │
+│ State                            │ Telangana         │
+│ District                         │ Sangareddy        │
+│ Mandal                           │ RC PURAM          │
+│ Village/City/Town                │ KOLLUR            │
+│ Pin Code                         │ 502300            │
+╰──────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │                                                                                                      │
+│ Plot No./House No.                                                  │ SY NO-58/AA1 TO AA5,58E1 TO 58/E3,58/EE1 - EE3,58/U1 TO U3,58/UU,58/UU1 TO UU3, 303/AA, 303/E,340/AA │
+│ Total Area(In sqmts)                                                │ 22055.93                                                                                             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 2307.42                                                                                              │
+│ Net Area(In sqmts)                                                  │ 21363.68                                                                                             │
+│ Total Building Units (as per approved plan)                         │ 3                                                                                                    │
+│ Proposed Building Units(as per agreement)                           │ 3                                                                                                    │
+│ Boundaries East                                                     │ LAND BELONGS TO SIGNATURE AVENUES LLP AND ROAD                                                       │
+│ Boundaries West                                                     │ LAND IN SY NO-340                                                                                    │
+│ Boundaries North                                                    │ LAND IN SY NO-58P 59 AND 340                                                                         │
+│ Boundaries South                                                    │ LAND IN SY NO-58 AND 303                                                                             │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 8161.02 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │         0 │ yet to start │
+│ Water Supply :                                          │ YES         │        30 │ STARTED      │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        45 │ STARTED      │
+│ Storm Water Drains :                                    │ YES         │         0 │ yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ yet to start │
+│ Street Lighting :                                       │ YES         │         0 │ yet to start │
+│ Community Buildings :                                   │ YES         │        15 │ started      │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ yet to start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ yet to start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        30 │ yet to start │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ yet to start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ yet to start │
+│ :                                                       │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

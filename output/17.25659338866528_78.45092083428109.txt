@@ -1,0 +1,95 @@
+Application No : P02400005766
+Coordinates    : 17.25659338866528_78.45092083428109
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ HMDA                  │
+│ Plan Approval Number                                                                               │                       │
+│ Project Name                                                                                       │ Luxury Park-2 Revised │
+│ Project Status                                                                                     │ On-Going Project      │
+│ Approved Date                                                                                      │ 28/10/2022            │
+│ Proposed Date of Completion                                                                        │ 27/10/2028            │
+│ Revised Proposed Date of Completion                                                                │ 27/10/2028            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                    │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────╮
+│ Field                            │ Value         │
+├──────────────────────────────────┼───────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1335          │
+│ Building Name                    │ Phoenix House │
+│ Street Name                      │ Road no. 45   │
+│ Locality                         │ Jubilee Hills │
+│ Land mark                        │ Road no.45    │
+│ State                            │ Telangana     │
+│ District                         │ Hyderabad     │
+│ Mandal                           │ Shaikpet      │
+│ Village/City/Town                │               │
+│ Pin Code                         │ 500033        │
+╰──────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                               │ Value            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Sy.No/TS No.                                                        │ 28,35,36,37 & 38 │
+│ Plot No./House No.                                                  │                  │
+│ Total Area(In sqmts)                                                │ 36235.87         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 764.09           │
+│ Net Area(In sqmts)                                                  │ 35471.78         │
+│ Total Building Units (as per approved plan)                         │ 111              │
+│ Proposed Building Units(as per agreement)                           │ 111              │
+│ Boundaries East                                                     │ 36p              │
+│ Boundaries West                                                     │ 30M Road         │
+│ Boundaries North                                                    │ 39p              │
+│ Boundaries South                                                    │ 34               │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1533.43 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │       100 │ DONE             │
+│ Water Supply :                                          │ YES         │         5 │ WORK IN PROGRESS │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORK NOT DONE    │
+│ Storm Water Drains :                                    │ YES         │        25 │ WORK IN PROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK NOT DONE    │
+│ Street Lighting :                                       │ YES         │         0 │ WORK NOT DONE    │
+│ Community Buildings :                                   │ YES         │        30 │ WORK IN PROGRESS │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         5 │ WORK IN PROGRESS │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ WORK NOT DONE    │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WORK NOT DONE    │
+│ Energy management :                                     │ YES         │         0 │ WORK NOT DONE    │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ WORK NOT DONE    │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         5 │ WORK IN PROGRESS │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ WORK NOT DONE    │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200005594
+Coordinates    : 17.42622794662254_78.64759917471612
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                                                              │ Value                      │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                       │
+│ Plan Approval Number                                                                               │                            │
+│ Project Name                                                                                       │ HARIHARAS SRI SAI KAKATIYA │
+│ Project Status                                                                                     │ New Project                │
+│ Approved Date                                                                                      │ 01/11/2022                 │
+│ Proposed Date of Completion                                                                        │ 01/11/2028                 │
+│ Litigations related to the project ?                                                               │ No                         │
+│ Project Type                                                                                       │ Residential                │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                        │
+│ Is the project an MSB or a High-Rise?                                                              │                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 1-7-9/3 4TH FLOOR │
+│ Building Name                    │ HARIHARA ESTATE        │
+│ Street Name                      │ STREET NO 8            │
+│ Locality                         │ HABSIGUDA              │
+│ Land mark                        │ OPP ISI BUS STOP       │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Uppal                  │
+│ Village/City/Town                │ Habsiguda              │
+│ Pin Code                         │ 500007                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 800/2,3,4 801/AA,E,EE 802/A,AA,E 803/AA1,AA2,AA3   │
+│ Plot No./House No.                                                  │                                                    │
+│ Total Area(In sqmts)                                                │ 12543.34                                           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 811.32                                             │
+│ Net Area(In sqmts)                                                  │ 11732.02                                           │
+│ Total Building Units (as per approved plan)                         │ 2                                                  │
+│ Proposed Building Units(as per agreement)                           │ 2                                                  │
+│ Boundaries East                                                     │ PART OF SY NO 795 AND PART OF SY NO 800            │
+│ Boundaries West                                                     │ PART OF SY NO 801 802 AND 803                      │
+│ Boundaries North                                                    │ 100 FEET IWDE ROAD AND OWNERS LAND IN S NO795 PART │
+│ Boundaries South                                                    │ PART OF SY NO 801 AND PART OF SY NO 811            │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 5007.79 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │ YETTOBESTART │
+│ Water Supply :                                          │ YES         │         0 │ YETTOBESTART │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YETTOBESTART │
+│ Storm Water Drains :                                    │ YES         │         0 │ YETTOBESTART │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YETTOBESTART │
+│ Street Lighting :                                       │ YES         │         0 │ YETTOBESTART │
+│ Community Buildings :                                   │ YES         │         0 │ YETTOBESTART │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YETTOBESTART │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YETTOBESTART │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YETTOBESTART │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YETTOBESTART │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YETTOBESTART │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YETTOBESTART │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

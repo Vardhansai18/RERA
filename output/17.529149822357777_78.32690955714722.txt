@@ -1,0 +1,95 @@
+Application No : P01100004280
+Coordinates    : 17.529149822357777_78.32690955714722
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 046966/SKP/R1/U6/HMD │
+│ Project Name                                                                                       │ ABODE M J LAKEVIEW   │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 10/01/2022           │
+│ Proposed Date of Completion                                                                        │ 31/12/2027           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────╮
+│ Field                            │ Value                 │
+├──────────────────────────────────┼───────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 102                   │
+│ Building Name                    │ SREE SAIRAM APARTMENT │
+│ Street Name                      │ TELLAPUR ROAD         │
+│ Locality                         │ NALLAGANDLA VILLAGE   │
+│ Land mark                        │ NEAR JAYANI HOSPITAL  │
+│ State                            │ Telangana             │
+│ District                         │ Ranga Reddy           │
+│ Mandal                           │ Serilingampally       │
+│ Village/City/Town                │ Nallagandla           │
+│ Pin Code                         │ 500019                │
+╰──────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                                                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 112A2, 112/A2/1/1, 112/A3/1/1, 112/A4/1/1, 112/A5/1/1/1, 112A3, 112/A4,112/A5, 123A2, 123/A3, 123/A4, 123/A5, 124/A2, 124/A3, 124/A4, 124/A5 │
+│ Plot No./House No.                                                  │                                                                                                                                              │
+│ Total Area(In sqmts)                                                │ 14861.37                                                                                                                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                                                                            │
+│ Net Area(In sqmts)                                                  │ 14861.37                                                                                                                                     │
+│ Total Building Units (as per approved plan)                         │ 6                                                                                                                                            │
+│ Proposed Building Units(as per agreement)                           │ 6                                                                                                                                            │
+│ Boundaries East                                                     │ neighbors Lands                                                                                                                              │
+│ Boundaries West                                                     │ survey no 112 part                                                                                                                           │
+│ Boundaries North                                                    │ survey no112 part                                                                                                                            │
+│ Boundaries South                                                    │ survey no 112 part                                                                                                                           │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4225.56 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ Not started  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Not started  │
+│ Storm Water Drains :                                    │ YES         │         0 │ Not started  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Not started  │
+│ Street Lighting :                                       │ YES         │         0 │ Not started  │
+│ Community Buildings :                                   │ YES         │         0 │ Not started  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Not started  │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Not started  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Not started  │
+│ Energy management :                                     │ YES         │         0 │ Not started  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Not started  │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ recreational │
+│ :                                                       │ YES         │           │              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

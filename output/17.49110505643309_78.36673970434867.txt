@@ -1,0 +1,95 @@
+Application No : P02400000778
+Coordinates    : 17.49110505643309_78.36673970434867
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ GHMC                 │
+│ Plan Approval Number                                                                               │ 2/c12/05004/2018     │
+│ Project Name                                                                                       │ Viswas Saket enclave │
+│ Project Status                                                                                     │ On-Going Project     │
+│ Approved Date                                                                                      │ 20/03/2018           │
+│ Proposed Date of Completion                                                                        │ 01/09/2022           │
+│ Revised Proposed Date of Completion                                                                │ 01/09/2022           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat no 102            │
+│ Building Name                    │ Sai balaji towers      │
+│ Street Name                      │ Matrusri nagar society │
+│ Locality                         │ Matrusrinagar          │
+│ Land mark                        │ Canara bank            │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │ Serilingampally        │
+│ Village/City/Town                │ Miyapur                │
+│ Pin Code                         │ 500080                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 54                   │
+│ Plot No./House No.                                                  │ 869,870              │
+│ Total Area(In sqmts)                                                │ 643.84               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                    │
+│ Net Area(In sqmts)                                                  │ 643.84               │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ plot no 868          │
+│ Boundaries West                                                     │ plot no 871          │
+│ Boundaries North                                                    │ plot nos 877-878-879 │
+│ Boundaries South                                                    │ 40 feet wide road    │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  189.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                            │
+│ Water Supply :                                          │ YES         │        20 │ Sump                          │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        10 │ Bore and Bore Motor Installed │
+│ Storm Water Drains :                                    │ NO          │         0 │ Line from Sump                │
+│ Green Strip/TOT LOT/Park :                              │ NO          │         0 │ NA                            │
+│ Street Lighting :                                       │ NO          │         0 │ NA                            │
+│ Community Buildings :                                   │ NO          │         0 │ NA                            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NA                            │
+│ Energy management :                                     │ NO          │         0 │ Rain water Harvesting         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NA                            │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ Panel Board                   │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────╯
+
+[!] Section not found: Plot Details

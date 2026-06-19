@@ -1,0 +1,95 @@
+Application No : P02200010338
+Coordinates    : 17.39005910031663_78.56420393202508
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                   │
+│ Plan Approval Number                                                                               │ 5799/GHMC/LBN/2024-BP                  │
+│ Project Name                                                                                       │ SAAGHAR CHITTABOINA VEERAPPA VEVANTIES │
+│ Project Status                                                                                     │ New Project                            │
+│ Approved Date                                                                                      │ 16/03/2024                             │
+│ Proposed Date of Completion                                                                        │ 16/03/2027                             │
+│ Litigations related to the project ?                                                               │ No                                     │
+│ Project Type                                                                                       │ Residential                            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                    │
+│ Is the project an MSB or a High-Rise?                                                              │ No                                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1                   │
+│ Building Name                    │ FERNHILL APPARTMENT │
+│ Street Name                      │ SOMAJIGUDA          │
+│ Locality                         │ SOMAJIGUDA          │
+│ Land mark                        │ NEAR HDFC BANK      │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │ KHAIRTABAD          │
+│ Village/City/Town                │                     │
+│ Pin Code                         │ 500082              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1 TO 40, 282 TO 368, 369(p), 370 TO 373, 374(p), 375 TO 387, 395 TO 401, 454, 456 TO 459, 505(p), 510 TO 564 │
+│ Plot No./House No.                                                  │ 763                                                                                                          │
+│ Total Area(In sqmts)                                                │ 1671.99                                                                                                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                                                            │
+│ Net Area(In sqmts)                                                  │ 1671.99                                                                                                      │
+│ Total Building Units (as per approved plan)                         │ 1                                                                                                            │
+│ Proposed Building Units(as per agreement)                           │ 1                                                                                                            │
+│ Boundaries East                                                     │ PLOT NO 762                                                                                                  │
+│ Boundaries West                                                     │ ROAD                                                                                                         │
+│ Boundaries North                                                    │ PLOT NO 746                                                                                                  │
+│ Boundaries South                                                    │ ROAD                                                                                                         │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  379.03 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ NO          │         0 │ NA        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ NO          │         0 │ NA        │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         6 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         1 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA        │
+│ Aggregate area of recreational Open Space :             │ YES         │           │           │
+│ :                                                       │ YES         │           │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

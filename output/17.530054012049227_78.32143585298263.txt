@@ -1,0 +1,96 @@
+Application No : P01100001611
+Coordinates    : 17.530054012049227_78.32143585298263
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ JEWEL               │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 14/09/2019          │
+│ Proposed Date of Completion                                                                        │ 30/04/2022          │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/05/2021 00:00:00 │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Flat No 8            │
+│ Building Name                    │ Jabbar Estate        │
+│ Street Name                      │ Begumpet             │
+│ Locality                         │ Begumpet             │
+│ Land mark                        │ Beside Shoppers Stop │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │ Secunderabad         │
+│ Village/City/Town                │ BEGUMPET -I          │
+│ Pin Code                         │ 500016               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────╮
+│ Field                                                               │ Value                              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 31,32,33/1,34(p),35(p),36 & 102(p) │
+│ Plot No./House No.                                                  │ 285.286,57,24                      │
+│ Total Area(In sqmts)                                                │ 2353.23                            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                  │
+│ Net Area(In sqmts)                                                  │ 2353.23                            │
+│ Total Building Units (as per approved plan)                         │ 1                                  │
+│ Proposed Building Units(as per agreement)                           │ 1                                  │
+│ Boundaries East                                                     │ HMDA APRROVED LAYOUT               │
+│ Boundaries West                                                     │ HMDA APPROVED LAYOUT               │
+│ Boundaries North                                                    │ 40 FEET WIDE ROAD                  │
+│ Boundaries South                                                    │ 30 FEET WIDE ROAD                  │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  706.37 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │       100 │              │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │              │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │              │
+│ Street Lighting :                                       │ YES         │       100 │              │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │              │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │              │
+│ Energy management :                                     │ NO          │         0 │ NA           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │              │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │              │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+│ SOLAR FENCING :                                         │ YES         │       100 │ SOLARFENCING │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

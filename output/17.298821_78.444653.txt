@@ -1,0 +1,94 @@
+Application No : P02400004624
+Coordinates    : 17.298821_78.444653
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                         │
+│ Plan Approval Number                                                                               │ 1/C11/00326/2022                             │
+│ Project Name                                                                                       │ LAKEVIEW                                     │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 27/04/2022                                   │
+│ Proposed Date of Completion                                                                        │ 31/12/2031                                   │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                           │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────╮
+│ Field                            │ Value                                 │
+├──────────────────────────────────┼───────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-120/76/1/B/16, 17 & 18, 4TH FLOOR │
+│ Building Name                    │ ASHOKA HITECH CHAMBERS                │
+│ Street Name                      │ ROAD NO 2                             │
+│ Locality                         │ BANJARA HILLS                         │
+│ Land mark                        │ NEAR TDP OFFICE                       │
+│ State                            │ Telangana                             │
+│ District                         │ Hyderabad                             │
+│ Mandal                           │                                       │
+│ Village/City/Town                │                                       │
+│ Pin Code                         │ 500034                                │
+╰──────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────╮
+│ Field                                                               │ Value                      │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 33P                        │
+│ Plot No./House No.                                                  │                            │
+│ Total Area(In sqmts)                                                │ 13151.82                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 129.67                     │
+│ Net Area(In sqmts)                                                  │ 13022.15                   │
+│ Total Building Units (as per approved plan)                         │ 3                          │
+│ Proposed Building Units(as per agreement)                           │ 3                          │
+│ Boundaries East                                                     │ LAND BELONGING TO PROMOTER │
+│ Boundaries West                                                     │ 9 Mtrs WIDE ROAD           │
+│ Boundaries North                                                    │ 12 Mtrs WIDE ROAD          │
+│ Boundaries South                                                    │ 24 Mtrs MASTER PLAN ROAD   │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    6475 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Fire Protection And Fire Safety Requirements    :       │ YES         │        25 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        10 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+│ Internal Roads & Footpaths :                            │ YES         │        35 │           │
+│ Water Supply :                                          │ YES         │        50 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        10 │           │
+│ Storm Water Drains :                                    │ YES         │        10 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        30 │           │
+│ Street Lighting :                                       │ YES         │        30 │           │
+│ Community Buildings :                                   │ YES         │        60 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        15 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

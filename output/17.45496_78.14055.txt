@@ -1,0 +1,94 @@
+Application No : P02400010016
+Coordinates    : 17.45496_78.14055
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 000932/BP/HMDA/0245/SKP/2025 │
+│ Project Name                                                                                       │ KIARA                        │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 16/04/2025                   │
+│ Proposed Date of Completion                                                                        │ 16/04/2028                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                          │
+│ Is the project an MSB or a High-Rise?                                                              │ No                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────────╮
+│ Field                            │ Value                                  │
+├──────────────────────────────────┼────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2ND FLOOR                              │
+│ Building Name                    │ ABOVE BALAJI PLYWOOD AND HARDWARE SHOP │
+│ Street Name                      │ MANIKANTA COLONY                       │
+│ Locality                         │ MANIKANTA COLONY, SHANKARPALLY         │
+│ Land mark                        │ NEAR AXIS BANK                         │
+│ State                            │ Telangana                              │
+│ District                         │ Ranga Reddy                            │
+│ Mandal                           │ Shankarpalle                           │
+│ Village/City/Town                │ Shankarpally                           │
+│ Pin Code                         │ 501203                                 │
+╰──────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 236/AA3/2/1, 236/AA3/2/2                        │
+│ Plot No./House No.                                                  │                                                 │
+│ Total Area(In sqmts)                                                │ 2023.05                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 15.03                                           │
+│ Net Area(In sqmts)                                                  │ 2008.02                                         │
+│ Total Building Units (as per approved plan)                         │ 1                                               │
+│ Proposed Building Units(as per agreement)                           │ 1                                               │
+│ Boundaries East                                                     │ 33 FEET WIDE ROAD and SM Function Hall          │
+│ Boundaries West                                                     │ ROAD HOUSE OF NEIGHBOURS and Plot of Neighbours │
+│ Boundaries North                                                    │ PLOTS OF NEIGHBOURS and House of Neighbours     │
+│ Boundaries South                                                    │ CITIZEN FUNCTION HALL                           │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  493.27 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA          │
+│ Water Supply :                                          │ YES         │         0 │ tobestart   │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ to be start │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ tobestart   │
+│ Street Lighting :                                       │ NO          │         0 │ NA          │
+│ Community Buildings :                                   │ NO          │         0 │ NA          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA          │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ tobestart   │
+│ Energy management :                                     │ NO          │         0 │ NA          │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA          │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ NO          │         0 │ NA          │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,96 @@
+Application No : P02400003797
+Coordinates    : 17.3757985_78.5346604
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ GHMC                 │
+│ Plan Approval Number                                                                               │ 0423/GHMC/LBN/2021-B │
+│ Project Name                                                                                       │ SPRINT S ELITE       │
+│ Project Status                                                                                     │ On-Going Project     │
+│ Approved Date                                                                                      │ 15/07/2021           │
+│ Proposed Date of Completion                                                                        │ 31/07/2023           │
+│ Revised Proposed Date of Completion                                                                │ 31/07/2023           │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 30/10/2022 00:00:00  │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 25 SY 66/7 │
+│ Building Name                    │ SPRINT             │
+│ Street Name                      │ ROCK TOWN COLONY   │
+│ Locality                         │ MANSOORABAD        │
+│ Land mark                        │ TOCK TOWN COLONY   │
+│ State                            │ Telangana          │
+│ District                         │ Ranga Reddy        │
+│ Mandal                           │ Saroornagar        │
+│ Village/City/Town                │ Alkapuri           │
+│ Pin Code                         │ 500068             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                               │ Value              │
+├─────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Sy.No/TS No.                                                        │ 20                 │
+│ Plot No./House No.                                                  │ 5                  │
+│ Total Area(In sqmts)                                                │ 508.30             │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                  │
+│ Net Area(In sqmts)                                                  │ 508.30             │
+│ Total Building Units (as per approved plan)                         │ 1                  │
+│ Proposed Building Units(as per agreement)                           │ 1                  │
+│ Boundaries East                                                     │ SY 229             │
+│ Boundaries West                                                     │ 30 FEET WIDTH ROAD │
+│ Boundaries North                                                    │ PLOT NO 5          │
+│ Boundaries South                                                    │ PLOT NO 9          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  123.49 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                            │
+│ Water Supply :                                          │ YES         │         0 │ HMWSSB                        │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB                        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                            │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ FRONT & 1 Metre wide greenery │
+│ Street Lighting :                                       │ NO          │         0 │ NA                            │
+│ Community Buildings :                                   │ YES         │         0 │                               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 14                            │
+│ Energy management :                                     │ NO          │         0 │ NA                            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │ TSSPDCL                       │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────╯
+
+[!] Section not found: Plot Details

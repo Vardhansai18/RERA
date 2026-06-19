@@ -1,0 +1,94 @@
+Application No : P02400010871
+Coordinates    : 17.400553204920822_78.33552415583337
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │ 003115/HMDA/00896/SWBP/SKP1/2025 │
+│ Project Name                                                                                       │ TRUMP TOWERS HYDERABAD           │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 15/05/2026                       │
+│ Proposed Date of Completion                                                                        │ 15/05/2031                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │ No                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4-49/2                 │
+│ Building Name                    │ IRA REALTY             │
+│ Street Name                      │ Prism Road             │
+│ Locality                         │ Near Anvaya Convension │
+│ Land mark                        │ IRA                    │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │ Gandipet               │
+│ Village/City/Town                │ vatti Nagaulapally     │
+│ Pin Code                         │ 500032                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                               │ Value         │
+├─────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Sy.No/TS No.                                                        │ 109           │
+│ Plot No./House No.                                                  │ 7             │
+│ Total Area(In sqmts)                                                │ 16389.76      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 142.87        │
+│ Net Area(In sqmts)                                                  │ 16246.89      │
+│ Total Building Units (as per approved plan)                         │ 2             │
+│ Proposed Building Units(as per agreement)                           │ 2             │
+│ Boundaries East                                                     │ PLOT NO 10    │
+│ Boundaries West                                                     │ 80 FEET ROAD  │
+│ Boundaries North                                                    │ PARK          │
+│ Boundaries South                                                    │ 100 FEET ROAD │
+╰─────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   20931 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         0 │ Yet to start │
+│ Water Supply :                                          │ YES         │         0 │ Yet to start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to start │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to start │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to start │
+│ Energy management :                                     │ YES         │         0 │ Yet to start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to start │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02200009326
+Coordinates    : 17.649281_78.536194
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                                                              │ Value                           │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                            │
+│ Plan Approval Number                                                                               │ 061942/MED/R1/U6/HMDA/0710/2023 │
+│ Project Name                                                                                       │ ANVITA PARKSIDE                 │
+│ Project Status                                                                                     │ New Project                     │
+│ Approved Date                                                                                      │ 25/06/2024                      │
+│ Proposed Date of Completion                                                                        │ 24/05/2030                      │
+│ Litigations related to the project ?                                                               │ No                              │
+│ Project Type                                                                                       │ Residential                     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                 │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6TH FLOOR        │
+│ Building Name                    │ G SQUARE         │
+│ Street Name                      │ GACHIBOWLI       │
+│ Locality                         │ RAIDURG          │
+│ Land mark                        │ NEAR WELLS FARGO │
+│ State                            │ Telangana        │
+│ District                         │ Ranga Reddy      │
+│ Mandal                           │ Serilingampally  │
+│ Village/City/Town                │ Rai Darga        │
+│ Pin Code                         │ 500032           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                               │ Value                            │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 64,65,71,72,73,76,77,78          │
+│ Plot No./House No.                                                  │                                  │
+│ Total Area(In sqmts)                                                │ 202336.20                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                │
+│ Net Area(In sqmts)                                                  │ 202336.20                        │
+│ Total Building Units (as per approved plan)                         │ 271                              │
+│ Proposed Building Units(as per agreement)                           │ 271                              │
+│ Boundaries East                                                     │ LAND BELONGING TO S KESAVA REDDY │
+│ Boundaries West                                                     │ EXISTING ROAD                    │
+│ Boundaries North                                                    │ EXISTING ROAD                    │
+│ Boundaries South                                                    │ EXISTING ROAD                    │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  4868.4 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ YET TO BE COMPLETED │
+│ Water Supply :                                          │ YES         │         0 │ YET TO BE COMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO BE COMPLETED │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO BE COMPLETED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO BE COMPLETED │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO BE COMPLETED │
+│ Community Buildings :                                   │ YES         │         0 │ YET TO BE COMPLETED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO BE COMPLETED │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YET TO BE COMPLETED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO BE COMPLETED │
+│ Energy management :                                     │ YES         │         0 │ YET TO BE COMPLETED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET TO BE COMPLETED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO BE COMPLETED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YET TO BE COMPLETED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

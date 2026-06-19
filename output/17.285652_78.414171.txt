@@ -1,0 +1,94 @@
+Application No : P02400002130
+Coordinates    : 17.285652_78.414171
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                                                              │ Value         │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Authority Name                                                                                     │ HMDA          │
+│ Plan Approval Number                                                                               │               │
+│ Project Name                                                                                       │ APARNA ALTIUS │
+│ Project Status                                                                                     │ New Project   │
+│ Approved Date                                                                                      │ 11/12/2019    │
+│ Proposed Date of Completion                                                                        │ 10/12/2025    │
+│ Litigations related to the project ?                                                               │ No            │
+│ Project Type                                                                                       │ Residential   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes           │
+│ Is the project an MSB or a High-Rise?                                                              │               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────╮
+│ Field                            │ Value            │
+├──────────────────────────────────┼──────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 802              │
+│ Building Name                    │ ASTRAL HEIGHTS   │
+│ Street Name                      │ ROAD NO 1        │
+│ Locality                         │ BANJARA HILLS    │
+│ Land mark                        │ NAGARJUNA CIRCLE │
+│ State                            │ Telangana        │
+│ District                         │ Hyderabad        │
+│ Mandal                           │ KHAIRTABAD       │
+│ Village/City/Town                │ PUNJAGUTTA       │
+│ Pin Code                         │ 500034           │
+╰──────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 5/B OF SATAMARAI VILLAGE, SHAMSHABAD MANDAL, RR DISTRICT │
+│ Plot No./House No.                                                  │ 5/B OF SATAMARAI VILLAGE, SHAMSHABAD MANDAL, RR DISTRICT │
+│ Total Area(In sqmts)                                                │ 13762.5                                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                        │
+│ Net Area(In sqmts)                                                  │ 13762.50                                                 │
+│ Total Building Units (as per approved plan)                         │ 3                                                        │
+│ Proposed Building Units(as per agreement)                           │ 3                                                        │
+│ Boundaries East                                                     │ VILLAGE BOUNDARY OF GAGANPAHAD                           │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                                          │
+│ Boundaries North                                                    │ ROAD LEADS TO SHAMSHABAD                                 │
+│ Boundaries South                                                    │ NEIGHBOURS LAND IN SY NO 5                               │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  5856.1 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths     :                        │ YES         │        35 │           │
+│ Water Supply :                                          │ YES         │        10 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        80 │           │
+│ Storm Water Drains :                                    │ YES         │        80 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        45 │           │
+│ Street Lighting :                                       │ YES         │        30 │           │
+│ Community Buildings :                                   │ YES         │        90 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        45 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        35 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        30 │           │
+│ Energy management :                                     │ YES         │        45 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        50 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        50 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

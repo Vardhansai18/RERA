@@ -1,0 +1,97 @@
+Application No : P02200008715
+Coordinates    : 17.55022_78.38493
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 004398/BP/HMDA/0943/MED/2024 │
+│ Project Name                                                                                       │ V.R.INFRAS.VIKYATH ICONIA.1  │
+│ Project Status                                                                                     │ On-Going Project             │
+│ Approved Date                                                                                      │ 18/06/2024                   │
+│ Proposed Date of Completion                                                                        │ 31/07/2026                   │
+│ Revised Proposed Date of Completion                                                                │ 31/07/2026                   │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/07/2026 00:00:00          │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                           │
+│ Is the project an MSB or a High-Rise?                                                              │                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-1/103/1       │
+│ Building Name                    │ VENKAT NIVAS    │
+│ Street Name                      │ WIDIA Colony    │
+│ Locality                         │ WIDIA Colony    │
+│ Land mark                        │ MIYAPUR         │
+│ State                            │ Telangana       │
+│ District                         │ Ranga Reddy     │
+│ Mandal                           │ Serilingampally │
+│ Village/City/Town                │ Miyapur         │
+│ Pin Code                         │ 500049          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────╮
+│ Field                                                               │ Value                                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 300 PART, 302 AND 309 PART                    │
+│ Plot No./House No.                                                  │ 110 AND 111/PART                              │
+│ Total Area(In sqmts)                                                │ 1052.84                                       │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                             │
+│ Net Area(In sqmts)                                                  │ 1052.84                                       │
+│ Total Building Units (as per approved plan)                         │ 1                                             │
+│ Proposed Building Units(as per agreement)                           │ 1                                             │
+│ Boundaries East                                                     │ Open To Sky and Remainind Part In Fifth Floor │
+│ Boundaries West                                                     │ Open To Sky                                   │
+│ Boundaries North                                                    │ Open To Sky and remaining In Fifth Floor      │
+│ Boundaries South                                                    │ Open To Sky                                   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   91.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA           │
+│ Water Supply :                                          │ YES         │         0 │ Yet To Start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet To Start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet To Start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet To Start │
+│ Street Lighting :                                       │ NO          │         0 │ NA           │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet To Start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet To Start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet To Start │
+│ Energy management :                                     │ YES         │         0 │ Yet To Start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet To Start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet To Start │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA           │
+│ CC Camaras :                                            │ YES         │         0 │ Yet To Start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

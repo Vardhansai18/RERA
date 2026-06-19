@@ -1,0 +1,94 @@
+Application No : P02400006353
+Coordinates    : 17.154617_78.402275
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ HMDA         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ VILLA ATULYA │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 17/01/2023   │
+│ Proposed Date of Completion                                                                        │ 31/05/2028   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Residential  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes          │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 2-95 /74&75 │
+│ Building Name                    │ GOLDEN WINGS        │
+│ Street Name                      │ KONDAPUR            │
+│ Locality                         │ KONDAPUR            │
+│ Land mark                        │ HITEX               │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │ Shaikpet            │
+│ Village/City/Town                │ A G COLONY          │
+│ Pin Code                         │ 500084              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 63/AA/1, 63/U/2, 63/AA/2, 63/E/2/1/1, 63/E/2/2, 63/E/2/1/2, 63/EE2/1/2, 63/U/1, 82/U1, 63/EE1 AND 63/EE2/1/3 │
+│ Plot No./House No.                                                  │                                                                                                              │
+│ Total Area(In sqmts)                                                │ 21613.27                                                                                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 942.62                                                                                                       │
+│ Net Area(In sqmts)                                                  │ 20670.65                                                                                                     │
+│ Total Building Units (as per approved plan)                         │ 51                                                                                                           │
+│ Proposed Building Units(as per agreement)                           │ 51                                                                                                           │
+│ Boundaries East                                                     │ VACANT LAND                                                                                                  │
+│ Boundaries West                                                     │ ROAD WIDTH 12 19                                                                                             │
+│ Boundaries North                                                    │ VACANT LAND                                                                                                  │
+│ Boundaries South                                                    │ VACANT LAND                                                                                                  │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1824.76 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         0 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

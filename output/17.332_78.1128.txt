@@ -1,0 +1,95 @@
+Application No : P01100005883
+Coordinates    : 17.332_78.1128
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 050296/SKP/R1/U6/HMDA/16112021 │
+│ Project Name                                                                                       │ SWAGATH JUBILANT               │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 30/03/2022                     │
+│ Proposed Date of Completion                                                                        │ 30/03/2028                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                            │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No: 57,4th floor         │
+│ Building Name                    │ Swagath House                 │
+│ Street Name                      │ Telecom Nagar                 │
+│ Locality                         │ Gachibowli                    │
+│ Land mark                        │ Opp South India Shopping Mall │
+│ State                            │ Telangana                     │
+│ District                         │ Ranga Reddy                   │
+│ Mandal                           │ Serilingampally               │
+│ Village/City/Town                │ Gachi Bowli                   │
+│ Pin Code                         │ 500032                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                          │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 164/A,164/B,165/A TO F,166,167/A TO C/P,168/P,169,170/A TO C,172/P,173/P,174/P │
+│ Plot No./House No.                                                  │                                                                                │
+│ Total Area(In sqmts)                                                │ 9246.77                                                                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                              │
+│ Net Area(In sqmts)                                                  │ 9246.77                                                                        │
+│ Total Building Units (as per approved plan)                         │ 3                                                                              │
+│ Proposed Building Units(as per agreement)                           │ 3                                                                              │
+│ Boundaries East                                                     │ NEIGHBOUR LAND                                                                 │
+│ Boundaries West                                                     │ 60FT ROAD                                                                      │
+│ Boundaries North                                                    │ NEIGHBOUR LAND                                                                 │
+│ Boundaries South                                                    │ NEIGHBOUR LAND                                                                 │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2221.64 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────────────────┤
+│ Internal Roads & Footpaths                      :       │ YES         │        75 │                                  │
+│ Water Supply :                                          │ YES         │        75 │ Bore well Five No's In Operation │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        25 │                                  │
+│ Storm Water Drains :                                    │ YES         │         0 │                                  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │                                  │
+│ Street Lighting :                                       │ YES         │         0 │                                  │
+│ Community Buildings :                                   │ YES         │        85 │                                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        75 │                                  │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │                                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │                                  │
+│ Energy management :                                     │ YES         │         0 │                                  │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │                                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        10 │                                  │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │                                  │
+│ Others :                                                │ YES         │        40 │                                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────────────────╯
+
+[!] Section not found: Plot Details

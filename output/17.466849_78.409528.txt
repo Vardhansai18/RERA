@@ -1,0 +1,94 @@
+Application No : P02200009748
+Coordinates    : 17.466849_78.409528
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                           │
+│ Plan Approval Number                                                                               │ 5273/GHMC/KPL/2025-BP          │
+│ Project Name                                                                                       │ STONE RIDGE SOUTH BY CYBERCITY │
+│ Project Status                                                                                     │ New Project                    │
+│ Approved Date                                                                                      │ 07/05/2025                     │
+│ Proposed Date of Completion                                                                        │ 07/05/2030                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                            │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 80 TO 101                  │
+│ Building Name                    │ CYBERCITY MARKETING OFFICE │
+│ Street Name                      │ GREEN HILLS ROAD           │
+│ Locality                         │ MOOSAPET                   │
+│ Land mark                        │ GREEN HILLS ROAD           │
+│ State                            │ Telangana                  │
+│ District                         │ Medchal-Malkajgiri         │
+│ Mandal                           │ Balanagar                  │
+│ Village/City/Town                │                            │
+│ Pin Code                         │ 500018                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 81,101,102,108 TO 112 │
+│ Plot No./House No.                                                  │                       │
+│ Total Area(In sqmts)                                                │ 49864.81              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                     │
+│ Net Area(In sqmts)                                                  │ 49864.81              │
+│ Total Building Units (as per approved plan)                         │ 4                     │
+│ Proposed Building Units(as per agreement)                           │ 4                     │
+│ Boundaries East                                                     │ 100 FEET ROAD         │
+│ Boundaries West                                                     │ MARINA SKIES          │
+│ Boundaries North                                                    │ STONE RIDGE NORTH     │
+│ Boundaries South                                                    │ NEIGHBOURS PROPERTY   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 19258.3 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │   Details │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         0 │         0 │
+│ Water Supply :                                          │ YES         │         0 │         0 │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │         0 │
+│ Storm Water Drains :                                    │ YES         │         0 │         0 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │         0 │
+│ Street Lighting :                                       │ YES         │         0 │         0 │
+│ Community Buildings :                                   │ YES         │         0 │         0 │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │         0 │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │         0 │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │         0 │
+│ Energy management :                                     │ YES         │         0 │         0 │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │         0 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │         0 │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │         0 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

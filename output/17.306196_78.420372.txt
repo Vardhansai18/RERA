@@ -1,0 +1,94 @@
+Application No : P02400007209
+Coordinates    : 17.306196_78.420372
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                    │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                     │
+│ Plan Approval Number                                                                               │                                          │
+│ Project Name                                                                                       │ THE PRESTIGE CITY HYDERABAD - APARTMENTS │
+│ Project Status                                                                                     │ New Project                              │
+│ Approved Date                                                                                      │ 28/10/2023                               │
+│ Proposed Date of Completion                                                                        │ 28/10/2028                               │
+│ Litigations related to the project ?                                                               │ No                                       │
+│ Project Type                                                                                       │ Residential                              │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                       │
+│ Is the project an MSB or a High-Rise?                                                              │                                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────╮
+│ Field                            │ Value             │
+├──────────────────────────────────┼───────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Level 1           │
+│ Building Name                    │ Merchant Towers   │
+│ Street Name                      │ Road No 4         │
+│ Locality                         │ Banjara Hills     │
+│ Land mark                        │ Near GVK One Mall │
+│ State                            │ Telangana         │
+│ District                         │ Hyderabad         │
+│ Mandal                           │                   │
+│ Village/City/Town                │                   │
+│ Pin Code                         │ 500034            │
+╰──────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────╮
+│ Field                                                               │ Value                                    │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 57, 58, 59, 60, 61, 62, 63, 64, 68/P, 86 │
+│ Plot No./House No.                                                  │                                          │
+│ Total Area(In sqmts)                                                │ 126042.28                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                        │
+│ Net Area(In sqmts)                                                  │ 126042.28                                │
+│ Total Building Units (as per approved plan)                         │ 13                                       │
+│ Proposed Building Units(as per agreement)                           │ 13                                       │
+│ Boundaries East                                                     │ 60 m Road                                │
+│ Boundaries West                                                     │ Lake                                     │
+│ Boundaries North                                                    │ Agricultural University                  │
+│ Boundaries South                                                    │ Private Land                             │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 90282.4 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │         3 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

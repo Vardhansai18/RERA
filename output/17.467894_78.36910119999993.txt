@@ -1,0 +1,95 @@
+Application No : P02400000425
+Coordinates    : 17.467894_78.36910119999993
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                    │
+│ Plan Approval Number                                                                               │ 53376/HO/WZ/Cir-11/2016 │
+│ Project Name                                                                                       │ UDAYA CRESENT           │
+│ Project Status                                                                                     │ On-Going Project        │
+│ Approved Date                                                                                      │                         │
+│ Proposed Date of Completion                                                                        │ 04/11/2023              │
+│ Revised Proposed Date of Completion                                                                │ 04/11/2023              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Sy. Nos. 56 & 57         │
+│ Building Name                    │ Udaya Cresent            │
+│ Street Name                      │ Maharshi Marg            │
+│ Locality                         │ Kondapur                 │
+│ Land mark                        │ Near MaharshiVidyamandir │
+│ State                            │ Telangana                │
+│ District                         │ Ranga Reddy              │
+│ Mandal                           │ Serilingampally          │
+│ Village/City/Town                │ Kondapur                 │
+│ Pin Code                         │ 500084                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 56, 57            │
+│ Plot No./House No.                                                  │                   │
+│ Total Area(In sqmts)                                                │ 16389.77          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1831.10           │
+│ Net Area(In sqmts)                                                  │ 14558.67          │
+│ Total Building Units (as per approved plan)                         │ 5                 │
+│ Proposed Building Units(as per agreement)                           │ 5                 │
+│ Boundaries East                                                     │ Neighbours Land   │
+│ Boundaries West                                                     │ Neighbours Land   │
+│ Boundaries North                                                    │ 45 Feet wide Road │
+│ Boundaries South                                                    │ Neighbours Land   │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 4804.24 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA        │
+│ Water Supply :                                          │ YES         │        20 │ _         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        30 │ _         │
+│ Storm Water Drains :                                    │ YES         │        20 │ _         │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ _         │
+│ Street Lighting :                                       │ YES         │         0 │ _         │
+│ Community Buildings :                                   │ YES         │         0 │ _         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ _         │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ _         │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ _         │
+│ Energy management :                                     │ YES         │         0 │ _         │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ _         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ _         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,96 @@
+Application No : P02400005315
+Coordinates    : 17.4131632_78.34350829999994
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                         │
+│ Plan Approval Number                                                                               │                                              │
+│ Project Name                                                                                       │ ELEMENTAL337                                 │
+│ Project Status                                                                                     │ On-Going Project                             │
+│ Approved Date                                                                                      │ 19/08/2022                                   │
+│ Proposed Date of Completion                                                                        │ 01/01/2025                                   │
+│ Revised Proposed Date of Completion                                                                │ 01/01/2025                                   │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 10/12/2022 00:00:00                          │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                           │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-293/82/J, III/1150-A1/4 │
+│ Building Name                    │ PLOT NO-550A1               │
+│ Street Name                      │ ROAD NO 92                  │
+│ Locality                         │ JUBILEE HILLS               │
+│ Land mark                        │ NEAR APOLLO HOSPITALS       │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │                             │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500033                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────╮
+│ Field                                                               │ Value                                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 337                                    │
+│ Plot No./House No.                                                  │ 5                                      │
+│ Total Area(In sqmts)                                                │ 4349.57                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 233.95                                 │
+│ Net Area(In sqmts)                                                  │ 4115.62                                │
+│ Total Building Units (as per approved plan)                         │ 1                                      │
+│ Proposed Building Units(as per agreement)                           │ 1                                      │
+│ Boundaries East                                                     │ Ekthaprime Highland park               │
+│ Boundaries West                                                     │ 40 feet wide road                      │
+│ Boundaries North                                                    │ vajras jasmine county                  │
+│ Boundaries South                                                    │ vyjanth chalet resindential apartments │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    1830 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │         0 │           │
+│ Water Supply :                                          │ YES         │         0 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │           │
+│ Storm Water Drains :                                    │ YES         │         0 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

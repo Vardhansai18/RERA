@@ -1,0 +1,94 @@
+Application No : P02400004538
+Coordinates    : 17.500729999999997_78.32499833333333
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │ 1/C21/10228/2021 │
+│ Project Name                                                                                       │ SM CLASSE        │
+│ Project Status                                                                                     │ New Project      │
+│ Approved Date                                                                                      │ 25/11/2021       │
+│ Proposed Date of Completion                                                                        │ 25/11/2027       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                            │ Value                                      │
+├──────────────────────────────────┼────────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H. NO.1-71/1, SURVEY NO.198/2/AA &205/2/AA │
+│ Building Name                    │ X                                          │
+│ Street Name                      │ X                                          │
+│ Locality                         │ MADEENAGUDA                                │
+│ Land mark                        │ X                                          │
+│ State                            │ Telangana                                  │
+│ District                         │ Ranga Reddy                                │
+│ Mandal                           │ Serilingampally                            │
+│ Village/City/Town                │ Miyapur                                    │
+│ Pin Code                         │ 500049                                     │
+╰──────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 106/AA  AND 107 PART                            │
+│ Plot No./House No.                                                  │ ----                                            │
+│ Total Area(In sqmts)                                                │ 3611.21                                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                               │
+│ Net Area(In sqmts)                                                  │ 3611.21                                         │
+│ Total Building Units (as per approved plan)                         │ 1                                               │
+│ Proposed Building Units(as per agreement)                           │ 1                                               │
+│ Boundaries East                                                     │ OTHER NEIGHBOURS LAND IN SY NO 79 AND 80        │
+│ Boundaries West                                                     │ OTHER NEIGHBOURS LAND IN SY NO 107 PART         │
+│ Boundaries North                                                    │ ROAD                                            │
+│ Boundaries South                                                    │ OTHER NEIGHBOURS LAND IN SY NO 105 AND 106 PART │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 1004.44 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Storm Water Drains     :                                │ NO          │         0 │ NA            │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ WORKCOMPLETED │
+│ Street Lighting :                                       │ YES         │       100 │ WORKCOMPLETED │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA            │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ WORKCOMPLETED │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+│ Internal Roads & Footpaths :                            │ NO          │         0 │ NA            │
+│ Water Supply :                                          │ YES         │       100 │ WORKCOMPLETED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ WORKCOMPLETED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+[!] Section not found: Plot Details

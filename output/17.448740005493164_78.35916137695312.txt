@@ -1,0 +1,95 @@
+Application No : P02400004412
+Coordinates    : 17.448740005493164_78.35916137695312
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                         │
+│ Plan Approval Number                                                                               │ 1/C20/00227/2022                             │
+│ Project Name                                                                                       │ AMBIENCE PARK VIEW                           │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 24/03/2022                                   │
+│ Proposed Date of Completion                                                                        │ 31/12/2026                                   │
+│ Complition Date at the time of Registration in Telangana Rera                                      │ 31/12/2025 00:00:00                          │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                          │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No. 25, 2nd floor │
+│ Building Name                    │ Magnum                 │
+│ Street Name                      │ Jayabheri Enclave      │
+│ Locality                         │ Gachibowli             │
+│ Land mark                        │ Jayabheri Enclave      │
+│ State                            │ Telangana              │
+│ District                         │ Ranga Reddy            │
+│ Mandal                           │ Serilingampally        │
+│ Village/City/Town                │ Gachi Bowli            │
+│ Pin Code                         │ 500032                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────╮
+│ Field                                                               │ Value                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 132/P, 110/P, 108/P, 107, 104/2 and 136/3 │
+│ Plot No./House No.                                                  │ Bit IV                                    │
+│ Total Area(In sqmts)                                                │ 17963.41                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1283.25                                   │
+│ Net Area(In sqmts)                                                  │ 16662.97                                  │
+│ Total Building Units (as per approved plan)                         │ 3                                         │
+│ Proposed Building Units(as per agreement)                           │ 3                                         │
+│ Boundaries East                                                     │ Neighbours Land                           │
+│ Boundaries West                                                     │ Road                                      │
+│ Boundaries North                                                    │ Neighbours Land                           │
+│ Boundaries South                                                    │ Road                                      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 9338.43 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │         5 │           │
+│ Water Supply :                                          │ YES         │         5 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        30 │           │
+│ Storm Water Drains :                                    │ YES         │        10 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │           │
+│ Street Lighting :                                       │ YES         │         0 │           │
+│ Community Buildings :                                   │ YES         │        60 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         5 │           │
+│ Energy management :                                     │ YES         │         0 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        15 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        15 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

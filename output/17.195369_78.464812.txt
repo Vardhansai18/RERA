@@ -1,0 +1,94 @@
+Application No : P02400008973
+Coordinates    : 17.195369_78.464812
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │                         │
+│ Project Name                                                                                       │ CASAGRAND WINDSOR COURT │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 23/09/2024              │
+│ Proposed Date of Completion                                                                        │ 23/09/2029              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                      │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────╮
+│ Field                            │ Value                          │
+├──────────────────────────────────┼────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ D No 4-50, Plot No.13          │
+│ Building Name                    │ A.R. SQUARE, JAYABHERI ENCLAVE │
+│ Street Name                      │ GACHIBOWLI VILLAGE             │
+│ Locality                         │ GACHIBOWLI                     │
+│ Land mark                        │ JAYABHERY ENCLAVE              │
+│ State                            │ Telangana                      │
+│ District                         │ Hyderabad                      │
+│ Mandal                           │                                │
+│ Village/City/Town                │                                │
+│ Pin Code                         │ 500032                         │
+╰──────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 24 PART in Malikdanguda Village and Sy.No. 558 PART, 560 PART, 561 PART in Mankal Village │
+│ Plot No./House No.                                                  │                                                                                           │
+│ Total Area(In sqmts)                                                │ 15669.12                                                                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 3802.45                                                                                   │
+│ Net Area(In sqmts)                                                  │ 11866.67                                                                                  │
+│ Total Building Units (as per approved plan)                         │ 23                                                                                        │
+│ Proposed Building Units(as per agreement)                           │ 23                                                                                        │
+│ Boundaries East                                                     │ Vacant Agricultural Land                                                                  │
+│ Boundaries West                                                     │ Peram MJS Prime                                                                           │
+│ Boundaries North                                                    │ Vacant Agricultural Land                                                                  │
+│ Boundaries South                                                    │ Vacant Agricultural Land                                                                  │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  732.34 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET NOT STARTED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YET NOT STARTED │
+│ Internal Roads & Footpaths     :                        │ YES         │         0 │ YET NOT STARTED │
+│ Water Supply :                                          │ YES         │         0 │ YET NOT STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET NOT STARTED │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET NOT STARTED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET NOT STARTED │
+│ Street Lighting :                                       │ YES         │         0 │ YET NOT STARTED │
+│ Community Buildings :                                   │ YES         │         0 │ YET NOT STARTED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET NOT STARTED │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YET NOT STARTED │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET NOT STARTED │
+│ Energy management :                                     │ YES         │         0 │ YET NOT STARTED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET NOT STARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

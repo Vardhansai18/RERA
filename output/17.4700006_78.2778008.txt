@@ -1,0 +1,95 @@
+Application No : P01100000070
+Coordinates    : 17.4700006_78.2778008
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │                  │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ Aakriti ESTA     │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 07/08/2017       │
+│ Proposed Date of Completion                                                                        │ 06/08/2023       │
+│ Revised Proposed Date of Completion                                                                │ 06/08/2023       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 646A, 4TH FLOOR               │
+│ Building Name                    │ ADITYARAM SQUARE              │
+│ Street Name                      │ ROAD NO 36                    │
+│ Locality                         │ JUBILEE HILLS                 │
+│ Land mark                        │ ABOVE STANDARD CHARTERED BANK │
+│ State                            │ Telangana                     │
+│ District                         │ Hyderabad                     │
+│ Mandal                           │ Shaikpet                      │
+│ Village/City/Town                │ VENKATGIRI I                  │
+│ Pin Code                         │ 500033                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                     │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 96(P), 157(P), 158(P), 159(P), 161(P), 162(P), and 163(P) │
+│ Plot No./House No.                                                  │                                                           │
+│ Total Area(In sqmts)                                                │ 10086.72                                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 602.46                                                    │
+│ Net Area(In sqmts)                                                  │ 9484.26                                                   │
+│ Total Building Units (as per approved plan)                         │ 3                                                         │
+│ Proposed Building Units(as per agreement)                           │ 3                                                         │
+│ Boundaries East                                                     │ Neighbours Land Sy No 97 part and 154 part                │
+│ Boundaries West                                                     │ Neighbours Land Sy No 96 Part 158 Part 157 Part           │
+│ Boundaries North                                                    │ 12 feet Wide Proposed Road                                │
+│ Boundaries South                                                    │ Neighbours Land Sy No 156 Part                            │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2798.92 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                                            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────────────────────────────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │       100 │ Initiated                                          │
+│ Water Supply :                                          │ YES         │       100 │ Initiated                                          │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Municipal connection provision internal connection │
+│ Storm Water Drains :                                    │ YES         │       100 │ Initiated                                          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ Initiated                                          │
+│ Street Lighting :                                       │ YES         │       100 │ Initiated                                          │
+│ Community Buildings :                                   │ YES         │       100 │ Initiated                                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ Utilization of treated water to gardening only     │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ Initiated                                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ Initiated                                          │
+│ Energy management :                                     │ YES         │       100 │ DG backup                                          │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Up to Corridor                                     │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Initiated                                          │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                                                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────────────────────────────────╯
+
+[!] Section not found: Plot Details

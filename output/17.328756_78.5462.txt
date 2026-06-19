@@ -1,0 +1,95 @@
+Application No : P02400002215
+Coordinates    : 17.328756_78.5462
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ GHMC               │
+│ Plan Approval Number                                                                               │ 2/C4/13986/2019    │
+│ Project Name                                                                                       │ SEARGIN DEVELOPERS │
+│ Project Status                                                                                     │ On-Going Project   │
+│ Approved Date                                                                                      │ 20/09/2019         │
+│ Proposed Date of Completion                                                                        │ 30/10/2020         │
+│ Revised Proposed Date of Completion                                                                │ 30/10/2020         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 25 SY NO 66/7       │
+│ Building Name                    │ SEARGIN DEVELOPERS          │
+│ Street Name                      │ ROCK TOWN AUTO NAGAR COLONY │
+│ Locality                         │ ROCK TOWN AUTO NAGAR COLONY │
+│ Land mark                        │ ROCK TOWN AUTO NAGAR COLONY │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │ Saroornagar                 │
+│ Village/City/Town                │ Saroornagar                 │
+│ Pin Code                         │ 500068                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 58/1/F                                  │
+│ Plot No./House No.                                                  │ 53,54,62 NORTH PART AND 63 NORTH PART   │
+│ Total Area(In sqmts)                                                │ 618.72                                  │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                       │
+│ Net Area(In sqmts)                                                  │ 618.72                                  │
+│ Total Building Units (as per approved plan)                         │ 1                                       │
+│ Proposed Building Units(as per agreement)                           │ 1                                       │
+│ Boundaries East                                                     │ PLOT NO 52 AND 64                       │
+│ Boundaries West                                                     │ PLOT NO 55 AND 61                       │
+│ Boundaries North                                                    │ 40 FEET ROAD                            │
+│ Boundaries South                                                    │ PLOT NO 62 SOUTH PART AND 63 SOUTH PART │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  156.28 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                  │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────────┤
+│ Internal Roads & Footpaths  :                           │ NO          │         0 │ NA                       │
+│ Water Supply :                                          │ YES         │         0 │ HMWSSB                   │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ HMWSSB                   │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ FRONT ONE METER GREENERY │
+│ Street Lighting :                                       │ NO          │         0 │ NA                       │
+│ Community Buildings :                                   │ YES         │         0 │                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                       │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                       │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │ 14                       │
+│ Energy management :                                     │ NO          │         0 │ NA                       │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                       │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │ TSSPDCL                  │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                       │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────────╯
+
+[!] Section not found: Plot Details

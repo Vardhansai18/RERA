@@ -1,0 +1,94 @@
+Application No : P00200001710
+Coordinates    : 18.3239953_78.33430509999994
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ DTCP                 │
+│ Plan Approval Number                                                                               │ 3071/2422/W28        │
+│ Project Name                                                                                       │ M/S SHIVA DEVELOPERS │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 18/05/2018           │
+│ Proposed Date of Completion                                                                        │ 17/05/2020           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                   │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────────────╮
+│ Field                            │ Value                               │
+├──────────────────────────────────┼─────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 5-3-249                             │
+│ Building Name                    │ SHIVAPRIYA DEVELOPERS               │
+│ Street Name                      │ VIDYA NAGAR COLONY                  │
+│ Locality                         │ KAMAREDDY                           │
+│ Land mark                        │ BESIDE SBI BANK ,INDRA NAGAR BRANCH │
+│ State                            │ Telangana                           │
+│ District                         │ Kamareddy                           │
+│ Mandal                           │ Kamareddy                           │
+│ Village/City/Town                │ 28 WARD KAMAREDDY                   │
+│ Pin Code                         │ 503111                              │
+╰──────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 775/RU               │
+│ Plot No./House No.                                                  │ 207 AND 208          │
+│ Total Area(In sqmts)                                                │ 594.38               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0.00                 │
+│ Net Area(In sqmts)                                                  │ 594.38               │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ HOUSE OF SHIVAPRASAD │
+│ Boundaries West                                                     │ HOUSE OF NEIGHBOURS  │
+│ Boundaries North                                                    │ HOUSE OF NEIGHBOURS  │
+│ Boundaries South                                                    │ 15                   │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  137.93 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                  │
+│ Water Supply :                                          │ YES         │        20 │ SEPTIC TANK         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WORK UNDER PROGRESS │
+│ Storm Water Drains :                                    │ YES         │         0 │ WORK UNDER PROGRESS │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WORK UNDER PROGRESS │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0                   │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │ WORK UNDER PROGRESS │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

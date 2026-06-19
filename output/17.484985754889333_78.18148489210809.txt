@@ -1,0 +1,126 @@
+Application No : P01100004815
+Coordinates    : 17.484985754889333_78.18148489210809
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000063/LO/Plg/HMDA/2022 │
+│ Project Name                                                                                       │ URBANCOMMUNE            │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 18/04/2022              │
+│ Proposed Date of Completion                                                                        │ 31/12/2023              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Plotted Development     │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                      │
+│ Is the project an MSB or a High-Rise?                                                              │                         │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬────────────╮
+│ Field             │ Value      │
+├───────────────────┼────────────┤
+│ State             │ Telangana  │
+│ District          │ Sangareddy │
+│ Mandal            │ PATANCHERU │
+│ Village/City/Town │            │
+│ Street            │ BHANUR     │
+│ Locality          │ BHANUR     │
+│ Pin Code          │ 502305     │
+╰───────────────────┴────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                               │ Value                                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 149/AA2/2,149/AA3/2,149/E2/2/2,149/AA4/1/1   │
+│ Plot No./House No.                                                  │                                              │
+│ Total Area(In sqmts)                                                │ 7579.89                                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 468.91                                       │
+│ Net Area(In sqmts)                                                  │ 7110.98                                      │
+│ Total Building Units (as per approved plan)                         │                                              │
+│ Proposed Building Units(as per agreement)                           │                                              │
+│ Boundaries East                                                     │ AGRICULTURAL LAND OF SMT B PRATHIBA PRASANNA │
+│ Boundaries West                                                     │ NEIGHBOURS LAND                              │
+│ Boundaries North                                                    │ 100ft MANJEERA PIPE LINE ROAD                │
+│ Boundaries South                                                    │ NEIGHBOURS LAND                              │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  738.71 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         0 │ YET TO BE START │
+│ Water Supply :                                          │ YES         │         0 │ YET TO BE START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ YET TO BE START │
+│ Storm Water Drains :                                    │ YES         │         0 │ YET TO BE START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ YET TO BE START │
+│ Street Lighting :                                       │ YES         │         0 │ YET TO BE START │
+│ Community Buildings :                                   │ YES         │         0 │ YET TO BE START │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ YET TO BE START │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ YET TO BE START │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ YET TO BE START │
+│ Energy management :                                     │ YES         │         0 │ YET TO BE START │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ YET TO BE START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ YET TO BE START │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ YET TO BE START │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   149    │                                         0 │ Yes                                                                           │              5 │
+│                          1 │                   142.14 │                                         0 │ Yes                                                                           │              6 │
+│                          1 │                   146.89 │                                         0 │ Yes                                                                           │              7 │
+│                          1 │                   149    │                                         0 │ Yes                                                                           │              8 │
+│                          1 │                   151.64 │                                         0 │ Yes                                                                           │              9 │
+│                          1 │                   153.85 │                                         0 │ No                                                                            │                │
+│                          1 │                   205.69 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   143.81 │                                         0 │ No                                                                            │                │
+│                          1 │                   198.16 │                                         0 │ No                                                                            │                │
+│                          1 │                   193.14 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   198.16 │                                         0 │ No                                                                            │                │
+│                          1 │                   171.41 │                                         0 │ No                                                                            │                │
+│                          1 │                   171.4  │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+│                          1 │                   139.63 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

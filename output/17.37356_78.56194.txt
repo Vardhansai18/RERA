@@ -1,0 +1,95 @@
+Application No : P02200005190
+Coordinates    : 17.37356_78.56194
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ GHMC                  │
+│ Plan Approval Number                                                                               │ 1633/GHMC/LBN/2022-BP │
+│ Project Name                                                                                       │ TMRs VISWAKAMALAM     │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 27/05/2022            │
+│ Proposed Date of Completion                                                                        │ 31/05/2024            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                   │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ SECOND FLR 6-3-1216/117/202 │
+│ Building Name                    │ VARUN VILLE                 │
+│ Street Name                      │ METHODIST COLONY            │
+│ Locality                         │ BEGUMPET                    │
+│ Land mark                        │ KUNDANBAGH AREA             │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │ Secunderabad                │
+│ Village/City/Town                │ BEGUMPET -I                 │
+│ Pin Code                         │ 500016                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────╮
+│ Field                                                               │ Value         │
+├─────────────────────────────────────────────────────────────────────┼───────────────┤
+│ Sy.No/TS No.                                                        │ 92 93         │
+│ Plot No./House No.                                                  │ 3A 3B 2-3-917 │
+│ Total Area(In sqmts)                                                │ 369.61        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0             │
+│ Net Area(In sqmts)                                                  │ 369.61        │
+│ Total Building Units (as per approved plan)                         │ 1             │
+│ Proposed Building Units(as per agreement)                           │ 1             │
+│ Boundaries East                                                     │ PLOT NO 19    │
+│ Boundaries West                                                     │ ROAD          │
+│ Boundaries North                                                    │ PLOT NO 2     │
+│ Boundaries South                                                    │ PLOT NO 4     │
+╰─────────────────────────────────────────────────────────────────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  116.03 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                      │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths      :                           │ NO          │         0 │ NA        │
+│ Water Supply :                                              │ YES         │       100 │ BOREWELL  │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :              │ YES         │       100 │ Completed │
+│ Storm Water Drains :                                        │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                                  │ NO          │         0 │ NA        │
+│ Street Lighting :                                           │ NO          │         0 │ NA        │
+│ Community Buildings :                                       │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :        │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                       │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :                 │ YES         │       100 │ Completed │
+│ Energy management :                                         │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :              │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station :     │ YES         │       100 │ COMPLETED │
+│ Aggregate area of recreational Open Space :                 │ NO          │         0 │ NA        │
+│ Staricase corridors lift watertank and other common areas : │ YES         │       100 │ COMPLETED │
+╰─────────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,94 @@
+Application No : P02400009958
+Coordinates    : 17.191989462765633_78.43708868239129
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│ Field                                                                                              │ Value                   │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                    │
+│ Plan Approval Number                                                                               │ 000031/LO/PLG/HMDA/2025 │
+│ Project Name                                                                                       │ BLISS IN THE WOODS -BIW │
+│ Project Status                                                                                     │ New Project             │
+│ Approved Date                                                                                      │ 25/03/2025              │
+│ Proposed Date of Completion                                                                        │ 21/03/2030              │
+│ Litigations related to the project ?                                                               │ No                      │
+│ Project Type                                                                                       │ Residential             │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                     │
+│ Is the project an MSB or a High-Rise?                                                              │ No                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────╮
+│ Field                            │ Value                             │
+├──────────────────────────────────┼───────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ FLAT NO:201,SY NO:91/2, 2nd FLOOR │
+│ Building Name                    │ JAYABHERI PINEVALLEY              │
+│ Street Name                      │ BEHIND CARE HOSPITALS             │
+│ Locality                         │ GACHIBOWLI                        │
+│ Land mark                        │ BEHIND CARE HOSPITALS             │
+│ State                            │ Telangana                         │
+│ District                         │ Ranga Reddy                       │
+│ Mandal                           │ Serilingampally                   │
+│ Village/City/Town                │ Gachi Bowli                       │
+│ Pin Code                         │ 500032                            │
+╰──────────────────────────────────┴───────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                               │ Value               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Sy.No/TS No.                                                        │ 684/P,685/P & 736/P │
+│ Plot No./House No.                                                  │ MANKHAL             │
+│ Total Area(In sqmts)                                                │ 115618.73           │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 151.10              │
+│ Net Area(In sqmts)                                                  │ 115467.63           │
+│ Total Building Units (as per approved plan)                         │ 186                 │
+│ Proposed Building Units(as per agreement)                           │ 186                 │
+│ Boundaries East                                                     │ NEIGHBOURS LAND     │
+│ Boundaries West                                                     │ NEIGH BOURS LAND    │
+│ Boundaries North                                                    │ 40 FEET ROAD        │
+│ Boundaries South                                                    │ NEIGH BOURS LAND    │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2703.42 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                    │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         5 │ INTERNAL RAOD WORK STARTED │
+│ Water Supply :                                          │ YES         │         5 │ SATRTED                    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0                          │
+│ Storm Water Drains :                                    │ YES         │         0 │ 0                          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         5 │ STARTED                    │
+│ Street Lighting :                                       │ YES         │         0 │ 0                          │
+│ Community Buildings :                                   │ YES         │         0 │ 0                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ 0                          │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ 0                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0                          │
+│ Energy management :                                     │ NO          │         0 │ NA                         │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                         │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0                          │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02400006130
+Coordinates    : 17.388445175370336_78.33994317036135
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ HMDA             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ NORTHSTAR ALLURA │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 09/06/2022       │
+│ Proposed Date of Completion                                                                        │ 09/06/2028       │
+│ Revised Proposed Date of Completion                                                                │ 09/06/2028       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────────────────────╮
+│ Field                            │ Value                                      │
+├──────────────────────────────────┼────────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 8-2-293/82/A/1057/F1               │
+│ Building Name                    │ NORTHSTAR HOMES AND SPACES PRIVATE LIMITED │
+│ Street Name                      │ ROAD NO 45                                 │
+│ Locality                         │ JUBILEE HILLS                              │
+│ Land mark                        │ ABOVE SBI BANK                             │
+│ State                            │ Telangana                                  │
+│ District                         │ Hyderabad                                  │
+│ Mandal                           │ KHAIRTABAD                                 │
+│ Village/City/Town                │                                            │
+│ Pin Code                         │ 500033                                     │
+╰──────────────────────────────────┴────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 136,137,138,139        │
+│ Plot No./House No.                                                  │                        │
+│ Total Area(In sqmts)                                                │ 25495.2                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 172.43                 │
+│ Net Area(In sqmts)                                                  │ 25322.77               │
+│ Total Building Units (as per approved plan)                         │ 54                     │
+│ Proposed Building Units(as per agreement)                           │ 54                     │
+│ Boundaries East                                                     │ KOKAPET VILLAGE ROAD   │
+│ Boundaries West                                                     │ SURVEY NO 137 AND NALA │
+│ Boundaries North                                                    │ SURVEY NO 136          │
+│ Boundaries South                                                    │ NALA                   │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  752.51 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │        50 │           │
+│ Water Supply :                                          │ YES         │        30 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │           │
+│ Storm Water Drains :                                    │ YES         │        20 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        20 │           │
+│ Street Lighting :                                       │ YES         │        50 │           │
+│ Community Buildings :                                   │ YES         │        20 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        30 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        30 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        30 │           │
+│ Energy management :                                     │ YES         │        50 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        40 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        60 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │        50 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

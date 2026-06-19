@@ -1,0 +1,94 @@
+Application No : P02200003861
+Coordinates    : 17.440192_78.634837
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ HMDA        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ ACE AMURA   │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 08/10/2021  │
+│ Proposed Date of Completion                                                                        │ 07/12/2026  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 505                     │
+│ Building Name                    │ ACE KRISHNA PRIME       │
+│ Street Name                      │ ROAD NO :01, LAXMINAGAR │
+│ Locality                         │ KOTHAPET                │
+│ Land mark                        │ OMNI HOSPITAL,KOTHAPET  │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Saroornagar             │
+│ Village/City/Town                │ Laxminagar              │
+│ Pin Code                         │ 500035                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 39 PART 40 PART        │
+│ Plot No./House No.                                                  │                        │
+│ Total Area(In sqmts)                                                │ 7398.89                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 159.15                 │
+│ Net Area(In sqmts)                                                  │ 7239.74                │
+│ Total Building Units (as per approved plan)                         │ 1                      │
+│ Proposed Building Units(as per agreement)                           │ 1                      │
+│ Boundaries East                                                     │ LAND BELONGS TO ROHINI │
+│ Boundaries West                                                     │ SY NO 40 PART          │
+│ Boundaries North                                                    │ 40 FEET WIDE ROAD      │
+│ Boundaries South                                                    │ SY NO 39 PART 40 PART  │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2047.29 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths                  :           │ YES         │       100 │ FIRE TENDER PATH │
+│ Water Supply :                                          │ YES         │       100 │ BORE             │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ STP              │
+│ Storm Water Drains :                                    │ YES         │       100 │ 0                │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ 0                │
+│ Street Lighting :                                       │ YES         │       100 │ 0                │
+│ Community Buildings :                                   │ YES         │       100 │ 0                │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ 0                │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ 0                │
+│ Energy management :                                     │ YES         │       100 │ 0                │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ 0                │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ METERS ONLY      │
+│ Aggregate area of recreational Open Space :             │ YES         │       100 │ 0                │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02200010326
+Coordinates    : 17.40123070474898_78.6702960006739
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────────────╮
+│ Field                                                                                              │ Value                          │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                           │
+│ Plan Approval Number                                                                               │ 049773/GHT/R1/U6/HMDA/02102021 │
+│ Project Name                                                                                       │ GREEN HEIGHTS                  │
+│ Project Status                                                                                     │ On-Going Project               │
+│ Approved Date                                                                                      │ 19/10/2023                     │
+│ Proposed Date of Completion                                                                        │ 19/10/2026                     │
+│ Revised Proposed Date of Completion                                                                │ 19/10/2026                     │
+│ Litigations related to the project ?                                                               │ No                             │
+│ Project Type                                                                                       │ Residential                    │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                             │
+│ Is the project an MSB or a High-Rise?                                                              │                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 4          │
+│ Building Name                    │ SAI NAGAR          │
+│ Street Name                      │ CHOWDARIGUDA       │
+│ Locality                         │ GHATKESAR          │
+│ Land mark                        │ CHOWDARIGUDA       │
+│ State                            │ Telangana          │
+│ District                         │ Medchal-Malkajgiri │
+│ Mandal                           │ Ghatkesar          │
+│ Village/City/Town                │ Chowdariguda       │
+│ Pin Code                         │ 501218             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 504/A, 504/AA   │
+│ Plot No./House No.                                                  │                 │
+│ Total Area(In sqmts)                                                │ 3921            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 33.44           │
+│ Net Area(In sqmts)                                                  │ 3887.56         │
+│ Total Building Units (as per approved plan)                         │ 1               │
+│ Proposed Building Units(as per agreement)                           │ 1               │
+│ Boundaries East                                                     │ NALA            │
+│ Boundaries West                                                     │ ROAD            │
+│ Boundaries North                                                    │ NEIGHBOURS LAND │
+│ Boundaries South                                                    │ NEIGHBOURS LAND │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │   856.2 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Water Supply :                                          │ YES         │        60 │ UNDER CONSTRUCTION │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        60 │ UNDER CONSTRUCTION │
+│ Storm Water Drains :                                    │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Street Lighting :                                       │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Community Buildings :                                   │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Solid Waste Management And Disposal :                   │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Energy management :                                     │ YES         │        75 │ UNDER CONSTRUCTION │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                 │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        70 │ UNDER CONSTRUCTION │
+│ Aggregate area of recreational Open Space :             │ YES         │        70 │                    │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details

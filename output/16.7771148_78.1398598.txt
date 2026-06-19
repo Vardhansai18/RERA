@@ -1,0 +1,95 @@
+Application No : P01400008365
+Coordinates    : 16.7771148_78.1398598
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────╮
+│ Field                                                                                              │ Value              │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│ Authority Name                                                                                     │ DTCP               │
+│ Plan Approval Number                                                                               │                    │
+│ Project Name                                                                                       │ LAKEVIEW RESIDENCY │
+│ Project Status                                                                                     │ New Project        │
+│ Approved Date                                                                                      │ 15/03/2022         │
+│ Proposed Date of Completion                                                                        │ 15/03/2028         │
+│ Litigations related to the project ?                                                               │ No                 │
+│ Project Type                                                                                       │ Residential        │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                │
+│ Is the project an MSB or a High-Rise?                                                              │                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2-22-2/63/406, Flat No 406 │
+│ Building Name                    │ Vignan Towers              │
+│ Street Name                      │ AS Raju Nagar              │
+│ Locality                         │ Kukatpally                 │
+│ Land mark                        │ Kukatpally                 │
+│ State                            │ Telangana                  │
+│ District                         │ Medchal-Malkajgiri         │
+│ Mandal                           │ Kukatpally                 │
+│ Village/City/Town                │ Kukatpally                 │
+│ Pin Code                         │ 500072                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                               │ Value                │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Sy.No/TS No.                                                        │ 249/A,253/A,254/AA   │
+│ Plot No./House No.                                                  │ 12,13,14,15,16,17,18 │
+│ Total Area(In sqmts)                                                │ 1339.60              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 5.50                 │
+│ Net Area(In sqmts)                                                  │ 1334.10              │
+│ Total Building Units (as per approved plan)                         │ 1                    │
+│ Proposed Building Units(as per agreement)                           │ 1                    │
+│ Boundaries East                                                     │ 33 FEET WIDE ROAD    │
+│ Boundaries West                                                     │ 33 FEET WIDE ROAD    │
+│ Boundaries North                                                    │ OTHERS LAND          │
+│ Boundaries South                                                    │ 40 FEET WIDE ROAD    │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  300.83 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA               │
+│ Water Supply :                                          │ YES         │        50 │ Bore             │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Work Not Started │
+│ Storm Water Drains :                                    │ YES         │         0 │ Work Not Started │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Work Not Started │
+│ Street Lighting :                                       │ NO          │         0 │ NA               │
+│ Community Buildings :                                   │ NO          │         0 │ NA               │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA               │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA               │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Work Not Started │
+│ Energy management :                                     │ NO          │         0 │ NA               │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA               │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Work Not Started │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA               │
+│ :                                                       │ YES         │         0 │ Work Not Started │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

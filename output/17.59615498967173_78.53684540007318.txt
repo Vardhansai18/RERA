@@ -1,0 +1,111 @@
+Application No : P02200008382
+Coordinates    : 17.59615498967173_78.53684540007318
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ MYPI FARMS          │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 13/03/2024          │
+│ Proposed Date of Completion                                                                        │ 13/03/2027          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ VILLA NO 25                 │
+│ Building Name                    │ MYPI VILLAS CONSTRUCTIONS   │
+│ Street Name                      │ NH 44                       │
+│ Locality                         │ GUNDLAPOCHAMPALLY VILLAGE   │
+│ Land mark                        │ GUNDLA POCHAM PALLY VILLAGE │
+│ State                            │ Telangana                   │
+│ District                         │ Medchal-Malkajgiri          │
+│ Mandal                           │ Medchal                     │
+│ Village/City/Town                │ Gundlapochampally           │
+│ Pin Code                         │ 500014                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 489/EE,500/E                                │
+│ Plot No./House No.                                                  │ PUDOOR VILLAGE                              │
+│ Total Area(In sqmts)                                                │ 24300.73                                    │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 4057.87                                     │
+│ Net Area(In sqmts)                                                  │ 20242.86                                    │
+│ Total Building Units (as per approved plan)                         │                                             │
+│ Proposed Building Units(as per agreement)                           │                                             │
+│ Boundaries East                                                     │ 66 FEET WIDE ROAD LEADINGS TO DEVERA YAMJAL │
+│ Boundaries West                                                     │ AGRL LAND BELONGS TO Y YADAMMA              │
+│ Boundaries North                                                    │ AGRL LAND BELONGS TO Y VENKATESHAM REDDY    │
+│ Boundaries South                                                    │ AGRL LAND BELONGS TO P UDAYASHREE           │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2540.13 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         0 │ 0         │
+│ Water Supply :                                          │ YES         │         0 │ 0         │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ 0         │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0         │
+│ Street Lighting :                                       │ YES         │         0 │ 0         │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ 0         │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ 0         │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 0         │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬─────────────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers            │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼─────────────────────────┤
+│                         20 │                   182.27 │                                         0 │ No                                                                            │                         │
+│                         14 │                   180.6  │                                         0 │ No                                                                            │                         │
+│                          6 │                   182.27 │                                         0 │ Yes                                                                           │ 1,2,3,4,5,6             │
+│                          1 │                   744.15 │                                         0 │ No                                                                            │                         │
+│                          3 │                   710.7  │                                         0 │ No                                                                            │                         │
+│                          1 │                   751.67 │                                         0 │ No                                                                            │                         │
+│                          1 │                   737.46 │                                         0 │ No                                                                            │                         │
+│                          1 │                   194.82 │                                         0 │ No                                                                            │                         │
+│                          1 │                   729.94 │                                         0 │ No                                                                            │                         │
+│                          1 │                   838.63 │                                         0 │ No                                                                            │                         │
+│                          8 │                   180.6  │                                         0 │ Yes                                                                           │ 36,37,38,39,40,41,42,49 │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴─────────────────────────╯

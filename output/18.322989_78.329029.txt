@@ -1,0 +1,94 @@
+Application No : P00200006685
+Coordinates    : 18.322989_78.329029
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ DTCP                 │
+│ Plan Approval Number                                                                               │ 0019/BP/3071/2022    │
+│ Project Name                                                                                       │ SRUTHI CONSTRUCTIONS │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 20/06/2022           │
+│ Proposed Date of Completion                                                                        │ 20/06/2025           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────╮
+│ Field                            │ Value           │
+├──────────────────────────────────┼─────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1-2             │
+│ Building Name                    │ GUDEM VILLAGE   │
+│ Street Name                      │ GUDEM VILLAGE   │
+│ Locality                         │ GUDEM VILLAGE   │
+│ Land mark                        │ NEAR SHIVALAYAM │
+│ State                            │ Telangana       │
+│ District                         │ Kamareddy       │
+│ Mandal                           │ Kamareddy       │
+│ Village/City/Town                │ Gudem           │
+│ Pin Code                         │ 503111          │
+╰──────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                               │ Value                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Sy.No/TS No.                                                        │ 770,77/A,776,776/A     │
+│ Plot No./House No.                                                  │ OPEN PLOT              │
+│ Total Area(In sqmts)                                                │ 536.40                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0.00                   │
+│ Net Area(In sqmts)                                                  │ 536.40                 │
+│ Total Building Units (as per approved plan)                         │ 1                      │
+│ Proposed Building Units(as per agreement)                           │ 1                      │
+│ Boundaries East                                                     │ BUILDING OF RAMESH     │
+│ Boundaries West                                                     │ PLOT OF NEIGHBOURS     │
+│ Boundaries North                                                    │ 50FEET WIDE ROAD       │
+│ Boundaries South                                                    │ BUILDING OF NEIGHBOURS │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  146.18 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                  │
+│ Water Supply :                                          │ YES         │        60 │ Partially Completed │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Not Yet Started     │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                  │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Not Yet Started     │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        10 │ Partially Completed │
+│ Energy management :                                     │ YES         │         0 │ Not Yet Started     │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        20 │ Partially Completed │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

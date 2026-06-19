@@ -1,0 +1,95 @@
+Application No : P02800010470
+Coordinates    : 18.849554558033805_78.60832090590203
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ 0001/METP/SWBP/2025 │
+│ Project Name                                                                                       │ DWARAKA RESIDENCY   │
+│ Project Status                                                                                     │ On-Going Project    │
+│ Approved Date                                                                                      │ 12/08/2025          │
+│ Proposed Date of Completion                                                                        │ 12/08/2028          │
+│ Revised Proposed Date of Completion                                                                │ 12/08/2028          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Residential         │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │ No                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────╮
+│ Field                            │ Value                                 │
+├──────────────────────────────────┼───────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ H NO 1-101/1/B/A/1                    │
+│ Building Name                    │ VENKATESHWARA BUILDERS AND DEVELOPERS │
+│ Street Name                      │ VENKATRAOPET                          │
+│ Locality                         │ VENKATRAOPET                          │
+│ Land mark                        │ VENKATRAOPET                          │
+│ State                            │ Telangana                             │
+│ District                         │ Jagithyal                             │
+│ Mandal                           │ Metpally                              │
+│ Village/City/Town                │                                       │
+│ Pin Code                         │ 505325                                │
+╰──────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────╮
+│ Field                                                               │ Value                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO. 310/E                                │
+│ Plot No./House No.                                                  │                                             │
+│ Total Area(In sqmts)                                                │ 2366.51                                     │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                           │
+│ Net Area(In sqmts)                                                  │ 2366.51                                     │
+│ Total Building Units (as per approved plan)                         │ 1                                           │
+│ Proposed Building Units(as per agreement)                           │ 1                                           │
+│ Boundaries East                                                     │ OPEN LAND OF ERRAIAH                        │
+│ Boundaries West                                                     │ COMPOUND WALL OF SHIVAJI BEEDI COMPANY      │
+│ Boundaries North                                                    │ OPEN LAND OF JANGAM GANGARAM                │
+│ Boundaries South                                                    │ N H 63 MAIN ROAD AND OPEN LAND OF B LALITHA │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  600.87 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                     │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                          │
+│ Water Supply :                                          │ YES         │         0 │ BORE AND LOCAL MUNICIPALITY │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ UNDER GROUND SEWERAGE       │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                          │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOT LOT                     │
+│ Street Lighting :                                       │ NO          │         0 │ NA                          │
+│ Community Buildings :                                   │ NO          │         0 │ NA                          │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                          │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                          │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RWH PITS                    │
+│ Energy management :                                     │ NO          │         0 │ NA                          │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                          │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TRANSFORMER TGNPDCL         │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                          │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────────────╯
+
+[!] Section not found: Plot Details

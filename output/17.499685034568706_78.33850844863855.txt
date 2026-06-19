@@ -1,0 +1,95 @@
+Application No : P02400000882
+Coordinates    : 17.499685034568706_78.33850844863855
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────────────╮
+│ Field                                                                                              │ Value                       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                        │
+│ Plan Approval Number                                                                               │                             │
+│ Project Name                                                                                       │ SRI SAI BHUVANS SAI ROSHINI │
+│ Project Status                                                                                     │ On-Going Project            │
+│ Approved Date                                                                                      │ 04/03/2018                  │
+│ Proposed Date of Completion                                                                        │ 04/03/2024                  │
+│ Revised Proposed Date of Completion                                                                │ 04/03/2024                  │
+│ Litigations related to the project ?                                                               │ No                          │
+│ Project Type                                                                                       │ Residential                 │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                          │
+│ Is the project an MSB or a High-Rise?                                                              │                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────╮
+│ Field                            │ Value                   │
+├──────────────────────────────────┼─────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ SHOP NO 3&4             │
+│ Building Name                    │ VIJAYAKRISHNA RESIDENCY │
+│ Street Name                      │ ST ANNA'S SCHOOL ROAD   │
+│ Locality                         │ MADINAGUDA              │
+│ Land mark                        │ NEAR SBI BANK           │
+│ State                            │ Telangana               │
+│ District                         │ Ranga Reddy             │
+│ Mandal                           │ Serilingampally         │
+│ Village/City/Town                │ Madina Guda             │
+│ Pin Code                         │ 500049                  │
+╰──────────────────────────────────┴─────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────╮
+│ Field                                                               │ Value          │
+├─────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Sy.No/TS No.                                                        │ 150            │
+│ Plot No./House No.                                                  │ 562/1,563,564  │
+│ Total Area(In sqmts)                                                │ 612            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 00             │
+│ Net Area(In sqmts)                                                  │ 612.00         │
+│ Total Building Units (as per approved plan)                         │ 1              │
+│ Proposed Building Units(as per agreement)                           │ 1              │
+│ Boundaries East                                                     │ PLOT NO 222    │
+│ Boundaries West                                                     │ 10 M WIDE ROAD │
+│ Boundaries North                                                    │ PLOT NO 562    │
+│ Boundaries South                                                    │ 10 M WIDE ROAD │
+╰─────────────────────────────────────────────────────────────────────┴────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │     160 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details             │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                  │
+│ Water Supply :                                          │ YES         │        50 │ YET TO BE PROCESSED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        50 │ YET TO BE PROCESSED │
+│ Storm Water Drains :                                    │ YES         │        50 │ YET TO BE PROCESSED │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        50 │ YET TO BE PROCESSED │
+│ Street Lighting :                                       │ NO          │         0 │ NA                  │
+│ Community Buildings :                                   │ NO          │         0 │ NA                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                  │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                  │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        50 │ YET TO BE PROCESSED │
+│ Energy management :                                     │ NO          │         0 │ NA                  │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                  │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        30 │                     │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                  │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────────╯
+
+[!] Section not found: Plot Details

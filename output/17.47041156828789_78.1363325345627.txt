@@ -1,0 +1,116 @@
+Application No : P02400004305
+Coordinates    : 17.47041156828789_78.1363325345627
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ HMDA                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ SPM PURPLE LEAF     │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 25/10/2021          │
+│ Proposed Date of Completion                                                                        │ 25/10/2023          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 1038                 │
+│ Building Name                    │ TEJA RESICENCY       │
+│ Street Name                      │ 6                    │
+│ Locality                         │ KONDAPUR             │
+│ Land mark                        │ SRIRAM NAGAR B-BLOCK │
+│ State                            │ Telangana            │
+│ District                         │ Ranga Reddy          │
+│ Mandal                           │ Serilingampally      │
+│ Village/City/Town                │ Kondapur             │
+│ Pin Code                         │ 500084               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 306/2           │
+│ Plot No./House No.                                                  │ 306/2           │
+│ Total Area(In sqmts)                                                │ 4047.68         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 337.29          │
+│ Net Area(In sqmts)                                                  │ 3710.39         │
+│ Total Building Units (as per approved plan)                         │                 │
+│ Proposed Building Units(as per agreement)                           │                 │
+│ Boundaries East                                                     │ NEIGHBOURS LAND │
+│ Boundaries West                                                     │ NEIGHBOURS LAND │
+│ Boundaries North                                                    │ NEIGHBOURS LAND │
+│ Boundaries South                                                    │ KONDAKAL ROAD   │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  401.32 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths    :                         │ YES         │        10 │           │
+│ Water Supply :                                          │ YES         │        10 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        30 │           │
+│ Storm Water Drains :                                    │ YES         │        10 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        10 │           │
+│ Street Lighting :                                       │ YES         │        20 │           │
+│ Community Buildings :                                   │ NO          │         0 │ NA        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        20 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        20 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        20 │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        20 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │        10 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                   130.43 │                                         0 │ No                                                                            │                │
+│                          2 │                   133.78 │                                         0 │ No                                                                            │                │
+│                          3 │                   133.78 │                                         0 │ No                                                                            │                │
+│                          4 │                   133.78 │                                         0 │ Yes                                                                           │              4 │
+│                          5 │                   133.78 │                                         0 │ Yes                                                                           │              5 │
+│                          6 │                   133.78 │                                         0 │ Yes                                                                           │              6 │
+│                          7 │                   154.68 │                                         0 │ No                                                                            │                │
+│                          8 │                   151.33 │                                         0 │ No                                                                            │                │
+│                          9 │                   137.12 │                                         0 │ No                                                                            │                │
+│                         10 │                   137.96 │                                         0 │ No                                                                            │                │
+│                         11 │                   137.96 │                                         0 │ No                                                                            │                │
+│                         12 │                   137.96 │                                         0 │ No                                                                            │                │
+│                         13 │                   137.96 │                                         0 │ No                                                                            │                │
+│                         14 │                   137.96 │                                         0 │ No                                                                            │                │
+│                         15 │                   137.12 │                                         0 │ No                                                                            │                │
+│                         16 │                   135.45 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

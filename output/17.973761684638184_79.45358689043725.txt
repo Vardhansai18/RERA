@@ -1,0 +1,118 @@
+Application No : P00300007573
+Coordinates    : 17.973761684638184_79.45358689043725
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │                     │
+│ Project Name                                                                                       │ GREEN HOMES         │
+│ Project Status                                                                                     │ On-Going Project    │
+│ Approved Date                                                                                      │ 19/07/2022          │
+│ Proposed Date of Completion                                                                        │ 18/07/2024          │
+│ Revised Proposed Date of Completion                                                                │ 18/07/2024          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                 │
+│ Is the project an MSB or a High-Rise?                                                              │                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 4-9-82/1             │
+│ Building Name                    │ NA                   │
+│ Street Name                      │ STREET No. 1         │
+│ Locality                         │ HMT NAGAR, HABSIGUDA │
+│ Land mark                        │ UPPAL                │
+│ State                            │ Telangana            │
+│ District                         │ Medchal-Malkajgiri   │
+│ Mandal                           │ Uppal                │
+│ Village/City/Town                │ Nacharam             │
+│ Pin Code                         │ 500076               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────╮
+│ Field                                                               │ Value                                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 1904/C/1 AND 1906/B                           │
+│ Plot No./House No.                                                  │ NA                                            │
+│ Total Area(In sqmts)                                                │ 11937.83                                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1434.36                                       │
+│ Net Area(In sqmts)                                                  │ 10503.47                                      │
+│ Total Building Units (as per approved plan)                         │                                               │
+│ Proposed Building Units(as per agreement)                           │                                               │
+│ Boundaries East                                                     │ AGRICULTURE LAND OF SATYAPAL REDDY AND NH 163 │
+│ Boundaries West                                                     │ AGRICULTURE LAND OF VANGA RAMESH              │
+│ Boundaries North                                                    │ LAND OF DONTHULA SAMMAIAH                     │
+│ Boundaries South                                                    │ ELUKURTHY ROAD                                │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  945.78 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details       │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         8 │ UNDER PROCESS │
+│ Water Supply :                                          │ YES         │         0 │ WILL DO       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ WILL DO       │
+│ Storm Water Drains :                                    │ YES         │         0 │ WILL DO       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ WILL DO       │
+│ Street Lighting :                                       │ YES         │         0 │ WILL DO       │
+│ Community Buildings :                                   │ NO          │         0 │ NA            │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA            │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA            │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ WILL DO       │
+│ Energy management :                                     │ NO          │         0 │ NA            │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA            │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │               │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │   Plot Numbers │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                         16 │                   160.94 │                                         0 │ No                                                                            │                │
+│                          1 │                   368.72 │                                         0 │ No                                                                            │                │
+│                          1 │                   145.52 │                                         0 │ No                                                                            │                │
+│                          1 │                   186.3  │                                         0 │ No                                                                            │                │
+│                          1 │                   186.97 │                                         0 │ No                                                                            │                │
+│                          1 │                   187.53 │                                         0 │ No                                                                            │                │
+│                          1 │                   146.11 │                                         0 │ No                                                                            │                │
+│                          1 │                   158.05 │                                         0 │ No                                                                            │                │
+│                          1 │                   265.88 │                                         0 │ No                                                                            │                │
+│                          1 │                   199.08 │                                         0 │ No                                                                            │                │
+│                          1 │                   163.6  │                                         0 │ No                                                                            │                │
+│                          1 │                   169.79 │                                         0 │ Yes                                                                           │             27 │
+│                          1 │                   181.52 │                                         0 │ Yes                                                                           │             28 │
+│                          1 │                   192.77 │                                         0 │ Yes                                                                           │             29 │
+│                          1 │                   204.35 │                                         0 │ Yes                                                                           │             30 │
+│                          1 │                   195.89 │                                         0 │ Yes                                                                           │             31 │
+│                          1 │                   370.81 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

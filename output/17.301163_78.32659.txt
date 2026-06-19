@@ -1,0 +1,94 @@
+Application No : P02200001040
+Coordinates    : 17.301163_78.32659
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                                         │
+│ Plan Approval Number                                                                               │ 1/C28/06466/2019                             │
+│ Project Name                                                                                       │ OMSREE SIGNET                                │
+│ Project Status                                                                                     │ New Project                                  │
+│ Approved Date                                                                                      │ 24/04/2019                                   │
+│ Proposed Date of Completion                                                                        │ 01/05/2023                                   │
+│ Litigations related to the project ?                                                               │ No                                           │
+│ Project Type                                                                                       │ Mixed Development (Residential & Commercial) │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                                           │
+│ Is the project an MSB or a High-Rise?                                                              │                                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────╮
+│ Field                            │ Value                  │
+├──────────────────────────────────┼────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 5 8 40                 │
+│ Building Name                    │ RAINBOW FARMS          │
+│ Street Name                      │ GENERAL ROADS          │
+│ Locality                         │ YAPRAL                 │
+│ Land mark                        │ BESIDE VALERIEN SCHOOL │
+│ State                            │ Telangana              │
+│ District                         │ Medchal-Malkajgiri     │
+│ Mandal                           │ Alwal                  │
+│ Village/City/Town                │ Yapral                 │
+│ Pin Code                         │ 500087                 │
+╰──────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────╮
+│ Field                                                               │ Value             │
+├─────────────────────────────────────────────────────────────────────┼───────────────────┤
+│ Sy.No/TS No.                                                        │ 202(P) & 203(P)   │
+│ Plot No./House No.                                                  │ 202/A/1 & 203/A/2 │
+│ Total Area(In sqmts)                                                │ 32703.97          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 203.13            │
+│ Net Area(In sqmts)                                                  │ 32500.84          │
+│ Total Building Units (as per approved plan)                         │ 4                 │
+│ Proposed Building Units(as per agreement)                           │ 4                 │
+│ Boundaries East                                                     │ ADJUNCT PLOT      │
+│ Boundaries West                                                     │ ADJUNCT PLOT      │
+│ Boundaries North                                                    │ ROAD              │
+│ Boundaries South                                                    │ ADJUNCT PLOT      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 10577.3 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths         :                    │ YES         │        74 │ WIP       │
+│ Water Supply :                                          │ YES         │        74 │ WIP       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ NO          │         0 │ NA        │
+│ Storm Water Drains :                                    │ YES         │        74 │ WIP       │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        74 │ WIP       │
+│ Street Lighting :                                       │ YES         │        74 │ WIP       │
+│ Community Buildings :                                   │ YES         │        74 │ WIP       │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        74 │ WIP       │
+│ Energy management :                                     │ YES         │        74 │ WIP       │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        74 │ WIP       │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        74 │ WIP       │
+│ Aggregate area of recreational Open Space :             │ YES         │        74 │ WIP       │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,95 @@
+Application No : P02500003725
+Coordinates    : 17.426405_78.4165392
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ GHMC             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ Mantri A         │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │ 30/09/2021       │
+│ Proposed Date of Completion                                                                        │ 30/09/2023       │
+│ Revised Proposed Date of Completion                                                                │ 30/09/2023       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No               │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────╮
+│ Field                            │ Value                    │
+├──────────────────────────────────┼──────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 8-2-293/82/A/CC          │
+│ Building Name                    │ Mantri A                 │
+│ Street Name                      │ Raod No 1                │
+│ Locality                         │ Jubilee Hills            │
+│ Land mark                        │ Jubilee hills check post │
+│ State                            │ Telangana                │
+│ District                         │ Hyderabad                │
+│ Mandal                           │ Shaikpet                 │
+│ Village/City/Town                │ VENKATGIRI I             │
+│ Pin Code                         │ 500033                   │
+╰──────────────────────────────────┴──────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────╮
+│ Field                                                               │ Value                         │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 8-2-293/82/A/CC               │
+│ Plot No./House No.                                                  │ 8-2-293/82/A/CC               │
+│ Total Area(In sqmts)                                                │ 23665                         │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                             │
+│ Net Area(In sqmts)                                                  │ 23665.00                      │
+│ Total Building Units (as per approved plan)                         │ 8                             │
+│ Proposed Building Units(as per agreement)                           │ 8                             │
+│ Boundaries East                                                     │ Road No - 2 Banjara Hills     │
+│ Boundaries West                                                     │ Road No - 1 Bangara Hills     │
+│ Boundaries North                                                    │ Jubilee hills check post road │
+│ Boundaries South                                                    │ KBR Park                      │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │    2355 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details          │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────┤
+│ Internal Roads & Footpaths       :                      │ YES         │         0 │ Yet to Start     │
+│ Water Supply :                                          │ YES         │         0 │ Yet to Start     │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        10 │ Work in Progress │
+│ Storm Water Drains :                                    │ YES         │        10 │ Work in Progress │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to Start     │
+│ Street Lighting :                                       │ YES         │         0 │ Yet to Start     │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to Start     │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        10 │ Work in Progress │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to Start     │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to Start     │
+│ Energy management :                                     │ YES         │         0 │ Yet to Start     │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to Start     │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to Start     │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to Start     │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────╯
+
+[!] Section not found: Plot Details

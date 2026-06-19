@@ -1,0 +1,94 @@
+Application No : P01100010708
+Coordinates    : 17.479402_78.248383
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────╮
+│ Field                                                                                              │ Value                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                             │
+│ Plan Approval Number                                                                               │ 013120/HMDA/03846/SWBP/SKP2/2026 │
+│ Project Name                                                                                       │ Prestige Golden Grove            │
+│ Project Status                                                                                     │ New Project                      │
+│ Approved Date                                                                                      │ 28/03/2026                       │
+│ Proposed Date of Completion                                                                        │ 28/03/2031                       │
+│ Litigations related to the project ?                                                               │ No                               │
+│ Project Type                                                                                       │ Residential                      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                              │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────────────────╮
+│ Field                            │ Value                                     │
+├──────────────────────────────────┼───────────────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 19th Floor Sy No 332 & 333 Sky One Wing A │
+│ Building Name                    │ Prestige Sky Tech                         │
+│ Street Name                      │ ISB Main Road                             │
+│ Locality                         │ Financial District                        │
+│ Land mark                        │ ISB Main Road                             │
+│ State                            │ Telangana                                 │
+│ District                         │ Ranga Reddy                               │
+│ Mandal                           │ Gandipet                                  │
+│ Village/City/Town                │ Puppalaguda                               │
+│ Pin Code                         │ 500031                                    │
+╰──────────────────────────────────┴───────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                       │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 80/P, 82/P, 83/P, 84/P, 88/P, 90, 91, 92, 93, 94/P, 95/P, 96/P, 97/P & 98/P │
+│ Plot No./House No.                                                  │                                                                             │
+│ Total Area(In sqmts)                                                │ 114012.97                                                                   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 5465.91                                                                     │
+│ Net Area(In sqmts)                                                  │ 108547.06                                                                   │
+│ Total Building Units (as per approved plan)                         │ 12                                                                          │
+│ Proposed Building Units(as per agreement)                           │ 12                                                                          │
+│ Boundaries East                                                     │ Open Land                                                                   │
+│ Boundaries West                                                     │ Road                                                                        │
+│ Boundaries North                                                    │ Open Land                                                                   │
+│ Boundaries South                                                    │ Road                                                                        │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  146480 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │           │           │
+│ Water Supply :                                          │ YES         │           │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │           │           │
+│ Storm Water Drains :                                    │ YES         │           │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │           │           │
+│ Street Lighting :                                       │ YES         │           │           │
+│ Community Buildings :                                   │ YES         │           │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │           │           │
+│ Solid Waste Management And Disposal :                   │ YES         │           │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │           │           │
+│ Energy management :                                     │ NO          │         0 │ NA        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │           │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │           │           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

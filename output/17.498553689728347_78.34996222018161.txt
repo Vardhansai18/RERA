@@ -1,0 +1,95 @@
+Application No : P02400007166
+Coordinates    : 17.498553689728347_78.34996222018161
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ GHMC         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ LOTUS ASPIRA │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 23/02/2023   │
+│ Proposed Date of Completion                                                                        │ 30/03/2026   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Residential  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes          │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────╮
+│ Field                            │ Value              │
+├──────────────────────────────────┼────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ SURVEY NO 188      │
+│ Building Name                    │ LOTUS AVENUES      │
+│ Street Name                      │ ROAD NO 13         │
+│ Locality                         │ KRUSHI NAGAR       │
+│ Land mark                        │ NEAR AXIS BANK ATM │
+│ State                            │ Telangana          │
+│ District                         │ Ranga Reddy        │
+│ Mandal                           │ Serilingampally    │
+│ Village/City/Town                │ Madina Guda        │
+│ Pin Code                         │ 500049             │
+╰──────────────────────────────────┴────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                               │ Value                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Sy.No/TS No.                                                        │ 188                   │
+│ Plot No./House No.                                                  │ 329,330 AND OPEN PLOT │
+│ Total Area(In sqmts)                                                │ 4197.05               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 1541.8                │
+│ Net Area(In sqmts)                                                  │ 2655.25               │
+│ Total Building Units (as per approved plan)                         │ 1                     │
+│ Proposed Building Units(as per agreement)                           │ 1                     │
+│ Boundaries East                                                     │ TANK                  │
+│ Boundaries West                                                     │ NEIGHBOUR PLOT        │
+│ Boundaries North                                                    │ NEIGHBOUR PLOT        │
+│ Boundaries South                                                    │ SURVEY NO 187         │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  828.87 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │         1 │ YET TO START │
+│ Water Supply :                                          │ YES         │         1 │ YET TO START │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         1 │ YET TO START │
+│ Storm Water Drains :                                    │ YES         │         1 │ YET TO START │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         1 │ YET TO START │
+│ Street Lighting :                                       │ YES         │         1 │ YET TO START │
+│ Community Buildings :                                   │ NO          │         0 │ NA           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         1 │ YET TO START │
+│ Solid Waste Management And Disposal :                   │ YES         │         1 │ YET TO START │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         1 │ YET TO START │
+│ Energy management :                                     │ YES         │         1 │ YET TO START │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         1 │ YET TO START │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         1 │ YET TO START │
+│ Aggregate area of recreational Open Space :             │ YES         │         1 │ YET TO START │
+│ :                                                       │ YES         │           │              │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

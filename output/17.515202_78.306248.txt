@@ -1,0 +1,95 @@
+Application No : P01100000624
+Coordinates    : 17.515202_78.306248
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────╮
+│ Field                                                                                              │ Value                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│ Authority Name                                                                                     │ HMDA                 │
+│ Plan Approval Number                                                                               │ 014248/SKP/R1/U6/HMD │
+│ Project Name                                                                                       │ MAHA NANDI RESIDENCY │
+│ Project Status                                                                                     │ New Project          │
+│ Approved Date                                                                                      │ 20/11/2018           │
+│ Proposed Date of Completion                                                                        │ 20/11/2024           │
+│ Litigations related to the project ?                                                               │ No                   │
+│ Project Type                                                                                       │ Residential          │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                  │
+│ Is the project an MSB or a High-Rise?                                                              │                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────────╮
+│ Field                            │ Value                         │
+├──────────────────────────────────┼───────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ LIG 265                       │
+│ Building Name                    │ NA                            │
+│ Street Name                      │ SECOND ROAD DHANALAXMI CENTRE │
+│ Locality                         │ KPHB COLONY                   │
+│ Land mark                        │ DHNALAXMI CENTRE              │
+│ State                            │ Telangana                     │
+│ District                         │ Medchal-Malkajgiri            │
+│ Mandal                           │ Kukatpally                    │
+│ Village/City/Town                │                               │
+│ Pin Code                         │ 500018                        │
+╰──────────────────────────────────┴───────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────╮
+│ Field                                                               │ Value           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Sy.No/TS No.                                                        │ 671,672         │
+│ Plot No./House No.                                                  │ 430             │
+│ Total Area(In sqmts)                                                │ 689.34          │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0               │
+│ Net Area(In sqmts)                                                  │ 689.34          │
+│ Total Building Units (as per approved plan)                         │ 1               │
+│ Proposed Building Units(as per agreement)                           │ 1               │
+│ Boundaries East                                                     │ PLOT 432        │
+│ Boundaries West                                                     │ 9M ROAD         │
+│ Boundaries North                                                    │ PLOT 431        │
+│ Boundaries South                                                    │ NEIGHBOURS LAND │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  263.37 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────┤
+│ Internal Roads & Footpaths      :                       │ NO          │         0 │ NA                        │
+│ Water Supply :                                          │ YES         │         0 │ NOT STARTED               │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ TO BE STARTED             │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ GREEN STRIP               │
+│ Street Lighting :                                       │ NO          │         0 │ NA                        │
+│ Community Buildings :                                   │ NO          │         0 │ NA                        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RAIN WATER HARVESTING PIT │
+│ Energy management :                                     │ NO          │         0 │ NA                        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ ELECTRICAL ROOM           │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                        │
+│ :                                                       │ YES         │           │                           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────╯
+
+[!] Section not found: Plot Details

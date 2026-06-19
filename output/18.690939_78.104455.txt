@@ -1,0 +1,91 @@
+Application No : P03100007703
+Coordinates    : 18.690939_78.104455
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ DTCP                   │
+│ Plan Approval Number                                                                               │                        │
+│ Project Name                                                                                       │ SHREE BHOOMI RESIDENCY │
+│ Project Status                                                                                     │ New Project            │
+│ Approved Date                                                                                      │ 08/03/2023             │
+│ Proposed Date of Completion                                                                        │ 08/03/2026             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                     │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬──────────────────╮
+│ Field             │ Value            │
+├───────────────────┼──────────────────┤
+│ State             │ Telangana        │
+│ District          │ Nizamabad        │
+│ Mandal            │                  │
+│ Village/City/Town │                  │
+│ Street            │ JANMABHOOMI ROAD │
+│ Locality          │ SUBHASH NAGAR    │
+│ Pin Code          │ 503002           │
+╰───────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────╮
+│ Field                                                               │ Value                               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 78                                  │
+│ Plot No./House No.                                                  │ 6 AND 7                             │
+│ Total Area(In sqmts)                                                │ 509.08                              │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                   │
+│ Net Area(In sqmts)                                                  │ 509.08                              │
+│ Total Building Units (as per approved plan)                         │ 1                                   │
+│ Proposed Building Units(as per agreement)                           │ 1                                   │
+│ Boundaries East                                                     │ PLOT NO 5 OF CHALLA SAMBASHIVARAO   │
+│ Boundaries West                                                     │ OPEN PLACE OF K SRINIVAS AND OTHERS │
+│ Boundaries North                                                    │ PLOT NO 11 AND 12                   │
+│ Boundaries South                                                    │ 33FT WIDE ROAD                      │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  127.22 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA             │
+│ Water Supply :                                          │ YES         │         0 │ BORE INSTALLED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │                │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA             │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ 0              │
+│ Street Lighting :                                       │ NO          │         0 │ NA             │
+│ Community Buildings :                                   │ NO          │         0 │ NA             │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA             │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │                │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │                │
+│ Energy management :                                     │ NO          │         0 │ NA             │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA             │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │                │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA             │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

@@ -1,0 +1,96 @@
+Application No : P02400001817
+Coordinates    : 17.481222121405633_78.34400961622055
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────╮
+│ Field                                                                                              │ Value       │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────┤
+│ Authority Name                                                                                     │ GHMC        │
+│ Plan Approval Number                                                                               │             │
+│ Project Name                                                                                       │ TITANIA     │
+│ Project Status                                                                                     │ New Project │
+│ Approved Date                                                                                      │ 19/12/2019  │
+│ Proposed Date of Completion                                                                        │ 19/12/2025  │
+│ Litigations related to the project ?                                                               │ No          │
+│ Project Type                                                                                       │ Residential │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes         │
+│ Is the project an MSB or a High-Rise?                                                              │             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────╮
+│ Field                            │ Value                        │
+├──────────────────────────────────┼──────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 2A, Plot No. 83 & 84         │
+│ Building Name                    │ AVALON COURT                 │
+│ Street Name                      │ Masjid Banda, Camelot Layout │
+│ Locality                         │ Kondapur                     │
+│ Land mark                        │ Above ICICI Bank             │
+│ State                            │ Telangana                    │
+│ District                         │ Ranga Reddy                  │
+│ Mandal                           │ Serilingampally              │
+│ Village/City/Town                │ Kondapur                     │
+│ Pin Code                         │ 500084                       │
+╰──────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────╮
+│ Field                                                               │ Value                                   │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 218/11                                  │
+│ Plot No./House No.                                                  │ 0                                       │
+│ Total Area(In sqmts)                                                │ 19079.66                                │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                       │
+│ Net Area(In sqmts)                                                  │ 19079.66                                │
+│ Total Building Units (as per approved plan)                         │ 2                                       │
+│ Proposed Building Units(as per agreement)                           │ 2                                       │
+│ Boundaries East                                                     │ NEIGHBOURS LAND IN SY NO 218 BY II PART │
+│ Boundaries West                                                     │ NEIGHBOURS LAND IN SY NO 218 BY II PART │
+│ Boundaries North                                                    │ 60 FEET WIDE ROAD                       │
+│ Boundaries South                                                    │ NEIGHBOURS LAND IN SY NO 218 BY II      │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 7613.69 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details        │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────┤
+│ Green Strip/TOT LOT/Park             :                  │ YES         │       100 │ Workinprogress │
+│ Street Lighting :                                       │ YES         │       100 │ Workinprogress │
+│ Community Buildings :                                   │ YES         │       100 │ Completed      │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │       100 │ COMPLETED      │
+│ Solid Waste Management And Disposal :                   │ YES         │       100 │ COMPLETED      │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ COMPLETED      │
+│ Energy management :                                     │ YES         │       100 │ COMPLETED      │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │ Completed      │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Completed      │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA             │
+│ landscaping  and Tree Planting :                        │ YES         │       100 │ Workinprogress │
+│ Waterconservation Rainwater harvesting :                │ YES         │       100 │ Workinprogress │
+│ Internal Roads & Footpaths :                            │ YES         │       100 │ Completed      │
+│ Water Supply :                                          │ YES         │       100 │ Completed      │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ Completed      │
+│ Storm Water Drains :                                    │ YES         │       100 │ Completed      │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────╯
+
+[!] Section not found: Plot Details

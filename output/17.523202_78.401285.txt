@@ -1,0 +1,98 @@
+Application No : P02200000039
+Coordinates    : 17.523202_78.401285
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────────╮
+│ Field                                                                                              │ Value                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                   │
+│ Plan Approval Number                                                                               │ 2/15B/03892/2018       │
+│ Project Name                                                                                       │ SAI SHRADDHA RESIDENCY │
+│ Project Status                                                                                     │ On-Going Project       │
+│ Approved Date                                                                                      │ 05/03/2018             │
+│ Proposed Date of Completion                                                                        │ 25/09/2020             │
+│ Revised Proposed Date of Completion                                                                │ 25/09/2020             │
+│ Litigations related to the project ?                                                               │ No                     │
+│ Project Type                                                                                       │ Residential            │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                    │
+│ Is the project an MSB or a High-Rise?                                                              │                        │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────╮
+│ Field                            │ Value                │
+├──────────────────────────────────┼──────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ G-6                  │
+│ Building Name                    │ G-6                  │
+│ Street Name                      │ MADHURANAGAR         │
+│ Locality                         │ MADHURANAGAR         │
+│ Land mark                        │ NEAR VENGAL RAO PARK │
+│ State                            │ Telangana            │
+│ District                         │ Hyderabad            │
+│ Mandal                           │ KHAIRTABAD           │
+│ Village/City/Town                │ MADHURA NAGAR        │
+│ Pin Code                         │ 500038               │
+╰──────────────────────────────────┴──────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                               │ Value               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Sy.No/TS No.                                                        │ 307/A/5             │
+│ Plot No./House No.                                                  │ 264,265&266         │
+│ Total Area(In sqmts)                                                │ 668.9               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                   │
+│ Net Area(In sqmts)                                                  │ 1                   │
+│ Total Building Units (as per approved plan)                         │ 1                   │
+│ Proposed Building Units(as per agreement)                           │ 1                   │
+│ Boundaries East                                                     │ PLOT NOS 261 262 23 │
+│ Boundaries West                                                     │ 40 FT WIDE ROAD     │
+│ Boundaries North                                                    │ PLOT NO 267         │
+│ Boundaries South                                                    │ 40 FT WIDE ROAD     │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  157.91 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details              │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────────────┤
+│ Internal Roads & Footpaths       :                      │ NO          │         0 │ NA                   │
+│ Water Supply :                                          │ YES         │       100 │ 0                    │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │       100 │ 0                    │
+│ Storm Water Drains :                                    │ YES         │       100 │ 0                    │
+│ Green Strip/TOT LOT/Park :                              │ YES         │       100 │ 0                    │
+│ Street Lighting :                                       │ NO          │         0 │ NA                   │
+│ Community Buildings :                                   │ NO          │         0 │ NA                   │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                   │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                   │
+│ Water Conservation, Rain water Harvesting :             │ YES         │       100 │ 0                    │
+│ Energy management :                                     │ NO          │         0 │ NA                   │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                   │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │       100 │ Electricalpanelboard │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                   │
+│ GENERATOR BACKUP :                                      │ YES         │         0 │ 0                    │
+│ LIFT :                                                  │ YES         │         0 │ 0                    │
+│ INTERCOM PHONES :                                       │ YES         │         0 │ 0                    │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────────────╯
+
+[!] Section not found: Plot Details

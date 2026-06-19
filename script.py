@@ -98,25 +98,57 @@ def extract_table(panel) -> tuple[list[str], list[list[str]]]:
     return headers, rows
 
 
-def print_section(title: str, section_type: str, panel) -> None:
-    """Print a section as a formatted table."""
-    print(f"\n{'━' * 70}")
-    print(f"  {title.upper()}")
-    print(f"{'━' * 70}")
+def format_section(title: str, section_type: str, panel) -> str:
+    """Return a section as a formatted string (for writing to file)."""
+    lines = []
+    lines.append(f"\n{'━' * 70}")
+    lines.append(f"  {title.upper()}")
+    lines.append(f"{'━' * 70}")
 
     if section_type == "kv":
         pairs = extract_kv(panel)
         if pairs:
-            print(tabulate(pairs, headers=["Field", "Value"], tablefmt="rounded_outline"))
+            lines.append(tabulate(pairs, headers=["Field", "Value"], tablefmt="rounded_outline"))
         else:
-            print("  (no data found)")
+            lines.append("  (no data found)")
 
     elif section_type == "tbl":
         headers, rows = extract_table(panel)
         if rows:
-            print(tabulate(rows, headers=headers, tablefmt="rounded_outline"))
+            lines.append(tabulate(rows, headers=headers, tablefmt="rounded_outline"))
         else:
-            print("  (no records)")
+            lines.append("  (no records)")
+
+    return "\n".join(lines)
+
+
+def print_section(title: str, section_type: str, panel) -> None:
+    """Print a section as a formatted table."""
+    print(format_section(title, section_type, panel))
+
+
+def scrape_to_string(session: requests.Session, url: str) -> str:
+    """Fetch the PrintPreview page and return all targeted sections as a string."""
+    resp = session.get(url, timeout=30)
+    resp.raise_for_status()
+
+    if "An error occurred" in resp.text:
+        return "[!] Server returned an error — URL may have expired or session invalid.\n"
+
+    soup = BeautifulSoup(resp.text, "html.parser")
+    lines = []
+    lines.append(f"\n{'═' * 70}")
+    lines.append(f"  RERA PROJECT DATA")
+    lines.append(f"{'═' * 70}")
+
+    for display_title, heading_match, section_type in TARGET_SECTIONS:
+        panel = find_panel(soup, heading_match)
+        if panel:
+            lines.append(format_section(display_title, section_type, panel))
+        else:
+            lines.append(f"\n[!] Section not found: {display_title}")
+
+    return "\n".join(lines)
 
 
 def scrape_print_preview(session: requests.Session, url: str) -> None:

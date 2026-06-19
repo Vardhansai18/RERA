@@ -1,0 +1,94 @@
+Application No : P02400000996
+Coordinates    : 17.469519_78.302698
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────╮
+│ Field                                                                                              │ Value                     │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────┤
+│ Authority Name                                                                                     │ GHMC                      │
+│ Plan Approval Number                                                                               │ 1/C11/04254/2018          │
+│ Project Name                                                                                       │ AKRUTHI AARYA SREE BREEZE │
+│ Project Status                                                                                     │ New Project               │
+│ Approved Date                                                                                      │                           │
+│ Proposed Date of Completion                                                                        │ 10/03/2024                │
+│ Litigations related to the project ?                                                               │ No                        │
+│ Project Type                                                                                       │ Residential               │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                       │
+│ Is the project an MSB or a High-Rise?                                                              │                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────╮
+│ Field                            │ Value               │
+├──────────────────────────────────┼─────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ G3,B BLOCK          │
+│ Building Name                    │ VENKATA RAMANA APTS │
+│ Street Name                      │ acguards            │
+│ Locality                         │ ACGUARDS            │
+│ Land mark                        │ NEAR IT TOWERS      │
+│ State                            │ Telangana           │
+│ District                         │ Hyderabad           │
+│ Mandal                           │ ASIF NAGAR          │
+│ Village/City/Town                │ AC GUARDS (10-1)    │
+│ Pin Code                         │ 500004              │
+╰──────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────────╮
+│ Field                                                               │ Value                                                                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 302 to 310,320 to 322,324 to 361,363 to 365,384,385,387 to 391 and 399 │
+│ Plot No./House No.                                                  │ 55                                                                     │
+│ Total Area(In sqmts)                                                │ 1943.7                                                                 │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                                                      │
+│ Net Area(In sqmts)                                                  │ 1943.70                                                                │
+│ Total Building Units (as per approved plan)                         │ 1                                                                      │
+│ Proposed Building Units(as per agreement)                           │ 40                                                                     │
+│ Boundaries East                                                     │ 18 M ROAD                                                              │
+│ Boundaries West                                                     │ 9 M ROAD                                                               │
+│ Boundaries North                                                    │ 18 M ROAD                                                              │
+│ Boundaries South                                                    │ 1090 AND 1081                                                          │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  485.18 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details               │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────┤
+│ Internal Roads & Footpaths    :                         │ NO          │         0 │ NA                    │
+│ Water Supply :                                          │ YES         │         0 │ BOREWELL              │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ INTERNAL              │
+│ Storm Water Drains :                                    │ YES         │         0 │ INTERNAL              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ INTERNAL              │
+│ Street Lighting :                                       │ NO          │         0 │ NA                    │
+│ Community Buildings :                                   │ NO          │         0 │ NA                    │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                    │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                    │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ RAIN WATER HARVESTING │
+│ Energy management :                                     │ NO          │         0 │ NA                    │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ CELLAR                │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ METERS                │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ 5% TOT-LOT            │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────╯
+
+[!] Section not found: Plot Details

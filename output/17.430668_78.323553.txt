@@ -1,0 +1,94 @@
+Application No : P02400003566
+Coordinates    : 17.430668_78.323553
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────╮
+│ Field                                                                                              │ Value                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────┤
+│ Authority Name                                                                                     │ GHMC                  │
+│ Plan Approval Number                                                                               │ 1/C20/09240/2021      │
+│ Project Name                                                                                       │ JAYABHERI THE NIRVANA │
+│ Project Status                                                                                     │ New Project           │
+│ Approved Date                                                                                      │ 20/08/2021            │
+│ Proposed Date of Completion                                                                        │ 20/08/2027            │
+│ Litigations related to the project ?                                                               │ No                    │
+│ Project Type                                                                                       │ Residential           │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                   │
+│ Is the project an MSB or a High-Rise?                                                              │                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬────────────────────────────╮
+│ Field                            │ Value                      │
+├──────────────────────────────────┼────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ Plot No.1                  │
+│ Building Name                    │ Jayabheri Corporate Office │
+│ Street Name                      │ Jayabheri Enclave          │
+│ Locality                         │ Gachibowli                 │
+│ Land mark                        │ Adj. to Botanical Gardens  │
+│ State                            │ Telangana                  │
+│ District                         │ Ranga Reddy                │
+│ Mandal                           │                            │
+│ Village/City/Town                │                            │
+│ Pin Code                         │ 500032                     │
+╰──────────────────────────────────┴────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────────────────╮
+│ Field                                                               │ Value                           │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 62/P, 63/P,64/P,65/P, 72 & 73/P │
+│ Plot No./House No.                                                  │                                 │
+│ Total Area(In sqmts)                                                │ 29845.72                        │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 366.03                          │
+│ Net Area(In sqmts)                                                  │ 29479.69                        │
+│ Total Building Units (as per approved plan)                         │ 5                               │
+│ Proposed Building Units(as per agreement)                           │ 5                               │
+│ Boundaries East                                                     │ LAND OF JAYABHERI FOUR SEASONS  │
+│ Boundaries West                                                     │ PROPOSED 60 FEET ROAD           │
+│ Boundaries North                                                    │ LAND IN SY NO 71                │
+│ Boundaries South                                                    │ ROAD                            │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 14198.5 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────┤
+│ Internal Roads & Footpaths             :                │ YES         │        80 │           │
+│ Water Supply :                                          │ YES         │        85 │           │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        95 │           │
+│ Storm Water Drains :                                    │ YES         │        90 │           │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        70 │           │
+│ Street Lighting :                                       │ YES         │        85 │           │
+│ Community Buildings :                                   │ YES         │        75 │           │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        70 │           │
+│ Solid Waste Management And Disposal :                   │ YES         │        85 │           │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        90 │           │
+│ Energy management :                                     │ YES         │        90 │           │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │       100 │           │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        85 │           │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │           │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────╯
+
+[!] Section not found: Plot Details

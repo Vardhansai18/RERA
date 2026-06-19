@@ -1,0 +1,94 @@
+Application No : P02400006723
+Coordinates    : 17.388774266631444_78.3450163531467
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────╮
+│ Field                                                                                              │ Value        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────┤
+│ Authority Name                                                                                     │ HMDA         │
+│ Plan Approval Number                                                                               │              │
+│ Project Name                                                                                       │ URBAN SQUARE │
+│ Project Status                                                                                     │ New Project  │
+│ Approved Date                                                                                      │ 11/04/2023   │
+│ Proposed Date of Completion                                                                        │ 21/05/2027   │
+│ Litigations related to the project ?                                                               │ No           │
+│ Project Type                                                                                       │ Commercial   │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes          │
+│ Is the project an MSB or a High-Rise?                                                              │              │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬───────────────────────────╮
+│ Field                            │ Value                     │
+├──────────────────────────────────┼───────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 7-107/A sy.no161          │
+│ Building Name                    │ PRANAV THE SCHOOL         │
+│ Street Name                      │ Dewsville                 │
+│ Locality                         │ Manchirevula              │
+│ Land mark                        │ NEAR ROYAL FUNCATION HALL │
+│ State                            │ Telangana                 │
+│ District                         │ Ranga Reddy               │
+│ Mandal                           │ Gandipet                  │
+│ Village/City/Town                │ Manchirevula              │
+│ Pin Code                         │ 500089                    │
+╰──────────────────────────────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                               │ Value               │
+├─────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Sy.No/TS No.                                                        │ 130/P,131/P         │
+│ Plot No./House No.                                                  │                     │
+│ Total Area(In sqmts)                                                │ 6529.729            │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 755.859             │
+│ Net Area(In sqmts)                                                  │ 5773.87             │
+│ Total Building Units (as per approved plan)                         │ 1                   │
+│ Proposed Building Units(as per agreement)                           │ 1                   │
+│ Boundaries East                                                     │ SY NO 130 P         │
+│ Boundaries West                                                     │ Road                │
+│ Boundaries North                                                    │ SY NO 131 P 130 P   │
+│ Boundaries South                                                    │ Road and sy no 130P │
+╰─────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 3711.11 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬─────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details         │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼─────────────────┤
+│ Internal Roads & Footpaths      :                       │ YES         │         0 │ NOT YET STARTED │
+│ Water Supply :                                          │ YES         │         0 │ NOT YET STARTED │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ NOT YET STARTED │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA              │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ NOT YET STARTED │
+│ Street Lighting :                                       │ YES         │         0 │ NOT YET STARTED │
+│ Community Buildings :                                   │ YES         │         0 │ NOT YET STARTED │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ NOT YET STARTED │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA              │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ NOT YET STARTED │
+│ Energy management :                                     │ YES         │         0 │ NOT YET STARTED │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ NOT YET STARTED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ NOT YET STARTED │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ NOT YET STARTED │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴─────────────────╯
+
+[!] Section not found: Plot Details

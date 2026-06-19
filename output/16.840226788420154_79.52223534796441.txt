@@ -1,0 +1,107 @@
+Application No : P01800010626
+Coordinates    : 16.840226788420154_79.52223534796441
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬─────────────────────╮
+│ Field                                                                                              │ Value               │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼─────────────────────┤
+│ Authority Name                                                                                     │ DTCP                │
+│ Plan Approval Number                                                                               │ 02/2026/DTCPO/NLG   │
+│ Project Name                                                                                       │ TANMAY MY HOME      │
+│ Project Status                                                                                     │ New Project         │
+│ Approved Date                                                                                      │ 07/02/2026          │
+│ Proposed Date of Completion                                                                        │ 07/02/2028          │
+│ Litigations related to the project ?                                                               │ No                  │
+│ Project Type                                                                                       │ Plotted Development │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                  │
+│ Is the project an MSB or a High-Rise?                                                              │ No                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────┬────────────────────────────────╮
+│ Field             │ Value                          │
+├───────────────────┼────────────────────────────────┤
+│ State             │ Telangana                      │
+│ District          │ Nalgonda                       │
+│ Mandal            │ Miryalguda                     │
+│ Village/City/Town │ Thunga Pahad                   │
+│ Street            │ SRINIVAS NAGAR GRAM PANCHAYATH │
+│ Locality          │ THUNGA PAHAD REVENUE VILLAGE   │
+│ Pin Code          │ 508207                         │
+╰───────────────────┴────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────────────────────────────────╮
+│ Field                                                               │ Value                                 │
+├─────────────────────────────────────────────────────────────────────┼───────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NO 241 PART                        │
+│ Plot No./House No.                                                  │                                       │
+│ Total Area(In sqmts)                                                │ 5260.87                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 0                                     │
+│ Net Area(In sqmts)                                                  │ 5260.87                               │
+│ Total Building Units (as per approved plan)                         │                                       │
+│ Proposed Building Units(as per agreement)                           │                                       │
+│ Boundaries East                                                     │ OTHERS LAND                           │
+│ Boundaries West                                                     │ 100 FEET WIDE ROAD MLG TO SAGAR       │
+│ Boundaries North                                                    │ EXISTING 33 FEET ROAD AND OTHERS LAND │
+│ Boundaries South                                                    │ HOUSES AND OTHERS LAND                │
+╰─────────────────────────────────────────────────────────────────────┴───────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │  608.99 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                   │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────┤
+│ Internal Roads & Footpaths   :                          │ YES         │        80 │ BT OR CC ROADS            │
+│ Water Supply :                                          │ YES         │        80 │ BORE WELL AND LOCAL WATER │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        80 │ UNDER GROUND SEWERAGE     │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                        │
+│ Green Strip/TOT LOT/Park :                              │ YES         │        80 │ PARKS                     │
+│ Street Lighting :                                       │ YES         │        80 │ ALL ALONG THE ROADS       │
+│ Community Buildings :                                   │ NO          │         0 │ NA                        │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                        │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                        │
+│ Water Conservation, Rain water Harvesting :             │ YES         │        80 │ RWH PITS                  │
+│ Energy management :                                     │ NO          │         0 │ NA                        │
+│ Fire Protection And Fire Safety Requirements :          │ NO          │         0 │ NA                        │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │        80 │ TRANSFORMER TGNPDCL       │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PLOT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────┬──────────────────────────┬───────────────────────────────────────────┬───────────────────────────────────────────────────────────────────────────────┬────────────────╮
+│   Proposed Number of Plots │   Area of Plot(In sqmts) │   Number of Plots Booked / Alloted / Sold │ Mortgage Area (Select if the particular Apartment/s is under Mortgage Area)   │ Plot Numbers   │
+├────────────────────────────┼──────────────────────────┼───────────────────────────────────────────┼───────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│                          1 │                   495.37 │                                         0 │ No                                                                            │                │
+│                          1 │                   331.1  │                                         0 │ No                                                                            │                │
+│                          1 │                   386.29 │                                         0 │ No                                                                            │                │
+│                          1 │                   496.66 │                                         0 │ No                                                                            │                │
+│                          1 │                   308.53 │                                         0 │ No                                                                            │                │
+│                          1 │                   308.53 │                                         0 │ No                                                                            │                │
+│                          1 │                   308.53 │                                         0 │ No                                                                            │                │
+│                          1 │                   308.53 │                                         0 │ Yes                                                                           │ PLOT NO 08     │
+│                          1 │                   278.43 │                                         0 │ Yes                                                                           │ PLOT NO 09     │
+│                          1 │                    77.76 │                                         0 │ No                                                                            │                │
+╰────────────────────────────┴──────────────────────────┴───────────────────────────────────────────┴───────────────────────────────────────────────────────────────────────────────┴────────────────╯

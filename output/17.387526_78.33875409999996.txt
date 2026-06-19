@@ -1,0 +1,95 @@
+Application No : P02400000240
+Coordinates    : 17.387526_78.33875409999996
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────╮
+│ Field                                                                                              │ Value            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────┤
+│ Authority Name                                                                                     │ HMDA             │
+│ Plan Approval Number                                                                               │                  │
+│ Project Name                                                                                       │ POULOMI 90       │
+│ Project Status                                                                                     │ On-Going Project │
+│ Approved Date                                                                                      │                  │
+│ Proposed Date of Completion                                                                        │ 20/10/2020       │
+│ Revised Proposed Date of Completion                                                                │ 20/10/2020       │
+│ Litigations related to the project ?                                                               │ No               │
+│ Project Type                                                                                       │ Residential      │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes              │
+│ Is the project an MSB or a High-Rise?                                                              │                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬──────────────────────────────────╮
+│ Field                            │ Value                            │
+├──────────────────────────────────┼──────────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ 6-3-865/D/21                     │
+│ Building Name                    │ MADHUPALA TOWERS                 │
+│ Street Name                      │ GREENLANDS                       │
+│ Locality                         │ BEGUMPET                         │
+│ Land mark                        │ OPPOSITE LANE OF GREENPART HOTEL │
+│ State                            │ Telangana                        │
+│ District                         │ Hyderabad                        │
+│ Mandal                           │ Secunderabad                     │
+│ Village/City/Town                │ BEGUMPET -I                      │
+│ Pin Code                         │ 500044                           │
+╰──────────────────────────────────┴──────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬───────────╮
+│ Field                                                               │ Value     │
+├─────────────────────────────────────────────────────────────────────┼───────────┤
+│ Sy.No/TS No.                                                        │ 153, 154  │
+│ Plot No./House No.                                                  │           │
+│ Total Area(In sqmts)                                                │ 5766.71   │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 557.95    │
+│ Net Area(In sqmts)                                                  │ 5208.76   │
+│ Total Building Units (as per approved plan)                         │ 1         │
+│ Proposed Building Units(as per agreement)                           │ 1         │
+│ Boundaries East                                                     │ SY NO 153 │
+│ Boundaries West                                                     │ SY NO 154 │
+│ Boundaries North                                                    │ SY NO 154 │
+│ Boundaries South                                                    │ ROAD      │
+╰─────────────────────────────────────────────────────────────────────┴───────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 2497.57 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬───────────────────────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details                               │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼───────────────────────────────────────┤
+│ Internal Roads & Footpaths  :                           │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Water Supply :                                          │ YES         │        30 │ TANKS COMPLETED                       │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │        30 │ TANKS COMPLETED                       │
+│ Storm Water Drains :                                    │ YES         │        25 │ DRAINS UNDER CONSTRUCTIONS            │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Street Lighting :                                       │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Community Buildings :                                   │ YES         │        50 │ FINISHING TO BE DONE                  │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │        30 │ TANKS COMPLETED                       │
+│ Solid Waste Management And Disposal :                   │ YES         │        15 │ PIPE LINE COMPLETED                   │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Energy management :                                     │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │        25 │ INTERNAL FIRE SPINKLER LINE COMPLETED │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TO BE TAKEN UP                        │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ TO BE TAKEN UP                        │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴───────────────────────────────────────╯
+
+[!] Section not found: Plot Details

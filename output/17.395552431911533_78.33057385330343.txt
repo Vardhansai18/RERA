@@ -1,0 +1,94 @@
+Application No : P02400010208
+Coordinates    : 17.395552431911533_78.33057385330343
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                                                              │ Value                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                         │
+│ Plan Approval Number                                                                               │ 003336/BP/HMDA/0993/SKP/2025 │
+│ Project Name                                                                                       │ NAVANAAMI ONE                │
+│ Project Status                                                                                     │ New Project                  │
+│ Approved Date                                                                                      │ 09/10/2025                   │
+│ Proposed Date of Completion                                                                        │ 08/10/2030                   │
+│ Litigations related to the project ?                                                               │ No                           │
+│ Project Type                                                                                       │ Residential                  │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ No                           │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 246                 │
+│ Building Name                    │ II FLOOR                    │
+│ Street Name                      │ ROAD NO 78                  │
+│ Locality                         │ JUBILEEHILLS                │
+│ Land mark                        │ ABOVE CENTRAL BANK OF INDIA │
+│ State                            │ Telangana                   │
+│ District                         │ Hyderabad                   │
+│ Mandal                           │ Shaikpet                    │
+│ Village/City/Town                │ JOURNALSIT COLONY           │
+│ Pin Code                         │ 500033                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬──────────────────────────────╮
+│ Field                                                               │ Value                        │
+├─────────────────────────────────────────────────────────────────────┼──────────────────────────────┤
+│ Sy.No/TS No.                                                        │ 215/P,216/P, 217/P AND 218/P │
+│ Plot No./House No.                                                  │                              │
+│ Total Area(In sqmts)                                                │ 9217.17                      │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 404.30                       │
+│ Net Area(In sqmts)                                                  │ 8812.87                      │
+│ Total Building Units (as per approved plan)                         │ 1                            │
+│ Proposed Building Units(as per agreement)                           │ 1                            │
+│ Boundaries East                                                     │ Neighbour Plot               │
+│ Boundaries West                                                     │ Road                         │
+│ Boundaries North                                                    │ Neighbour Plot               │
+│ Boundaries South                                                    │ Neighbour Plot               │
+╰─────────────────────────────────────────────────────────────────────┴──────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 10753.3 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬──────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details      │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼──────────────┤
+│ Street Lighting  :                                      │ YES         │         0 │ Yet to start │
+│ Community Buildings :                                   │ YES         │         0 │ Yet to start │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ YES         │         0 │ Yet to start │
+│ Solid Waste Management And Disposal :                   │ YES         │         0 │ Yet to start │
+│ Water Conservation, Rain water Harvesting :             │ YES         │         0 │ Yet to start │
+│ Energy management :                                     │ YES         │         0 │ Yet to start │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         0 │ Yet to start │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ Yet to start │
+│ Aggregate area of recreational Open Space :             │ YES         │         0 │ Yet to start │
+│ Internal Roads & Footpaths :                            │ YES         │         0 │ Yet to start │
+│ Water Supply :                                          │ YES         │         0 │ Yet to start │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ Yet to start │
+│ Storm Water Drains :                                    │ YES         │         0 │ Yet to start │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ Yet to start │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴──────────────╯
+
+[!] Section not found: Plot Details

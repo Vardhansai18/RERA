@@ -1,0 +1,95 @@
+Application No : P01100010650
+Coordinates    : 17.457384943038694_78.25351829741204
+
+══════════════════════════════════════════════════════════════════════
+  RERA PROJECT DATA
+══════════════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROJECT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭────────────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────────────────────────────────────────────────────╮
+│ Field                                                                                              │ Value                                                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────────────────────────────────────────────┤
+│ Authority Name                                                                                     │ HMDA                                                              │
+│ Plan Approval Number                                                                               │ 060766/ZOA/R1/U6/HMDA/29042023                                    │
+│ Project Name                                                                                       │ ZUARI GANGOTHRI TRIBHUJA PHASE - 3, A, B, C TOWERS AND CLUB HOUSE │
+│ Project Status                                                                                     │ On-Going Project                                                  │
+│ Approved Date                                                                                      │ 28/01/2026                                                        │
+│ Proposed Date of Completion                                                                        │ 28/01/2032                                                        │
+│ Revised Proposed Date of Completion                                                                │ 28/01/2032                                                        │
+│ Litigations related to the project ?                                                               │ No                                                                │
+│ Project Type                                                                                       │ Residential                                                       │
+│ Are there any Promoter(Land Owner/ Investor) (as defined by Telangana RERA Order) in the project ? │ Yes                                                               │
+│ Is the project an MSB or a High-Rise?                                                              │ Yes                                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────────────────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ADDRESS FOR COMMUNICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭──────────────────────────────────┬─────────────────────────────╮
+│ Field                            │ Value                       │
+├──────────────────────────────────┼─────────────────────────────┤
+│ House No/Sy. No/Block No/Plot No │ PLOT NO 1272, 2ND FLOOR     │
+│ Building Name                    │ GANGOTHRI INFRAEDGE PVT LTD │
+│ Street Name                      │ ROAD NO 63                  │
+│ Locality                         │ JUBILEE HILLS               │
+│ Land mark                        │ BESIDE BHARAT PETROLEUM     │
+│ State                            │ Telangana                   │
+│ District                         │ Ranga Reddy                 │
+│ Mandal                           │                             │
+│ Village/City/Town                │                             │
+│ Pin Code                         │ 500033                      │
+╰──────────────────────────────────┴─────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  LAND DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────────────────┬────────────────────────────────────────╮
+│ Field                                                               │ Value                                  │
+├─────────────────────────────────────────────────────────────────────┼────────────────────────────────────────┤
+│ Sy.No/TS No.                                                        │ SY NOs 149/PART, 155/PART AND 156/PART │
+│ Plot No./House No.                                                  │                                        │
+│ Total Area(In sqmts)                                                │ 42160.90                               │
+│ Area affected in Road widening/FTL of Tanks/Nala Widening(In sqmts) │ 5064.65                                │
+│ Net Area(In sqmts)                                                  │ 37096.25                               │
+│ Total Building Units (as per approved plan)                         │ 4                                      │
+│ Proposed Building Units(as per agreement)                           │ 4                                      │
+│ Boundaries East                                                     │ LAND IN SY NO 149 PART                 │
+│ Boundaries West                                                     │ 500 FEET OUTER RING ROAD               │
+│ Boundaries North                                                    │ 100 FEET WIDE ROAD                     │
+│ Boundaries South                                                    │ LAND OF ANUHAR HOMES                   │
+╰─────────────────────────────────────────────────────────────────────┴────────────────────────────────────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  BUILT-UP AREA DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭───────────────────────────┬─────────╮
+│ Field                     │   Value │
+├───────────────────────────┼─────────┤
+│ Mortgage Area  (In Sqmts) │ 19280.4 │
+╰───────────────────────────┴─────────╯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  DEVELOPMENT WORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╭─────────────────────────────────────────────────────────┬─────────────┬───────────┬────────────────────╮
+│ Common areas And Facilities, Amenities                  │ Available   │   Percent │ Details            │
+├─────────────────────────────────────────────────────────┼─────────────┼───────────┼────────────────────┤
+│ Internal Roads & Footpaths   :                          │ NO          │         0 │ NA                 │
+│ Water Supply :                                          │ YES         │         5 │ HMWSSB             │
+│ Sewerage (Chamber, Lines, Septic Tank , STP) :          │ YES         │         0 │ STP                │
+│ Storm Water Drains :                                    │ NO          │         0 │ NA                 │
+│ Green Strip/TOT LOT/Park :                              │ YES         │         0 │ TOT LOT            │
+│ Street Lighting :                                       │ NO          │         0 │ NA                 │
+│ Community Buildings :                                   │ YES         │         0 │ CLUB HOUSE         │
+│ Treatment And Disposal Of Sewage And Sullage Water :    │ NO          │         0 │ NA                 │
+│ Solid Waste Management And Disposal :                   │ NO          │         0 │ NA                 │
+│ Water Conservation, Rain water Harvesting :             │ NO          │         0 │ NA                 │
+│ Energy management :                                     │ NO          │         0 │ NA                 │
+│ Fire Protection And Fire Safety Requirements :          │ YES         │         5 │ TG FIRE DEPARTMENT │
+│ Electrical Meter Room, Sub-Station, Receiving Station : │ YES         │         0 │ TGSPDCL            │
+│ Aggregate area of recreational Open Space :             │ NO          │         0 │ NA                 │
+╰─────────────────────────────────────────────────────────┴─────────────┴───────────┴────────────────────╯
+
+[!] Section not found: Plot Details
